@@ -1,0 +1,5 @@
+PASS: exact incidences and metric identities
+f-vector: (13, 42, 50, 20)
+R/a: 0.951056516295
+Radial shortening: 4.89434837%
+Regular-cell deficit: 7.35610317 deg
