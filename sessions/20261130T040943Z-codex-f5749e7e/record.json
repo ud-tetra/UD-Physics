@@ -1,0 +1,49 @@
+{
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "checkpoint_at": "2026-11-30T04:12:08.345430+00:00",
+  "checkpoint_source": {
+    "dirty": true,
+    "revision": "80525f1296a15f4a87f0efecc491679deec39b9b"
+  },
+  "checks": [
+    {
+      "command": "python3 verify_radial_metric.py",
+      "result": "PASS"
+    },
+    {
+      "command": "python3 scripts/validate.py",
+      "result": "PASS (933 records)"
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -v",
+      "result": "PASS (17 tests)"
+    }
+  ],
+  "claims": {
+    "icosahedral-cone-metric-family": {
+      "ref": "refs/heads/claims/icosahedral-cone-metric-family",
+      "sha": "a3c4123efa69febf470cb2a3f2b82289d1996e43",
+      "status": "held"
+    }
+  },
+  "created_at": "2026-11-30T04:12:08.081386+00:00",
+  "finding": "Common-radius family has unique valence-five metric. Flat off-centre cones establish that flatness alone leaves apex position free.",
+  "goal": "Solve the common-radius edge flatness condition and quantify the off-centre family.",
+  "mathematical_profile": {
+    "applicable_methods": [
+      "Projection perpendicular to radial edge",
+      "Exact shell moments"
+    ],
+    "clock_metric_units_conventions": "Euclidean length ratio normalized to shell edge. No clock or physical unit map.",
+    "coefficient_domain": "Q(sqrt(5)) and real Euclidean geometry",
+    "exactness_or_precision_plan": "Exact arithmetic and symbolic angle monotonicity"
+  },
+  "next_action": "Review and integrate. Release claim after integration.",
+  "record_type": "session",
+  "runtime": "Codex with GitHub connector and local Python",
+  "schema_version": 1,
+  "session_id": "20261130T040943Z-codex-f5749e7e",
+  "source_dirty_at_boot": false,
+  "status": "handoff",
+  "task": "icosahedral-cone-metric-family"
+}

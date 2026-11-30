@@ -1,0 +1,2 @@
+PASS: rational valences 3/4, quadratic-field valence 5, regular-cell deficit sign
+PASS: exact 12-vertex shell first and second moments
