@@ -1,0 +1,50 @@
+{
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "checkpoint_at": "2026-11-30T00:48:59.268469+00:00",
+  "checkpoint_source": {
+    "dirty": true,
+    "revision": "80525f1296a15f4a87f0efecc491679deec39b9b"
+  },
+  "checks": [
+    {
+      "command": "python3 verify_icosahedral_cone.py",
+      "result": "PASS"
+    },
+    {
+      "command": "python3 scripts/validate.py",
+      "result": "PASS (933 records)"
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -v",
+      "result": "PASS (17 tests)"
+    }
+  ],
+  "claims": {
+    "icosahedral-cone-geometry": {
+      "ref": "refs/heads/claims/icosahedral-cone-geometry",
+      "sha": "55bd631ec7d93811f9e93c28ad8842db263b750b",
+      "status": "held"
+    }
+  },
+  "created_at": "2026-11-30T00:48:59.107493+00:00",
+  "finding": "Exact constructor replay confirms f=(13,42,50,20), the radial ratio, and positive deficit for the regular-cell metric.",
+  "goal": "Capture the exact regular-cell obstruction for the existing icosahedral centre cone.",
+  "mathematical_profile": {
+    "applicable_methods": [
+      "Simplicial coning",
+      "Euclidean Gram products",
+      "Exact inequality"
+    ],
+    "clock_metric_units_conventions": "No clock. Euclidean lengths normalized to shell edge during coordinate enumeration. No physical unit map.",
+    "coefficient_domain": "Z[phi] for exact enumeration and dot products",
+    "exactness_or_precision_plan": "Exact integer pairs with phi^2 = phi + 1. Floats only for displayed decimals."
+  },
+  "next_action": "Review the scoped addendum and integrate. Release the claim after integration.",
+  "record_type": "session",
+  "runtime": "Codex with GitHub connector and local Python",
+  "schema_version": 1,
+  "session_id": "20261130T004648Z-codex-5f836d6b",
+  "source_dirty_at_boot": false,
+  "status": "handoff",
+  "task": "icosahedral-cone-geometry"
+}
