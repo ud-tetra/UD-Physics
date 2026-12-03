@@ -1,0 +1,14 @@
+{
+  "record_type": "task",
+  "schema_version": 1,
+  "task_id": "a3-face-virtual-exchange",
+  "goal": "Test whether geometry-signed face hopping induces signed A=3 occupation exchange and compare the full-model breakup thresholds.",
+  "status": "complete",
+  "dependencies": [],
+  "owned_paths": [
+    "tasks/a3-face-virtual-exchange.json",
+    "sessions/20261203-a3-dee09346/",
+    "candidates/a3-face-virtual-exchange/",
+    "artifacts/20261203-a3-dee09346/"
+  ]
+}

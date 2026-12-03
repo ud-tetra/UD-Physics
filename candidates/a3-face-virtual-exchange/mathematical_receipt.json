@@ -1,0 +1,176 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "a3-two-hop-v1",
+  "session_id": "20261203-a3-dee09346",
+  "candidate_id": "a3-face-virtual-exchange",
+  "question": "Test whether geometry-signed face hopping induces signed A=3 occupation exchange and compare the full-model breakup thresholds.",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "A3-G",
+      "symbol": "G",
+      "object_type": "one-body incidence Gram",
+      "domain": "C3",
+      "codomain": "C3",
+      "definition": "Top boundary Gram",
+      "coefficient_domain": "Z",
+      "units": "combinatorial",
+      "basis_orientation": "Oriented tetrahedra",
+      "metric_measure": "Unit chain metric",
+      "origin": "derived",
+      "exact_expression": "B3^T B3",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "GLUING_V1"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Unit face incidence"
+    },
+    {
+      "object_id": "A3-H",
+      "symbol": "H",
+      "object_type": "fermionic Hamiltonian",
+      "domain": "Nine-dimensional fixed-label Fock sector",
+      "codomain": "Same sector",
+      "definition": "Signed hopping plus U double occupancy and g face-contact p,p occupation",
+      "coefficient_domain": "C amplitudes, real hopping and costs",
+      "units": "Model energy",
+      "basis_orientation": "Site-major p,n orbital order",
+      "metric_measure": "Orthonormal Fock basis",
+      "origin": "assumed",
+      "exact_expression": "T + U D + g V",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "DIRECT_EXCHANGE_V1"
+      ],
+      "assumption_ids": [
+        "CANDIDATE-FERMIONS"
+      ],
+      "dependency_ids": [
+        "A3-G"
+      ],
+      "normalization": "Absolute unit contact hopping t for numerical spectra"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "GLUING_V1",
+      "url_or_repo_path": "artifacts/20261203-a3-dee09346/two-hop-v1/files/ud_three_cell_joins.py",
+      "version_or_commit": "v1.0",
+      "section_or_object_id": "CASES",
+      "source_status": "Fixture replay"
+    },
+    {
+      "source_id": "DIRECT_EXCHANGE_V1",
+      "url_or_repo_path": "artifacts/20261203-a3-dee09346/two-hop-v1/files/ud_A3_charge_exchange.py",
+      "version_or_commit": "v1.0",
+      "section_or_object_id": "face_gram",
+      "source_status": "Geometry imported from earlier comparator"
+    }
+  ],
+  "assumptions": [
+    {
+      "assumption_id": "CANDIDATE-FERMIONS",
+      "description": "Independent scalar face detuning; Real common hopping proportional to signed top Gram; Two fixed fermionic occupation labels at half filling; Symbolic onsite and p,p pair penalties"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "Exact symbolic and spectral algebra",
+      "applicability": "applied",
+      "purpose_or_na_reason": "Verify boundary elimination, conjugacy, characteristic polynomials and threshold roots"
+    },
+    {
+      "technique": "Clock or modular arithmetic",
+      "applicability": "N/A",
+      "purpose_or_na_reason": "Stationary spectrum and thresholds supply no event clock"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": null,
+    "reduced_expression": null,
+    "factor_origins": [],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": null,
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": null,
+    "initial_phase": null,
+    "coupling": null,
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "Face and top incidence subspace or an explicitly separate nine-dimensional Fock sector",
+    "generator_or_update": "Report section 2",
+    "initial_boundary_conditions": "Top-coordinate seeds for the Schur block. For spectra use each fixed scaffold and its contact-deletion partitions.",
+    "conservation_and_sources": "Hermitian norm, fixed label populations in the fermionic sectors",
+    "projection_and_kernel": "Face elimination off the face pole. One-per-site projection for the strong-U expansion.",
+    "physical_mapping": "OPEN"
+  },
+  "target_exposure": {
+    "status": "Isotope labels inherited from prior analogue. No measured target used for selection, fitting or scoring.",
+    "known_targets": [
+      "H-3 and He-3 isotope labels"
+    ],
+    "fitted_parameters_or_formula_choices": [],
+    "search_domain_and_budget": null,
+    "selection_criterion": "Model minimum strictly below allowed contact-deletion breakup reference",
+    "baseline": "UD A=3 Charge Exchange v1.0 direct exchange and contact-deletion breakup"
+  },
+  "calculation_steps": [
+    "Face/top Schur elimination",
+    "Two-hop coefficient",
+    "Signed Fock conjugacy",
+    "Symbolic breakup polynomials",
+    "Independent eigensolver check within constructor replay"
+  ],
+  "result": {
+    "exact_expression": "EXACT CONDITIONAL: virtual exchange squares the hopping and the real half-filled model makes cycle and book isospectral. The model He-3 threshold is at most one hopping unit on either triangle and above two on the chain.",
+    "approximation": "Five U/t values cross-checked",
+    "units": "Threshold ratios in |t|",
+    "precision_and_error": "Maximum threshold error 8.51e-15 in model hopping units",
+    "scope": "Three-site real half-filled fermionic test; unit-metric face-incidence fixtures",
+    "physical_interpretation": "Candidate analogue only. Physical Promotion = 0."
+  },
+  "verification": [
+    {
+      "method": "Byte-identical clean archive replay",
+      "command_or_proof_path": "artifacts/20261203-a3-dee09346/two-hop-v1/files/REPORT.md",
+      "source_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "actual_result": "PASS",
+      "review_relationship": "constructor"
+    },
+    {
+      "method": "Non-constructor review",
+      "command_or_proof_path": null,
+      "source_revision": null,
+      "actual_result": "NOT_RUN",
+      "review_relationship": "independent"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "Transfer of a signed single-hop loop product to ordinary two-hop exchange fails.",
+    "A universal He-3 triangle-over-chain energy ranking fails."
+  ],
+  "limitations": [
+    "No sourced occupation, detuning, penalty or physical unit map.",
+    "Contact-deletion breakup is a model threshold on fixed scaffolds."
+  ],
+  "changed_dependencies": [],
+  "artifact_manifest_refs": [
+    "artifacts/20261203-a3-dee09346/two-hop-v1/manifest.json"
+  ],
+  "next_discriminant": "Derive a native map from packet states to occupied labels and check one loop-sensitive readout with orientation and zero-coupling controls."
+}

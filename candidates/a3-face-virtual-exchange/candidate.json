@@ -1,0 +1,34 @@
+{
+  "record_type": "candidate",
+  "schema_version": 1,
+  "candidate_id": "a3-face-virtual-exchange",
+  "session_id": "20261203-a3-dee09346",
+  "question": "Test whether geometry-signed face hopping induces signed A=3 occupation exchange and compare the full-model breakup thresholds.",
+  "status": "ACTIVE",
+  "evidence": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "OPEN"
+  ],
+  "assumptions": [
+    "Independent scalar face detuning",
+    "Real common hopping proportional to signed top Gram",
+    "Two fixed fermionic occupation labels at half filling",
+    "Symbolic onsite and p,p pair penalties"
+  ],
+  "physical_mapping": "OPEN",
+  "target_exposure": "Isotope labels inherited from prior analogue. No measured target used for selection, fitting or scoring.",
+  "fitted_choices": [],
+  "sources": [
+    "UD Three-Cell Gluing Dynamics v1.0",
+    "UD A=3 Charge Exchange v1.0",
+    "UD Coefficient Provenance Ledger v0.39 Q13, Q17–Q19"
+  ],
+  "baseline": "UD A=3 Charge Exchange v1.0 direct exchange and contact-deletion breakup",
+  "result": "EXACT CONDITIONAL: virtual exchange squares the hopping and the real half-filled model makes cycle and book isospectral. The model He-3 threshold is at most one hopping unit on either triangle and above two on the chain.",
+  "next_discriminant": "Derive a native map from packet states to occupied labels and check one loop-sensitive readout with orientation and zero-coupling controls.",
+  "mathematical_receipts": [
+    "candidates/a3-face-virtual-exchange/mathematical_receipt.json"
+  ]
+}

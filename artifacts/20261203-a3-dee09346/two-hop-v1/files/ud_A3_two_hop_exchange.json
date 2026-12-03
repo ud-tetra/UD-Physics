@@ -1,0 +1,289 @@
+{
+  "cases": [
+    {
+      "case": "Central vertex",
+      "poly_by_charge": [
+        "x**3*(-U + x)**6",
+        "x**3*(-U + x)**6"
+      ],
+      "second_order_by_charge_over_t2_div_U": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "case": "Common edge",
+      "poly_by_charge": [
+        "x**3*(-U + x)**6",
+        "x**3*(-U + x)**6"
+      ],
+      "second_order_by_charge_over_t2_div_U": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "case": "Face chain",
+      "poly_by_charge": [
+        "x*(-U + x)*(-U*x + x**2 - 2)*(U**2 - 2*U*x + x**2 - 2)*(U**2*x - 2*U*x**2 + 6*U + x**3 - 8*x)",
+        "(U**3*g - U**3*x + 2*U**2*g**2 - 5*U**2*g*x + 3*U**2*x**2 - 2*U**2 + U*g**3 - 5*U*g**2*x + 7*U*g*x**2 - 5*U*g - 3*U*x**3 + 6*U*x - g**3*x + 3*g**2*x**2 - 2*g**2 - 3*g*x**3 + 6*g*x + x**4 - 4*x**2 + 4)*(U**3*g*x - U**3*x**2 + 2*U**2*g**2*x - 5*U**2*g*x**2 + 4*U**2*g + 3*U**2*x**3 - 6*U**2*x + U*g**3*x - 5*U*g**2*x**2 + 6*U*g**2 + 7*U*g*x**3 - 19*U*g*x - 3*U*x**4 + 14*U*x**2 - g**3*x**2 + 2*g**3 + 3*g**2*x**3 - 10*g**2*x - 3*g*x**4 + 16*g*x**2 + x**5 - 8*x**3)"
+      ],
+      "second_order_by_charge_over_t2_div_U": [
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          [
+            2,
+            -4,
+            2
+          ],
+          [
+            0,
+            2,
+            -2
+          ]
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          [
+            2,
+            -4,
+            2
+          ],
+          [
+            0,
+            2,
+            -2
+          ]
+        ]
+      ]
+    },
+    {
+      "case": "Face cycle",
+      "poly_by_charge": [
+        "x*(-U + x)**2*(U**2*x - 2*U*x**2 + 6*U + x**3 - 9*x)**2",
+        "(-g + x)*(-U - g + x)**2*(-U**2*g + U**2*x - 2*U*g**2 + 4*U*g*x - 2*U*x**2 + 6*U - g**3 + 3*g**2*x - 3*g*x**2 + 9*g + x**3 - 9*x)**2"
+      ],
+      "second_order_by_charge_over_t2_div_U": [
+        [
+          [
+            -4,
+            2,
+            2
+          ],
+          [
+            2,
+            -4,
+            2
+          ],
+          [
+            2,
+            2,
+            -4
+          ]
+        ],
+        [
+          [
+            -4,
+            2,
+            2
+          ],
+          [
+            2,
+            -4,
+            2
+          ],
+          [
+            2,
+            2,
+            -4
+          ]
+        ]
+      ]
+    },
+    {
+      "case": "Face book",
+      "poly_by_charge": [
+        "x*(-U + x)**2*(U**2*x - 2*U*x**2 + 6*U + x**3 - 9*x)**2",
+        "(-g + x)*(-U - g + x)**2*(-U**2*g + U**2*x - 2*U*g**2 + 4*U*g*x - 2*U*x**2 + 6*U - g**3 + 3*g**2*x - 3*g*x**2 + 9*g + x**3 - 9*x)**2"
+      ],
+      "second_order_by_charge_over_t2_div_U": [
+        [
+          [
+            -4,
+            2,
+            2
+          ],
+          [
+            2,
+            -4,
+            2
+          ],
+          [
+            2,
+            2,
+            -4
+          ]
+        ],
+        [
+          [
+            -4,
+            2,
+            2
+          ],
+          [
+            2,
+            -4,
+            2
+          ],
+          [
+            2,
+            2,
+            -4
+          ]
+        ]
+      ]
+    }
+  ],
+  "face_schur_checks": [
+    "Central vertex",
+    "Common edge",
+    "Face chain",
+    "Face cycle",
+    "Face book"
+  ],
+  "breakup_sector_checks": 40,
+  "analytic": {
+    "dimer_energy": "U/2 - sqrt(U**2 + 16)/2",
+    "triangle_ground_polynomial": "6*U + x*(-U + x)**2 - 9*x",
+    "chain_H3_ground_polynomial": "6*U + x*(-U + x)**2 - 8*x",
+    "chain_He3_crossing_polynomial_d_and_g": "-d**3*g - 8*d**2 + 2*d*g**3 - 12*d*g + 8*g**2 - 32",
+    "d_definition": "d = -E_dimer, U = 4/d-d, 0 < d <= 2",
+    "triangle_critical_g_bound": "0 < g* <= 1",
+    "chain_critical_g_bound": "2 < g* <= 2 sqrt(2)",
+    "chain_frozen_g_to_infinity_energy": "U/2 - sqrt(U**2 + 8)/2"
+  },
+  "numerical": [
+    {
+      "U": 0,
+      "dimer_energy": -2.0,
+      "triangle_H3": -2.9999999999999996,
+      "chain_H3": -2.82842712474619,
+      "triangle_He3_critical_g": 0.9999999999999996,
+      "chain_He3_critical_g": 2.8284271247461903,
+      "He3_chain_triangle_crossover_g": 0.32458256266316443,
+      "max_direct_threshold_disagreement": 4.440892098500626e-16
+    },
+    {
+      "U": 1,
+      "dimer_energy": -1.5615528128088303,
+      "triangle_H3": -2.392344345629622,
+      "chain_H3": -2.2635428474099775,
+      "triangle_He3_critical_g": 0.8307915328207915,
+      "chain_He3_critical_g": 2.6139603057386065,
+      "He3_chain_triangle_crossover_g": 0.2284912180421649,
+      "max_direct_threshold_disagreement": 6.661338147750939e-16
+    },
+    {
+      "U": 4,
+      "dimer_energy": -0.8284271247461902,
+      "triangle_H3": -1.274917217635376,
+      "chain_H3": -1.2360679774997891,
+      "triangle_He3_critical_g": 0.44649009288918584,
+      "chain_He3_critical_g": 2.2843849917470775,
+      "He3_chain_triangle_crossover_g": 0.0613849713716986,
+      "max_direct_threshold_disagreement": 1.5543122344752192e-15
+    },
+    {
+      "U": 16,
+      "dimer_energy": -0.24621125123532106,
+      "triangle_H3": -0.3706585716122283,
+      "chain_H3": -0.3692963030512512,
+      "triangle_He3_critical_g": 0.12444732037690726,
+      "chain_He3_critical_g": 2.0695855261448943,
+      "He3_chain_triangle_crossover_g": 0.0020514302342955694,
+      "max_direct_threshold_disagreement": 5.162537064506978e-15
+    },
+    {
+      "U": 64,
+      "dimer_energy": -0.06243908376279473,
+      "triangle_H3": -0.09368138585032508,
+      "chain_H3": -0.09365860344450776,
+      "triangle_He3_critical_g": 0.03124230208753035,
+      "chain_He3_critical_g": 2.016150282853848,
+      "He3_chain_triangle_crossover_g": 3.418195634892838e-05,
+      "max_direct_threshold_disagreement": 8.500145032286355e-15
+    }
+  ]
+}
