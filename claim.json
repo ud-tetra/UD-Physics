@@ -1,0 +1,16 @@
+{
+  "record_type": "claim",
+  "schema_version": 1,
+  "task": "a3-face-virtual-exchange",
+  "session": "20261203-a3-dee09346",
+  "created_at": "2026-12-03T17:40:28Z",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "owned_paths": [
+    "tasks/a3-face-virtual-exchange.json",
+    "sessions/20261203-a3-dee09346/",
+    "candidates/a3-face-virtual-exchange/",
+    "artifacts/20261203-a3-dee09346/"
+  ],
+  "protocol_version": 2,
+  "status": "held"
+}
