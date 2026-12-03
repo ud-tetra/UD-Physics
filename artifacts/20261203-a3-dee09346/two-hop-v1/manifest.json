@@ -1,0 +1,64 @@
+{
+  "record_type": "run",
+  "schema_version": 2,
+  "session_id": "20261203-a3-dee09346",
+  "run_id": "two-hop-v1",
+  "created_at": "2026-12-03T17:42:18Z",
+  "evidence": "CONDITIONAL",
+  "summary": "EXACT CONDITIONAL: virtual exchange squares the hopping and the real half-filled model makes cycle and book isospectral. The model He-3 threshold is at most one hopping unit on either triangle and above two on the chain.",
+  "command": "OPENBLAS_NUM_THREADS=1 python3 ud_A3_two_hop_exchange.py > replay.json && cmp replay.json ud_A3_two_hop_exchange.json",
+  "command_execution": "PASS_IN_CLEAN_ARCHIVE_REPLAY",
+  "source": {
+    "revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "dirty": true,
+    "analysis_source": "Off-repository research scratch, exact inputs captured here"
+  },
+  "inputs": [
+    {
+      "input_id": "frozen-protocol",
+      "name": "ud_A3_two_hop_exchange_protocol_v1.0.md",
+      "path": "inputs/ud_A3_two_hop_exchange_protocol_v1.0.md",
+      "sha256": "511fb678de1bb26ca4df85c78c5d993313e762fb573c8f133ce17d44e77d34a2",
+      "size_bytes": 1873,
+      "source_location": "external",
+      "source_path": null
+    }
+  ],
+  "files": [
+    {
+      "path": "files/REPORT.md",
+      "sha256": "27b28246ba64d07d9b79ee6cf0d8ffc890e757c3073b5967799c1f10f46d59d1",
+      "size_bytes": 10615
+    },
+    {
+      "path": "files/SHA256SUMS",
+      "sha256": "fc721f451e50f8955a4dcd3d6f275b8c47bb9376b78f60f982b4d105bc96730a",
+      "size_bytes": 647
+    },
+    {
+      "path": "files/ud_A3_charge_exchange.py",
+      "sha256": "b0ce244380b2b1451524238fa390c4ba4ad6686dce4cb9ddd419a4bd3b111547",
+      "size_bytes": 7101
+    },
+    {
+      "path": "files/ud_A3_mirror_replay.py",
+      "sha256": "de30880cbbf1bbbcb767a38454e2fa776a627e11ba3d4af8b6dbcc8c64c0843a",
+      "size_bytes": 5949
+    },
+    {
+      "path": "files/ud_A3_two_hop_exchange.json",
+      "sha256": "bbdd52004d51d9edaf73e4678edcd78d56040ead3920fb6212877f2df9609b75",
+      "size_bytes": 6661
+    },
+    {
+      "path": "files/ud_A3_two_hop_exchange.py",
+      "sha256": "47c83fff8e4c6c634774cd71ad373eed6f18ebe0723ae5df20a90dda2591330b",
+      "size_bytes": 10172
+    },
+    {
+      "path": "files/ud_three_cell_joins.py",
+      "sha256": "23a75bf763f351ec6e8bd941c3dc442deea168ff2ca052874c3985f115e5b831",
+      "size_bytes": 10758
+    }
+  ]
+}

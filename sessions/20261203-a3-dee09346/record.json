@@ -1,0 +1,55 @@
+{
+  "record_type": "session",
+  "schema_version": 1,
+  "session_id": "20261203-a3-dee09346",
+  "runtime": "ChatGPT Work Mode, local compute and GitHub connector",
+  "task": "a3-face-virtual-exchange",
+  "goal": "Test whether geometry-signed face hopping induces signed A=3 occupation exchange and compare the full-model breakup thresholds.",
+  "created_at": "2026-12-03T17:42:18Z",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "source_dirty_at_boot": false,
+  "status": "handoff",
+  "claims": {
+    "a3-face-virtual-exchange": "ee6665cf9d918a4ef477eca4289cea17f3f04a4e"
+  },
+  "checks": [
+    {
+      "name": "clean archive constructor replay",
+      "result": "PASS"
+    },
+    {
+      "name": "non-constructor mathematical review",
+      "result": "NOT_RUN"
+    },
+    {
+      "name": "physical bridge test",
+      "result": "NOT_RUN"
+    },
+    {
+      "name": "GitHub capture replay and SHA-256",
+      "result": "PASS locally before push"
+    },
+    {
+      "name": "scripts/validate.py",
+      "result": "PASS, 935 records"
+    },
+    {
+      "name": "unittest discover",
+      "result": "PASS, 17 tests"
+    }
+  ],
+  "finding": "EXACT CONDITIONAL: virtual exchange squares the hopping and the real half-filled model makes cycle and book isospectral. The model He-3 threshold is at most one hopping unit on either triangle and above two on the chain.",
+  "next_action": "Derive a native map from packet states to occupied labels and check one loop-sensitive readout with orientation and zero-coupling controls.",
+  "mathematical_profile": {
+    "coefficient_domain": "Signed integer incidence, complex amplitudes, real nonnegative U/t and g/t",
+    "exactness_or_precision_plan": "Symbolic identities with numerical eigenvalue probes",
+    "applicable_methods": [
+      "simplicial incidence",
+      "Schur elimination",
+      "Fock-space conjugacy",
+      "spectral threshold"
+    ],
+    "clock_metric_units_conventions": "Unit simplex metric and hopping energy units. Physical time and energy maps open."
+  },
+  "physical_promotion": 0
+}

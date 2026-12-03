@@ -1,0 +1,9 @@
+# A=3 face elimination and virtual exchange protocol v1.0
+
+Development lane. Physical Promotion = 0. The observed mirror gap supplies neither parameters nor pass thresholds.
+
+- Start from the five B3 incidence contact cases used in UD A=3 charge exchange v1.0. Inspect the one-particle face/top Schur complement with an arbitrary scalar face detuning, including the sign of the projected hopping below and above the face band. Treat the detuning as a control assumption.
+- A separate microscopic comparator promotes off-diagonal real G=B3^T B3 entries to species-independent one-particle hopping with common magnitude scale t. Use one fermionic orbital per species and site. At half filling allow virtual p+n double occupancy with cost U. Treat U>=0 and the preceding nearest-face p-p penalty g>=0 as symbolic. Set t=1 only as the model energy unit for spectra, with second-order formulas retaining t.
+- Derive the second-order exchange on the one-per-site subspace at g=0, and verify it by explicit fermionic matrix blocks. Check the exact real triangle spectra for both face geometries at all finite U and g using the particle-hole transformation and symbolic characteristic polynomials. Check the full 9-dimensional sectors, including virtual occupancy states.
+- For each gluing compare the exact or rigorously bracketed low energies with every contact-deletion breakup partition, allowing all occupation counts in each fragment at fixed total Np,Nn. Report symbolic or bounded conditions where available. For the triangle pair, seek an all-U breakup result and compare the mirror sector with the same threshold.
+- Run a numerical eigensolver only as a cross-check of exact matrix identities. The projected hopping, statistics, virtual cost and charge-sensitive potential are comparator assumptions. No underlying packet charge map or physical energy scale is inferred.
