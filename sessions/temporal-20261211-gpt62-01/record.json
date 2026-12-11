@@ -38,10 +38,14 @@
     {
       "command": "audit_v04.js (executed in connector JS)",
       "result": "PASS_SCOPED: RK4 step refinement, reset/no-read/no-write/frozen controls, idle retention, stock checks"
+    },
+    {
+      "command": "audit_v05.js (connector JS)",
+      "result": "PASS_SCOPED: 36 runs, 15360 cycles, exact integer reversal inequality, numerical perturbation and refinement checks"
     }
   ],
-  "finding": "EXACT conditional local adaptive seam candidate: matched mirror training yields r_A>=1/1024 and r_B=-r_A; identical fresh probe after amplitude reset has curvature contrast -4 tanh(r_A). Candidate continuous mask and write law not native; restricted top-face lane, extra memory, reset/energy OPEN. Conventional adaptive null exact.",
-  "next_action": "derive source-selected write/read and resource/reset closure; test reversal/leakage/finite precision; preregister matched baseline; claim held pending integration.",
+  "finding": "EXACT conditional original unbounded r under repeated A; candidate leak lambda=1/4 yields |r_post|<=1/5, |r_train|<=79/320 and reversal <=31 cycles under bounded per-cycle error <=1/4096. Numerical all five leak variants reverse in 3 cycles; original no reversal in tested 64/512 opposite cycles.",
+  "next_action": "Source actual weighted current write/read, reciprocal memory resource and reset export; investigate multi-seam communication under matched conventional baselines. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
