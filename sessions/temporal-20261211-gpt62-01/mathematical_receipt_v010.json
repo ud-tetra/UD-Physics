@@ -1,0 +1,199 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-010",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Can conservative ternary coordination restore positive Gram balance through recursive subdivision?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "W",
+      "symbol": "W=[Q;P]",
+      "object_type": "phase lifted three-column field",
+      "domain": "R^(6x3)",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native amplitude",
+      "basis_orientation": "v0.9 Hadamard basis",
+      "metric_measure": "Euclidean",
+      "origin": "imported conditional",
+      "exact_expression": "G=W^TW",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "S=tr G"
+    },
+    {
+      "object_id": "g",
+      "symbol": "g=G/S",
+      "object_type": "normalized Gram",
+      "domain": "PSD 3x3 trace1",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "dimensionless",
+      "basis_orientation": "orthogonal equivariant",
+      "metric_measure": "trace",
+      "origin": "derived",
+      "exact_expression": "g'=tr(g²)g-g²",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "W"
+      ],
+      "normalization": "trace1"
+    },
+    {
+      "object_id": "J",
+      "symbol": "j_ij",
+      "object_type": "candidate spectral pair current",
+      "domain": "simplex of eigenvalues",
+      "codomain": "real",
+      "coefficient_domain": "real",
+      "units": "native correction rate",
+      "basis_orientation": "spectral",
+      "metric_measure": "stock fraction",
+      "origin": "assumed",
+      "exact_expression": "p_i p_j(p_j-p_i)",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "g"
+      ],
+      "normalization": "unit gain"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/TERNARY_SUPPORT_v0.9.md",
+      "version_or_commit": "d3472bcd244ca7b4bacb68ce71cda1647e419656",
+      "section_or_object_id": "Q169 quadratures and child Gram",
+      "source_status": "conditional exact"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/TERNARY_STABILIZATION_PROTOCOL_v0.10.md",
+      "version_or_commit": "4627212d68626e277eebbcd82770f1508d66f11b",
+      "section_or_object_id": "pre-execution design",
+      "source_status": "candidate choice"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "chosen position field, common skew transport, centroid subdivision"
+    },
+    {
+      "id": "A2",
+      "description": "pair mobility and equalizing sign, right feedback, chosen correction durations and shape-normalized readout"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "Gram invariance, spectral ODE comparison, recursion, exact pair-current checks",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "derive stabilization limits and threshold"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "child C_i eigenvalues 1,1,1/4; squared 1/16",
+    "reduced_expression": "T_c=2 ln16; T=3 ln31",
+    "factor_origins": [
+      "centroid child map",
+      "logistic bound epsilon=1/6",
+      "fixed-branch integrated ratio"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "chosen correction parameter and refinement depth; source phase distinct",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "spectral ODE and centroid child map",
+    "initial_phase": "coherent P=0 for shape",
+    "coupling": "candidate right feedback",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "W or coherent Q, normalized Gram",
+    "generator_or_update": "W'=W(cI-g)/2 plus optional skew left",
+    "initial_boundary_conditions": "full-rank tetrahedral shape; no fixed shared boundary",
+    "conservation_and_sources": "trace conserved during feedback; normalization is gauge",
+    "projection_and_kernel": "common phase collapse survives; rank invariant",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "design freeze before numerical replay; analytic fixed-branch diagnostic afterward",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "chosen equalizing sign and mobility, epsilon=1/6 and duration by bound"
+    ],
+    "search_domain_and_budget": "six paths x six configurations x32 stages",
+    "selection_criterion": "uniform positive min normalized eigenvalue",
+    "baseline": "unmodified, short correction, direct polar regularization"
+  },
+  "calculation_steps": [
+    "common skew no-go",
+    "pair current",
+    "logistic comparison",
+    "child Loewner bound",
+    "fixed-branch ratio threshold",
+    "RK4 replay"
+  ],
+  "result": {
+    "exact_expression": "m>=epsilon after correction if T>=3 log[(16/epsilon-3)/(1/epsilon-3)]; fixed branch T_c=2 log16",
+    "approximation": "min eigenvalue 0.2871109317, chi min 0.9924273076 fine corrected",
+    "units": "dimensionless",
+    "precision_and_error": "analytic exact, numerical uncertified",
+    "scope": "chosen shape-only recursive process, no conforming mesh or physical time",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic proof and constructor integer/numerical replay",
+      "command_or_proof_path": "audit_v010.js",
+      "source_revision": "4627212d68626e277eebbcd82770f1508d66f11b",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "common skew preserves anisotropy",
+    "reverse sign also conserves trace",
+    "rank zero not repaired",
+    "phase collapse survives",
+    "short correction fails",
+    "polar baseline immediate isotropy"
+  ],
+  "limitations": [
+    "no native selection",
+    "no conforming mesh closure",
+    "no physical rate or energy",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "candidate right-column feedback added to v0.9"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Audit source cross-column interaction, or test conforming shape-regular refinement and conventional null; separate multistate semantics OPEN. Claim held pending integration."
+}

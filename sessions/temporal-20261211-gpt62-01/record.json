@@ -58,10 +58,14 @@
     {
       "command": "audit_v09.js (connector JS)",
       "result": "PASS_SCOPED: exact integer relabeling, Gram and phase-pencil checks; analytic dynamics and recursion"
+    },
+    {
+      "command": "audit_v010.js (connector JS)",
+      "result": "PASS_SCOPED: 153 integer pair-current cases, 36 runs, 1152 stages; no computational advantage"
     }
   ],
-  "finding": "EXACT conditional ternary relational Gram, native Q169 vertex rank collapse despite conserved support, phase-lift Gram invariant but singular pencil counterexample, centroid split aggregate Gram 11/4 and recursive shape-collapse witness. Uniform nondegeneracy requires stronger matrix contract; native selector OPEN.",
-  "next_action": "Test phase/readout and shape-regular refinement admissibility, source-selected feedback and conventional baselines; >=3 class communication task remains OPEN. Claim held pending integration.",
+  "finding": "EXACT common-skew Gram-spectrum no-go; conditional pair-current equalizer preserves trace and rank, logistic floor, arbitrary child recursion guarantee, fixed-child threshold T_c=2 ln16. Numerical sufficient duration preserves min quality >0.992 across six paths. Phase and conforming mesh not closed; candidate constitutive selection OPEN.",
+  "next_action": "Audit source cross-column interaction, or test conforming shape-regular refinement and conventional null; separate multistate semantics OPEN. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
