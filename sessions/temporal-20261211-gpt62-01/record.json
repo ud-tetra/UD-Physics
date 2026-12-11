@@ -78,10 +78,14 @@
     {
       "command": "audit_v014.js (connector JS)",
       "result": "PASS_SCOPED: local/global Gram, 455 insertion cases, 16380 exact inverse checks, conforming no-go analytic"
+    },
+    {
+      "command": "audit_v015.js (connector JS)",
+      "result": "PASS_SCOPED: six exact shape spectra, 4680 cells, nested mesh, chain and compression/leakage identities"
     }
   ],
-  "finding": "EXACT three internal normals independent locally; shared reciprocal global map rank6 with force/dual torque constraints; conditional independent effort centroid unique; arbitrary repeated interior-only 1-to-4 conforming refinement cannot maintain uniform child Gram floor. Native demand and shape regular move OPEN.",
-  "next_action": "Test conforming face-splitting/edge bisection/1-to-8 and Q165 transport, plus reachable demand covariance source. Claim held pending integration.",
+  "finding": "EXACT boundary-refining ordered dyadic 1-to-8 construction with uniform Gram floor 1/7 and chi²>=216/343; unit stock map S^TS=2^k, normalized compression A/sqrt2 but leakage 14/42; no symmetry-equivariant central diagonal selection without extra state.",
+  "next_action": "Compare three diagonal propagators and symmetry-invariant observables, source-compatible metric or projected-memory closure without fitting. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
