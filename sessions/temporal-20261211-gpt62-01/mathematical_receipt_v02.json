@@ -1,0 +1,192 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-002",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Does the existing fixed-carrier skew-incidence generator give a face-dependent timing readout?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "A",
+      "symbol": "A",
+      "object_type": "linear generator",
+      "definition": "D-D^T signed simplicial incidence",
+      "domain": "R^23",
+      "codomain": "R^23",
+      "coefficient_domain": "integer entries, real flow",
+      "units": "native generator parameter",
+      "basis_orientation": "increasing vertex order",
+      "metric_measure": "unit Euclidean",
+      "origin": "imported",
+      "exact_expression": "A=D-D^T",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "unit coefficient metric"
+    },
+    {
+      "object_id": "M",
+      "symbol": "M",
+      "object_type": "top Laplacian",
+      "definition": "B3^T B3",
+      "domain": "R^2",
+      "codomain": "R^2",
+      "coefficient_domain": "integer",
+      "units": "native",
+      "basis_orientation": "0123,0124",
+      "metric_measure": "unit Euclidean",
+      "origin": "derived",
+      "exact_expression": "[[4,1],[1,4]]",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "A"
+      ],
+      "normalization": "none"
+    },
+    {
+      "object_id": "read",
+      "symbol": "x_B",
+      "object_type": "signed readout",
+      "definition": "top B projection of exp(sA)e_A",
+      "domain": "R",
+      "codomain": "R",
+      "coefficient_domain": "real",
+      "units": "native amplitude",
+      "basis_orientation": "0124",
+      "metric_measure": "unit Euclidean",
+      "origin": "derived under chosen preparation/readout",
+      "exact_expression": "(cos(s sqrt(5))-cos(s sqrt(3)))/2",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1",
+        "A2"
+      ],
+      "dependency_ids": [
+        "M"
+      ],
+      "normalization": "unit initial top A"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "experiments/cosmology-native-spatial/CELL_SUPPORT_INVARIANTS_v0.1.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Q165 Q169; Object and theorem",
+      "source_status": "existing conditional fixed-carrier generator"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "Fixed pure complex; unit metric; Q169 generator; no forcing after preparation"
+    },
+    {
+      "id": "A2",
+      "description": "Chosen unit top A excitation, signed top B observation; not calibrated"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "chain algebra and spectral decomposition",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "derive top-to-top transport and timing interval"
+    },
+    {
+      "technique": "physical calibration and nonlinear adaptation",
+      "applicability": "NA",
+      "purpose_or_na_reason": "not supplied"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "4+4-1 top-face union; 5+9+7+2",
+    "reduced_expression": "23 simplex registers",
+    "factor_origins": [
+      "unique simplex counts",
+      "four faces per tetrahedron",
+      "one shared face"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "continuous generator parameter",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "x'=Ax",
+    "initial_phase": null,
+    "coupling": "signed incidence",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "R^23",
+    "generator_or_update": "A=D-D^T",
+    "initial_boundary_conditions": "e_A, closed fixed complex",
+    "conservation_and_sources": "unit squared norm",
+    "projection_and_kernel": "top signed coefficient; lower-degree components not measured",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "no physical targets",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [],
+    "search_domain_and_budget": "four declared contact types",
+    "selection_criterion": "top port timing sensitivity",
+    "baseline": "two-mode oscillator and timing-aware propagator"
+  },
+  "calculation_steps": [
+    "D^2=0",
+    "A^2=-DD^T-D^TD",
+    "M=B3^T B3",
+    "spectral decomposition and cosine",
+    "local monotonicity proof",
+    "exact integer moments"
+  ],
+  "result": {
+    "exact_expression": "x_B=(cos(s sqrt(5))-cos(s sqrt(3)))/2; x_B''(0)=-1; no cross readout for edge/vertex/disjoint controls",
+    "approximation": null,
+    "units": "native amplitude",
+    "precision_and_error": "exact derivation and integer moments",
+    "scope": "fixed-carrier generator and chosen signed top ports",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "constructor exact integer replay",
+      "command_or_proof_path": "audit_v02.js",
+      "source_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "single-port readout not globally injective",
+    "ordinary coupled oscillators reproduce top response",
+    "edge/vertex contact top port identically zero"
+  ],
+  "limitations": [
+    "no native XOR equivalence",
+    "no selected external port or clock calibration",
+    "no adaptation or consciousness",
+    "repo validation NOT_RUN"
+  ],
+  "changed_dependencies": [],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "source port injection and detector; test equal-resource temporal histories and observability"
+}
