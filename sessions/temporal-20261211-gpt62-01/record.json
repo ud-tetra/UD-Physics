@@ -30,10 +30,14 @@
     {
       "command": "audit_v02.js (executed as JavaScript function in connector runtime)",
       "result": "PASS_SCOPED: 68 top moment pairs, 109 boundary nilpotency columns, 2999 skew entries"
+    },
+    {
+      "command": "audit_v03.js (executed in connector JS)",
+      "result": "PASS_SCOPED: Gram determinant 15; 128-step sweep; contrast, budget and collision checks at 1e-12"
     }
   ],
-  "finding": "EXACT conditional Q169 face-incidence timing channel: top block A^2=-[[4,1],[1,4]], cross readout (cos(s sqrt(5))-cos(s sqrt(3)))/2, locally injective signed timing readout, zero top cross signal for edge/vertex/disjoint controls. Conventional oscillator null exact. Previous identity-gap and assumed XOR results preserved.",
-  "next_action": "Source signed injection and detector; test equal-resource temporal histories, observability and finite precision. No physical clock bridge or adaptive write rule established. Claim held pending integration.",
+  "finding": "EXACT conditional ideal-pulse history discrimination at matched pairwise-lag stock, receiver contrast >1/48; rank-four reachable state; exact six-pulse positive equal-budget full-state collision. Conventional oscillator null exact. No adaptive memory.",
+  "next_action": "source state-dependent write/read and persistent adaptation; preregister controlled held-out tests; claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
