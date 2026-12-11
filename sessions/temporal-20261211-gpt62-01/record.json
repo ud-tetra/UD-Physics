@@ -34,10 +34,14 @@
     {
       "command": "audit_v03.js (executed in connector JS)",
       "result": "PASS_SCOPED: Gram determinant 15; 128-step sweep; contrast, budget and collision checks at 1e-12"
+    },
+    {
+      "command": "audit_v04.js (executed in connector JS)",
+      "result": "PASS_SCOPED: RK4 step refinement, reset/no-read/no-write/frozen controls, idle retention, stock checks"
     }
   ],
-  "finding": "EXACT conditional ideal-pulse history discrimination at matched pairwise-lag stock, receiver contrast >1/48; rank-four reachable state; exact six-pulse positive equal-budget full-state collision. Conventional oscillator null exact. No adaptive memory.",
-  "next_action": "source state-dependent write/read and persistent adaptation; preregister controlled held-out tests; claim held pending integration.",
+  "finding": "EXACT conditional local adaptive seam candidate: matched mirror training yields r_A>=1/1024 and r_B=-r_A; identical fresh probe after amplitude reset has curvature contrast -4 tanh(r_A). Candidate continuous mask and write law not native; restricted top-face lane, extra memory, reset/energy OPEN. Conventional adaptive null exact.",
+  "next_action": "derive source-selected write/read and resource/reset closure; test reversal/leakage/finite precision; preregister matched baseline; claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",

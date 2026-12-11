@@ -1,0 +1,221 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-004",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Can a local retained seam state causally alter response after transient reset?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "x",
+      "symbol": "x=(a,b,f,p,q)",
+      "object_type": "amplitude state",
+      "definition": "restricted top-face lane, two top coordinates, shared face, two normalized exclusive face sums",
+      "domain": "R^5",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native amplitude",
+      "basis_orientation": "ascending top orientation; shared sign -1",
+      "metric_measure": "unit Euclidean",
+      "origin": "assumed lane restriction; source geometry",
+      "exact_expression": "S=x^T x",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "orthonormal face sums"
+    },
+    {
+      "object_id": "r",
+      "symbol": "r",
+      "object_type": "retained scalar",
+      "definition": "integrated unweighted signed reference seam current contrast",
+      "domain": "R",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "dimensionless normalized model",
+      "basis_orientation": "exchange-odd",
+      "metric_measure": "no memory energy metric",
+      "origin": "assumed",
+      "exact_expression": "r'=-2f(a-b)",
+      "source_refs": [
+        "S2",
+        "S3"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "x"
+      ],
+      "normalization": "chosen unit write gain"
+    },
+    {
+      "object_id": "m",
+      "symbol": "m=tanh(r)",
+      "object_type": "feedback map",
+      "definition": "bounded opposing shared-incidence gain shift",
+      "domain": "R",
+      "codomain": "(-1,1)",
+      "coefficient_domain": "real",
+      "units": "dimensionless",
+      "basis_orientation": "exchange-odd",
+      "metric_measure": "NA",
+      "origin": "assumed",
+      "exact_expression": "g_A=1+m;g_B=1-m",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "r"
+      ],
+      "normalization": "chosen unit gain"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "experiments/cosmology-native-spatial/CELL_SUPPORT_INVARIANTS_v0.1.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Q165 Q169",
+      "source_status": "conditional fixed carrier"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "artifacts/20261116-chatgpt-edgeprep-6c91/exact-orbit-v0.6/inputs/packet_modulation_layer.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "2–3 generic update and modulation",
+      "source_status": "generic proposal, not constitutive selection"
+    },
+    {
+      "source_id": "S3",
+      "url_or_repo_path": "experiments/geometry-contact-source-gate/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Q167 and missing transition receipt",
+      "source_status": "binary mask conditional; continuous write not supplied"
+    },
+    {
+      "source_id": "S4",
+      "url_or_repo_path": "experiments/qpb1-source-reservoir/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "3–5 reset and export",
+      "source_status": "conditional reservoir proposal"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "restricted top-face lane with unit metric; no lower degree coupling during test"
+    },
+    {
+      "id": "A2",
+      "description": "continuous opposing weights, local unweighted reference current write, added retained scalar, ideal zero leakage"
+    },
+    {
+      "id": "A3",
+      "description": "externally chosen unit training, reset only amplitudes, fresh identical input"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "local skew stock balance, equivariance, ODE inequality",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "prove adaptive response after reset"
+    },
+    {
+      "technique": "physical calibration and energy",
+      "applicability": "NA",
+      "purpose_or_na_reason": "no memory resource model or measurements"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "h²/16 with h=1/8",
+    "reduced_expression": "1/1024",
+    "factor_origins": [
+      "chosen h",
+      "stock-derived inequalities"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "dimensionless continuous generator parameter",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "nonlinear ODE in report",
+    "initial_phase": null,
+    "coupling": "assumed state-dependent local weights and write",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "R^5 times R",
+    "generator_or_update": "skew amplitude ODE coupled to r'=-2f(a-b)",
+    "initial_boundary_conditions": "unit mirror training; external reset; common probe",
+    "conservation_and_sources": "amplitude norm conserved between preparations; memory energy not modeled",
+    "projection_and_kernel": "signed top A amplitude, curvature",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "exploratory design, no empirical targets; no held-out score",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "chosen tanh and unit gain, h=1/8; not fitted"
+    ],
+    "search_domain_and_budget": "two mirror preparations and ablation controls",
+    "selection_criterion": "retained-response difference after transient reset",
+    "baseline": "conventional adaptive oscillator, fixed/reset/no-write/no-read controls"
+  },
+  "calculation_steps": [
+    "skew stock proof",
+    "exchange symmetry",
+    "training inequality",
+    "reset curvature witness",
+    "RK4 refinement and controls"
+  ],
+  "result": {
+    "exact_expression": "r_A>=1/1024; r_B=-r_A; curvature contrast=-4 tanh(r_A)",
+    "approximation": -0.00048051312153019055,
+    "units": "native amplitude/parameter",
+    "precision_and_error": "exact inequalities; numerical RK4 not certified",
+    "scope": "candidate restricted lane and assumed write/read/reset only",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic proof and constructor numerical replay",
+      "command_or_proof_path": "audit_v04.js",
+      "source_revision": "004ed8fe5a8b1b869e83d34ecac4763bc23ebe9b",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "fixed-state reset has no contrast",
+    "no-write and no-read remove effect",
+    "weighted face column need not be closed under full lower-degree coupling",
+    "conventional adaptive system exact null"
+  ],
+  "limitations": [
+    "not native constitutive law",
+    "added memory storage and no energy metric",
+    "reset external",
+    "no held-out evaluation",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "derive source-selected write/read and resource/reset closure; test reversal/leakage/finite precision; preregister matched baseline"
+}
