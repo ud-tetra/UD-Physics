@@ -1,0 +1,195 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-008",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Can two separate adaptive carriers coordinate a binary convention and recover after wire inversion?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "r",
+      "symbol": "r_S,r_R",
+      "object_type": "separate memories",
+      "definition": "two v0.7 seam scalars per agent",
+      "domain": "R^2 x R^2",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native amplitude",
+      "basis_orientation": "leaf to center",
+      "metric_measure": "squared norm",
+      "origin": "assumed extension",
+      "exact_expression": "v0.7 local reciprocal law",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "unit preparation"
+    },
+    {
+      "object_id": "q",
+      "symbol": "q",
+      "object_type": "reward",
+      "definition": "1 iff guess equals context",
+      "domain": "F2",
+      "codomain": "F2",
+      "coefficient_domain": "F2",
+      "units": "dimensionless",
+      "basis_orientation": "binary labels",
+      "metric_measure": "NA",
+      "origin": "assumed",
+      "exact_expression": "q=1 iff k XOR l XOR n=0",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [],
+      "normalization": "binary"
+    },
+    {
+      "object_id": "e",
+      "symbol": "e",
+      "object_type": "evidence",
+      "definition": "receiver action if success, opposite if failure",
+      "domain": "F2",
+      "codomain": "F2",
+      "coefficient_domain": "F2",
+      "units": "dimensionless",
+      "basis_orientation": "binary",
+      "metric_measure": "NA",
+      "origin": "derived",
+      "exact_expression": "e=k_eff XOR n",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "q"
+      ],
+      "normalization": "none"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/MULTISEAM_CONTEXT_v0.7.md",
+      "version_or_commit": "7383d0df7c97842fc00e0dd2d49823d7eac23ed6",
+      "section_or_object_id": "full carrier and curvature",
+      "source_status": "conditional candidate"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/CONVENTION_PROTOCOL_v0.8.md",
+      "version_or_commit": "adf5d4874d61219db0f9fa35b46575b446a8783c",
+      "section_or_object_id": "design",
+      "source_status": "pre-execution registration"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "two independent v0.7 networks, ideal probe and reset/export, unit pulse, leaky memory"
+    },
+    {
+      "id": "A2",
+      "description": "binary bijections, shared informative reward, exploration, iid symmetric channel noise, frozen sender after inversion"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "binary permutation symmetry, likelihood, ODE replay",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "identifiability, coordination and conventional null"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "(15/16)^2+(1/16)^2",
+    "reduced_expression": "113/128",
+    "factor_origins": [
+      "exploration and matched deviations"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "dimensionless continuous and external episode",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "pulse 1/8 then idle1 or idle9/8",
+    "initial_phase": null,
+    "coupling": "assumed reward adapter",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "two R^31 x R^2 plus sink ledgers",
+    "generator_or_update": "v0.7 ODE and designed policy",
+    "initial_boundary_conditions": "zero memory, seed, frozen sender and wire inversion",
+    "conservation_and_sources": "per-agent stock ledger",
+    "projection_and_kernel": "curvature sign; binary permutation ambiguity",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "design registered before run; no fit",
+    "known_targets": [
+      "binary feedback and channel model"
+    ],
+    "fitted_parameters_or_formula_choices": [
+      "chosen policy not fitted"
+    ],
+    "search_domain_and_budget": "64 x160 x14 episodes",
+    "selection_criterion": "greedy agreement and recovery",
+    "baseline": "EMA, inference, no/random feedback, frozen receiver"
+  },
+  "calculation_steps": [
+    "paired-world ambiguity",
+    "feedback evidence",
+    "stock bound",
+    "registered replay"
+  ],
+  "result": {
+    "exact_expression": "unlabeled average success 1/2; e=k_eff XOR n",
+    "approximation": "64/64 final agreement/reversal; 62/64 clean and 61/64 noisy sustained; EMA same",
+    "units": "native/count",
+    "precision_and_error": "proof exact; RK4 uncertified",
+    "scope": "engineered binary task",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic proof and constructor replay",
+      "command_or_proof_path": "audit_v08.js",
+      "source_revision": "adf5d4874d61219db0f9fa35b46575b446a8783c",
+      "actual_result": "PASS_SCOPED; NO_ADVANTAGE",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "binary feedback reveals label",
+    "EMA identical decisions",
+    "conventional inference faster"
+  ],
+  "limitations": [
+    "no native feedback or physical channel",
+    "no resource match",
+    "repo tests NOT_RUN",
+    "bulk full traces not committed"
+  ],
+  "changed_dependencies": [
+    "external binary policy adapter"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Three-or-more classes with ambiguous feedback; observer invariant reconstruction and equal-information baseline; separate changing-context filter test. Claim held pending integration. Bulk trace capture not committed; regenerate via audit."
+}

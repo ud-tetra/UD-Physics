@@ -50,10 +50,14 @@
     {
       "command": "audit_v07.js (connector JS)",
       "result": "PASS_SCOPED: 128 synthetic histories, 4096 cycles, 768 probes; baseline advantage not established"
+    },
+    {
+      "command": "audit_v08.js (connector JS)",
+      "result": "PASS_SCOPED: 143360 episodes, zero EMA action/greedy disagreements, zero integration-refinement action/greedy disagreements; NO_ADVANTAGE"
     }
   ],
-  "finding": "EXACT conditional multi-seam stock balance and probe curvature; NUMERICAL context score 115/128, equal EMA and inferior majority 251/256 half-credit. No emergent symbols or unique advantage.",
-  "next_action": "changing-context and independently adaptive sender/receiver code tests; optimal sequential filter and matched baseline; claim held pending integration.",
+  "finding": "EXACT conditional unlabeled binary permutation ambiguity and feedback inference; NUMERICAL 64/64 final acquisition/reversal, 62/64 clean and 61/64 noisy sustained recovery; EMA identical decisions; inference faster. Engineered binary coordination, not emergent vocabulary.",
+  "next_action": "Three-or-more classes with ambiguous feedback; observer invariant reconstruction and equal-information baseline; separate changing-context filter test. Claim held pending integration. Bulk trace capture not committed; regenerate via audit.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
