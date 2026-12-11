@@ -66,10 +66,14 @@
     {
       "command": "audit_v011.js (connector JS)",
       "result": "PASS_SCOPED: native projector identities, 125 frame readout cases, 625 coefficient tuples and exact aliases"
+    },
+    {
+      "command": "audit_v012.js (connector JS)",
+      "result": "PASS_SCOPED: 250 exact derivative checks, 48 runs, 294912 steps; passive sign no-go"
     }
   ],
-  "finding": "EXACT native opposite-pair stocks conserved; equal matching stocks can hide rank collapse, all six scalar lifted edge stocks can hide column rank. Vector quadratures reconstruct Gram. Conditional cubic uniqueness up to sign/gain; native equalization selection OPEN.",
-  "next_action": "Test source-compatible vector-valued readout and cross-column coupling; conforming shape regularity separate; multistate communication OPEN. Claim held pending integration.",
+  "finding": "EXACT conditional passive reciprocal spectral actuator and low-storage rank barrier; opposite nonnegative squared potentials equally compatible with passivity; cubic is overdamped approximation with finite-lag bound. Native directional selection OPEN.",
+  "next_action": "Source or independently discriminate correlation vs area potential under actual face/seam coupling; phase/common-frame and conforming refinement open. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
