@@ -46,10 +46,14 @@
     {
       "command": "audit_v06.js (connector JS)",
       "result": "PASS_SCOPED: full-carrier controls, 8 repeated runs/4608 cycles, 32/64 RK4, stock ledger"
+    },
+    {
+      "command": "audit_v07.js (connector JS)",
+      "result": "PASS_SCOPED: 128 synthetic histories, 4096 cycles, 768 probes; baseline advantage not established"
     }
   ],
-  "finding": "EXACT conditional full-carrier reciprocal actual-current stock law and swap ledger; receiver curvature linear in retained r while local contrast cubic; lower degrees excited; bounded memory under stated repeated preparation, reversal numerical in 3 cycles.",
-  "next_action": "multi-seam reciprocal network, held-out communication task and matched baseline; claim held pending integration.",
+  "finding": "EXACT conditional multi-seam stock balance and probe curvature; NUMERICAL context score 115/128, equal EMA and inferior majority 251/256 half-credit. No emergent symbols or unique advantage.",
+  "next_action": "changing-context and independently adaptive sender/receiver code tests; optimal sequential filter and matched baseline; claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
