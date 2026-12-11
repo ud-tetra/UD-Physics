@@ -26,10 +26,14 @@
       "command": "python3 -m unittest discover -s tests -v",
       "result": "NOT_RUN",
       "reason": "Repository not checked out in compute runtime"
+    },
+    {
+      "command": "audit_v02.js (executed as JavaScript function in connector runtime)",
+      "result": "PASS_SCOPED: 68 top moment pairs, 109 boundary nilpotency columns, 2999 skew entries"
     }
   ],
-  "finding": "EXACT conditional identity-gap invariance; assumed seam swap/write noncommutation; parity-aware replay reproduces all tested paths. Native constitutive law OPEN.",
-  "next_action": "Review source gate and exact toy; source a face-local rule, then compare matched conventional baseline. Claim held pending integration.",
+  "finding": "EXACT conditional Q169 face-incidence timing channel: top block A^2=-[[4,1],[1,4]], cross readout (cos(s sqrt(5))-cos(s sqrt(3)))/2, locally injective signed timing readout, zero top cross signal for edge/vertex/disjoint controls. Conventional oscillator null exact. Previous identity-gap and assumed XOR results preserved.",
+  "next_action": "Source signed injection and detector; test equal-resource temporal histories, observability and finite precision. No physical clock bridge or adaptive write rule established. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
