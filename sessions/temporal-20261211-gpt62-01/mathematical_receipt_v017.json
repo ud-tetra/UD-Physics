@@ -1,0 +1,215 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-017",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Can the native parity fiber determine a midpoint refinement diagonal without hidden choices?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "f",
+      "symbol": "f(theta)",
+      "object_type": "equivariant partial selector",
+      "definition": "minority matching or HOLD",
+      "domain": "F2^3",
+      "codomain": "three matchings plus HOLD",
+      "coefficient_domain": "finite",
+      "units": "categorical",
+      "basis_orientation": "matching order 01|23,02|13,03|12",
+      "metric_measure": "none",
+      "origin": "derived under S4 covariance",
+      "exact_expression": "unique maximal domain for S3; HOLD at 000,111",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "none"
+    },
+    {
+      "object_id": "r",
+      "symbol": "r",
+      "object_type": "pointed matching register",
+      "definition": "one of three matching labels",
+      "domain": "D",
+      "codomain": "D",
+      "coefficient_domain": "finite",
+      "units": "categorical",
+      "basis_orientation": "simultaneous permutation",
+      "metric_measure": "none",
+      "origin": "candidate",
+      "exact_expression": "min size3; choose r on uniform theta",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "f"
+      ],
+      "normalization": "none"
+    },
+    {
+      "object_id": "R",
+      "symbol": "R_i(s)",
+      "object_type": "scaled coherent response",
+      "definition": "sum of face 013 and 023 columns at 012",
+      "domain": "native s",
+      "codomain": "real",
+      "coefficient_domain": "real",
+      "units": "native amplitude",
+      "basis_orientation": "ascending faces",
+      "metric_measure": "unit",
+      "origin": "derived",
+      "exact_expression": "R1=-R0,R2=0; separated at 1/2",
+      "source_refs": [
+        "S3"
+      ],
+      "assumption_ids": [
+        "A3"
+      ],
+      "dependency_ids": [],
+      "normalization": "sqrt2 times unit preparation response"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "experiments/ud-native-orbit-arithmetic/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "matching action",
+      "source_status": "exact kinematics"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "experiments/klein-tetra-face-flip-20261103/FRAME_COUPLED_PARITY_CLOCK_v1.4.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "frame capacity and source gap",
+      "source_status": "conditional"
+    },
+    {
+      "source_id": "S3",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/PROJECTED_MEMORY_DIAGONAL_GATE_v0.16.md",
+      "version_or_commit": "4aab9e9667b69d15ff417cc04f88d662a3c2273b",
+      "section_or_object_id": "moments and fixed ports",
+      "source_status": "conditional exact"
+    },
+    {
+      "source_id": "S4",
+      "url_or_repo_path": "experiments/action-normalization-audit/sources/ledger_v0.85.json",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Q194-Q210",
+      "source_status": "conditional endpoint; no native refinement event"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "full S4 matching covariance; invariant HOLD outcome"
+    },
+    {
+      "id": "A2",
+      "description": "operational pointed register and chosen minority fallback, not sourced"
+    },
+    {
+      "id": "A3",
+      "description": "fixed normalized midpoint geometry, unit Q169, coherent signed face probe at native 1/2"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "stabilizer orbit classification, exact enumeration, rational Taylor interval, covariance",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "selector and hidden state discriminant"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "2*2; 6/8; 4^8",
+    "reduced_expression": "4 maps; 3/4 label coverage; 65536 checked",
+    "factor_origins": [
+      "two nonuniform S3 orbits",
+      "two symmetric HOLD labels",
+      "four possible outputs per label"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "native generator parameter only",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "selector not event rule",
+    "initial_phase": null,
+    "coupling": "coherent probe",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "Theta, candidate D register, prior 67D fine state",
+    "generator_or_update": "minority partial map; fixed Q169 probe",
+    "initial_boundary_conditions": "unit coherent input; pointer optional",
+    "conservation_and_sources": "no cross-move stock law",
+    "projection_and_kernel": "finite diagonal discrimination and ensemble covariance",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "exploratory exact and diagnostic time chosen; no empirical fit",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "HOLD outcome, fixed probe and time, optional uniform ensemble"
+    ],
+    "search_domain_and_budget": "65536 maps, exact moments through16",
+    "selection_criterion": "equivariance and distinct intervals",
+    "baseline": "ordinary finite group action and linear response"
+  },
+  "calculation_steps": [
+    "stabilizer argument",
+    "S3/C3 enumeration",
+    "register lower bound",
+    "source audit",
+    "coherent probe and interval",
+    "persistent vs redraw covariance"
+  ],
+  "result": {
+    "exact_expression": "4 S3 maps, no total; 3-pointer sufficient conditional; one-probe nonzero separation; covariance Sigma=(1/16)[[2,1],[1,2]]",
+    "approximation": null,
+    "units": "categorical/native",
+    "precision_and_error": "exact enumeration and rational tail",
+    "scope": "conditional finite selector and fixed probe",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic proof and constructor exact replay",
+      "command_or_proof_path": "audit_v017.js results_v016.json",
+      "source_revision": "4aab9e9667b69d15ff417cc04f88d662a3c2273b",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "symmetric labels force HOLD",
+    "orientation-only covariance underdetermined",
+    "native endpoint not move",
+    "independent redraw differs from retained pointer"
+  ],
+  "limitations": [
+    "no physical register or event law",
+    "no multilevel test yet",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "partial parity selector and improved probe"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Two-level composed isometric embedding and memory/diagonal history observability, fixed chart and exact ranks; no source selector promotion. Claim held pending integration."
+}
