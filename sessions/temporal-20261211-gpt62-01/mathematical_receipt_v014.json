@@ -1,0 +1,207 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-014",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Does recursive four-child connectivity force independent directional demands and persistent conforming geometry?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "n",
+      "symbol": "n_ij",
+      "object_type": "shared face area vector",
+      "definition": "outward area vector from child i",
+      "domain": "R^3",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "area",
+      "basis_orientation": "Euclidean parent barycentric",
+      "metric_measure": "Euclidean",
+      "origin": "derived",
+      "exact_expression": "3V(t_j g_i-t_i g_j)",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "actual area"
+    },
+    {
+      "object_id": "L",
+      "symbol": "L",
+      "object_type": "reciprocal vector service map",
+      "definition": "one scalar per shared face, opposite normal contributions",
+      "domain": "R^6",
+      "codomain": "R^12",
+      "coefficient_domain": "real",
+      "units": "area times effort",
+      "basis_orientation": "outward child normals",
+      "metric_measure": "unit effort",
+      "origin": "assumed port, derived rank",
+      "exact_expression": "rank6; sum f=0; sum w cross f=0",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "n"
+      ],
+      "normalization": "raw area vectors"
+    },
+    {
+      "object_id": "m",
+      "symbol": "m",
+      "object_type": "normalized geometric minimum eigenvalue",
+      "definition": "lambda_min(G)/tr G",
+      "domain": "positive 3x3 Gram",
+      "codomain": "real",
+      "coefficient_domain": "real",
+      "units": "dimensionless",
+      "basis_orientation": "orthogonal invariant",
+      "metric_measure": "trace normalization",
+      "origin": "derived",
+      "exact_expression": "uniform m>=epsilon impossible under indefinitely repeated interior-only 1-to-4",
+      "source_refs": [
+        "S1",
+        "S3"
+      ],
+      "assumption_ids": [
+        "A1",
+        "A3"
+      ],
+      "dependency_ids": [],
+      "normalization": "unit trace"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "experiments/four-cell-tetrahedron/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "shared faces and recursive geometry",
+      "source_status": "exact conditional geometry"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/SHARED_FACE_COFACTOR_GATE_v0.13.md",
+      "version_or_commit": "50d27aacf9376178578d138e899f5bca89849e2c",
+      "section_or_object_id": "area-vector service model",
+      "source_status": "candidate readout"
+    },
+    {
+      "source_id": "S3",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/TERNARY_SUPPORT_v0.9.md",
+      "version_or_commit": "d3472bcd244ca7b4bacb68ce71cda1647e419656",
+      "section_or_object_id": "geometric Gram and volume",
+      "source_status": "conditional exact"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "nondegenerate Euclidean parent, positive barycentric insertion"
+    },
+    {
+      "id": "A2",
+      "description": "one shared scalar per face, equal/opposite vector contributions, independently tested local unit covariance effort"
+    },
+    {
+      "id": "A3",
+      "description": "all cells recursively split 1-to-4, no old face subdivision or old vertex movement"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "barycentric normal frame, rank, dual balance, Jensen and geometric contradiction",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "derive local/global compatibility and uniform shape obstruction"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "4 cells x3 local ports /2",
+    "reduced_expression": "6 shared controls",
+    "factor_origins": [
+      "child adjacency K4",
+      "shared interface counted once"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "recursive depth only",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "interior insertion",
+    "initial_phase": null,
+    "coupling": "conditional scalar face service",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "four child vector demands, six scalar controls, geometric Gram",
+    "generator_or_update": "static service map and recursive geometric split",
+    "initial_boundary_conditions": "fixed outer faces",
+    "conservation_and_sources": "equal/opposite vector contributions; no physical stock law",
+    "projection_and_kernel": "rank6 in balanced dimension9",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "exploratory exact analysis; no target",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "unit scalar effort and local isotropic demands; not fitted"
+    ],
+    "search_domain_and_budget": "455 insertion cases, 16380 duality checks",
+    "selection_criterion": "compatibility and shape persistence",
+    "baseline": "conventional barycentric finite-element geometry and truss equilibrium"
+  },
+  "calculation_steps": [
+    "local inverse",
+    "global rank and constraints",
+    "centroid objective",
+    "minimax shape",
+    "uniform shape contradiction"
+  ],
+  "result": {
+    "exact_expression": "rank L=6; sum local effort>=9 (regular units); no uniform m>0 under repeated interior-only 1-to-4",
+    "approximation": null,
+    "units": "typed geometric and normalized",
+    "precision_and_error": "exact analytic, integer checks, cost grid numerical",
+    "scope": "declared ports and conforming move only",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic and constructor replay",
+      "command_or_proof_path": "audit_v014.js",
+      "source_revision": "50d27aacf9376178578d138e899f5bca89849e2c",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "independent local service incompatible globally",
+    "centroid minimizes local cost yet flattens descendants",
+    "arbitrary interior point cannot ensure uniform floor"
+  ],
+  "limitations": [
+    "no native workload or physical metric",
+    "no conforming alternative tested",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "shared scalar reciprocity and general interior insertion"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Test conforming face-splitting/edge bisection/1-to-8 and Q165 transport, plus reachable demand covariance source. Claim held pending integration."
+}

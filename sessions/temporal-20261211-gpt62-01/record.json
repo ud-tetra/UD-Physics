@@ -74,10 +74,14 @@
     {
       "command": "audit_v013.js (connector JS)",
       "result": "PASS_SCOPED: 125 exact cross-product cases, 465 simplex grid cases, 9 recursive diagnostics"
+    },
+    {
+      "command": "audit_v014.js (connector JS)",
+      "result": "PASS_SCOPED: local/global Gram, 455 insertion cases, 16380 exact inverse checks, conforming no-go analytic"
     }
   ],
-  "finding": "EXACT shared-face scalar connectivity no-go, four-face normal Gram adj(G), isotropic prescribed flux minimum effort D=1/product p>=27 and conditional positive cubic gradient under declared mobility. Native operational demand and actuator remain OPEN.",
-  "next_action": "Audit source for independent directional demand and effort metric, register geometric three-port deformation discriminant; conforming/phase/semantic tasks remain OPEN. Claim held pending integration.",
+  "finding": "EXACT three internal normals independent locally; shared reciprocal global map rank6 with force/dual torque constraints; conditional independent effort centroid unique; arbitrary repeated interior-only 1-to-4 conforming refinement cannot maintain uniform child Gram floor. Native demand and shape regular move OPEN.",
+  "next_action": "Test conforming face-splitting/edge bisection/1-to-8 and Q165 transport, plus reachable demand covariance source. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
