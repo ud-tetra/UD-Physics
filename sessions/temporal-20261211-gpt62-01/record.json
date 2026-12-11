@@ -82,10 +82,14 @@
     {
       "command": "audit_v015.js (connector JS)",
       "result": "PASS_SCOPED: six exact shape spectra, 4680 cells, nested mesh, chain and compression/leakage identities"
+    },
+    {
+      "command": "audit_v016.js (connector JS)",
+      "result": "PASS_SCOPED: all three diagonal carriers, exact BigInt rank closure, moments and finite response discriminant"
     }
   ],
-  "finding": "EXACT boundary-refining ordered dyadic 1-to-8 construction with uniform Gram floor 1/7 and chi²>=216/343; unit stock map S^TS=2^k, normalized compression A/sqrt2 but leakage 14/42; no symmetry-equivariant central diagonal selection without extra state.",
-  "next_action": "Compare three diagonal propagators and symmetry-invariant observables, source-compatible metric or projected-memory closure without fitting. Claim held pending integration.",
+  "finding": "EXACT projected memory M=L^T exp(tH)L; 34 minimal LTI kernel states, 49 full reachable, 18 decoupled. Three diagonal choices differ in fixed face ports at fourth derivative, vertex block sixth; invariant traces/top return same by conjugacy. Native selector OPEN.",
+  "next_action": "Audit parity/seam state selector or restrict observables; derive multilevel memory composition and held-out boundary predictions. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
