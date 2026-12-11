@@ -1,0 +1,13 @@
+{
+  "record_type": "claim",
+  "schema_version": 1,
+  "task": "temporal-continuity-gate",
+  "session": "temporal-20261211-gpt62-01",
+  "created_at": "2026-12-11T05:05:00Z",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "owned_paths": [
+    "sessions/temporal-20261211-gpt62-01/"
+  ],
+  "protocol_version": 2,
+  "status": "held"
+}
