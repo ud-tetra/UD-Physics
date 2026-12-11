@@ -42,10 +42,14 @@
     {
       "command": "audit_v05.js (connector JS)",
       "result": "PASS_SCOPED: 36 runs, 15360 cycles, exact integer reversal inequality, numerical perturbation and refinement checks"
+    },
+    {
+      "command": "audit_v06.js (connector JS)",
+      "result": "PASS_SCOPED: full-carrier controls, 8 repeated runs/4608 cycles, 32/64 RK4, stock ledger"
     }
   ],
-  "finding": "EXACT conditional original unbounded r under repeated A; candidate leak lambda=1/4 yields |r_post|<=1/5, |r_train|<=79/320 and reversal <=31 cycles under bounded per-cycle error <=1/4096. Numerical all five leak variants reverse in 3 cycles; original no reversal in tested 64/512 opposite cycles.",
-  "next_action": "Source actual weighted current write/read, reciprocal memory resource and reset export; investigate multi-seam communication under matched conventional baselines. Claim held pending integration.",
+  "finding": "EXACT conditional full-carrier reciprocal actual-current stock law and swap ledger; receiver curvature linear in retained r while local contrast cubic; lower degrees excited; bounded memory under stated repeated preparation, reversal numerical in 3 cycles.",
+  "next_action": "multi-seam reciprocal network, held-out communication task and matched baseline; claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
