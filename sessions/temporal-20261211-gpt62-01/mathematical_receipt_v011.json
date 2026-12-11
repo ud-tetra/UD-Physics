@@ -1,0 +1,207 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-011",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Do native opposite-edge sectors select the stabilizing ternary current and determine spatial rank?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "M",
+      "symbol": "M_i",
+      "object_type": "native paired projector",
+      "definition": "R_i+J R_i J^T",
+      "domain": "R^15",
+      "codomain": "R^15",
+      "coefficient_domain": "rational",
+      "units": "dimensionless",
+      "basis_orientation": "ascending signed simplices",
+      "metric_measure": "unit Euclidean",
+      "origin": "imported",
+      "exact_expression": "[A,M_i]=0, rank4",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "J=A/2"
+    },
+    {
+      "object_id": "t",
+      "symbol": "t_e",
+      "object_type": "edge scalar readout",
+      "definition": "squared edge and J-edge quadrature vector norms",
+      "domain": "R^3x3 times R^3x3",
+      "codomain": "nonnegative real",
+      "coefficient_domain": "real",
+      "units": "native squared amplitude",
+      "basis_orientation": "opposite pair ordered signed edge frame",
+      "metric_measure": "Euclidean",
+      "origin": "derived under positional model",
+      "exact_expression": "t_e=E_e H E_e^T",
+      "source_refs": [
+        "S1",
+        "S3"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "M"
+      ],
+      "normalization": "E^TE=I"
+    },
+    {
+      "object_id": "F",
+      "symbol": "F_i",
+      "object_type": "polynomial conservative flow",
+      "definition": "S3-equivariant face-invariant degree<=3 simplex field",
+      "domain": "2-simplex",
+      "codomain": "tangent",
+      "coefficient_domain": "real",
+      "units": "correction rate",
+      "basis_orientation": "unordered triple",
+      "metric_measure": "normalized stock",
+      "origin": "derived under assumptions",
+      "exact_expression": "k p_i(sum_j p_j²-p_i)",
+      "source_refs": [
+        "S2",
+        "S3"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [],
+      "normalization": "sum p=1"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "experiments/klein-tetra-face-flip-20261103/NATIVE_EIGHT_PROJECTOR_LEAKAGE_v1.1.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Theorems A,B",
+      "source_status": "exact conditional projector dynamics"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "experiments/ud-native-orbit-arithmetic/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "matching action",
+      "source_status": "finite kinematics"
+    },
+    {
+      "source_id": "S3",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/TERNARY_STABILIZATION_v0.10.md",
+      "version_or_commit": "19bf82daf6b968c916e462bd6a010141e9a180c6",
+      "section_or_object_id": "candidate exchange",
+      "source_status": "conditional model"
+    },
+    {
+      "source_id": "S4",
+      "url_or_repo_path": "artifacts/20261117-codex-c06-pair-actuation-8f47/pair-balance-replay/files/UD_C06_PAIR_BALANCE_ACTUATION_v0.14.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "actuation gate",
+      "source_status": "conditional source audit"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "v0.9 three-column geometric gradient-sector interpretation"
+    },
+    {
+      "id": "A2",
+      "description": "polynomial degree<=3, all permutation equivariance, trace conservation and face invariance"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "signed incidence, projectors, tight frame, polynomial invariant classification",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "native exchange and readout sufficiency"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "3 matchings x4 dimensions",
+    "reduced_expression": "12 active paired dimensions",
+    "factor_origins": [
+      "two edges and two J images per matching"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "native generator parameter, separate correction rate",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "Q169; candidate cubic field",
+    "initial_phase": null,
+    "coupling": "native no intermatching exchange",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "C15 three real columns; normalized abstract eigenvalue simplex",
+    "generator_or_update": "A and separate F",
+    "initial_boundary_conditions": "gradient sector for readout",
+    "conservation_and_sources": "n_i constant; F conserves sum",
+    "projection_and_kernel": "matching stocks alias rank; six scalar edge readouts alias phase-lift rank; vector frame reconstructs G",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "exploratory analytic audit, no empirical targets",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "specified polynomial class; sign/gain unresolved"
+    ],
+    "search_domain_and_budget": "125 readout cases, 625 coefficient cases",
+    "selection_criterion": "source and identifiability",
+    "baseline": "ordinary tight frame and simplex polynomial algebra"
+  },
+  "calculation_steps": [
+    "projector commutation",
+    "edge frame",
+    "rank aliases",
+    "vector Gram identity",
+    "homogeneous cubic classification"
+  ],
+  "result": {
+    "exact_expression": "n_i'=0; n_i=(S-H_ii)/2; F_i=k p_i(sum p²-p_i)",
+    "approximation": null,
+    "units": "native",
+    "precision_and_error": "integer exact and analytic",
+    "scope": "source conditional and chosen polynomial class only",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic proof and constructor integer replay",
+      "command_or_proof_path": "audit_v011.js",
+      "source_revision": "19bf82daf6b968c916e462bd6a010141e9a180c6",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "equal matching stock rank1 vs rank3",
+    "all six lifted scalar edge stocks rank2 vs rank3",
+    "negative gain allowed"
+  ],
+  "limitations": [
+    "no native sign/gain selection",
+    "no measured readout",
+    "no physical or intelligence claim",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "separates native matching stock from Gram eigenvalues"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Test source-compatible vector-valued readout and cross-column coupling; conforming shape regularity separate; multistate communication OPEN. Claim held pending integration."
+}
