@@ -1,0 +1,211 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-013",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Does shared-face connectivity independently select ternary stabilization?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "N",
+      "symbol": "N",
+      "object_type": "face area vector frame",
+      "definition": "four outward face area vectors",
+      "domain": "R^(4x3)",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "geometric area",
+      "basis_orientation": "chosen Euclidean embedding",
+      "metric_measure": "Euclidean",
+      "origin": "derived",
+      "exact_expression": "N^TN=adj(G)",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "area vector norm = face area"
+    },
+    {
+      "object_id": "D",
+      "symbol": "D",
+      "object_type": "conditional directional effort",
+      "definition": "trace inverse normalized face frame Gram",
+      "domain": "positive normalized Gram",
+      "codomain": "R",
+      "coefficient_domain": "real",
+      "units": "dimensionless effort",
+      "basis_orientation": "common spatial frame",
+      "metric_measure": "Euclidean least norm",
+      "origin": "derived under demand assumption",
+      "exact_expression": "D=1/(p1 p2 p3)>=27",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "N"
+      ],
+      "normalization": "isotropic covariance I"
+    },
+    {
+      "object_id": "k",
+      "symbol": "k_eff",
+      "object_type": "restricted scalar FE stiffness",
+      "definition": "two apex potentials, common constant face potential",
+      "domain": "positive heights and area",
+      "codomain": "positive real",
+      "coefficient_domain": "real",
+      "units": "geometric length for unit coefficient",
+      "basis_orientation": "base/apices",
+      "metric_measure": "Dirichlet functional",
+      "origin": "conventional comparator",
+      "exact_expression": "A_f/(3(h_A+h_B))",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A3"
+      ],
+      "dependency_ids": [],
+      "normalization": "unit conductivity"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/TERNARY_SUPPORT_v0.9.md",
+      "version_or_commit": "d3472bcd244ca7b4bacb68ce71cda1647e419656",
+      "section_or_object_id": "geometric Gram",
+      "source_status": "conditional readout"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "experiments/four-cell-tetrahedron/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "centroid recursion",
+      "source_status": "exact geometry"
+    },
+    {
+      "source_id": "S3",
+      "url_or_repo_path": "experiments/cosmology-native-spatial/CELL_SUPPORT_INVARIANTS_v0.1.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Q169 fixed complex",
+      "source_status": "conditional native generator"
+    },
+    {
+      "source_id": "S4",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/PASSIVE_TERNARY_ACTUATOR_v0.12.md",
+      "version_or_commit": "7e216b91d6c798cc730c389f8f819e75327186a1",
+      "section_or_object_id": "sign ambiguity",
+      "source_status": "conditional actuator"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "centered Euclidean positional readout, oriented area vectors"
+    },
+    {
+      "id": "A2",
+      "description": "face scalar effort to directional vector map, isotropic demands, Euclidean cost, optional squared pair mobility"
+    },
+    {
+      "id": "A3",
+      "description": "conventional scalar affine finite-element restricted trace and unit coefficient"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "cofactor frame, barycentric gradients, least norm, AM-GM, scalar stiffness counterexample",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "distinguish connectivity and directional demand"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "trace inverse adj(g)=sum_i p_i/product p",
+    "reduced_expression": "1/product p>=27",
+    "factor_origins": [
+      "unit trace",
+      "cofactor eigenvalues",
+      "three equal fractions"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "none for static identities",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "optional candidate gradient exchange",
+    "initial_phase": null,
+    "coupling": "not source selected",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "geometric Gram and face frame; scalar FE comparator",
+    "generator_or_update": "static geometry; conditional gradient law",
+    "initial_boundary_conditions": "fixed shared face, or prescribed isotropic directional demand",
+    "conservation_and_sources": "unit normalized trace under pair exchange; no physical resource ledger",
+    "projection_and_kernel": "one face aliases height; full face frame rank",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "exploratory exact analysis no fit",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "declared demand, effort and mobility"
+    ],
+    "search_domain_and_budget": "125 cross-product, 465 rational grid",
+    "selection_criterion": "functional directional rank and bounded effort",
+    "baseline": "conventional FE and least-norm frame"
+  },
+  "calculation_steps": [
+    "source audit",
+    "shared-face stiffness",
+    "cofactor Gram",
+    "inverse effort and floor",
+    "candidate gradient law"
+  ],
+  "result": {
+    "exact_expression": "N^TN=adj(G); D>=27; bounded D<=L implies p_min>=4/L",
+    "approximation": null,
+    "units": "normalized",
+    "precision_and_error": "exact algebra",
+    "scope": "chosen geometry and service demands only",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic and exact constructor replay",
+      "command_or_proof_path": "audit_v013.js",
+      "source_revision": "7e216b91d6c798cc730c389f8f819e75327186a1",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "shared face and stiffness survive height collapse",
+    "fixed incidence geometry blind",
+    "opposite service objective permits concentration"
+  ],
+  "limitations": [
+    "no native demand, actuator, physical unit or conforming recursion",
+    "repo tests NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "geometric face normal port"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Audit source for independent directional demand and effort metric, register geometric three-port deformation discriminant; conforming/phase/semantic tasks remain OPEN. Claim held pending integration."
+}

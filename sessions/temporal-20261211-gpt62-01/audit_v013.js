@@ -1,0 +1,9 @@
+function audit(){
+const assert=(v,m)=>{if(!v)throw Error(m)},tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),mul=(A,B)=>A.map(r=>tr(B).map(c=>r.reduce((z,v,i)=>z+v*c[i],0))),sub=(a,b)=>a.map((v,i)=>v-b[i]),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),det=A=>dot(A[0],cross(A[1],A[2])),adj=A=>tr([cross(A[1],A[2]),cross(A[2],A[0]),cross(A[0],A[1])]),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),scale=(A,k)=>A.map(r=>r.map(x=>x*k)),U=[[1,1,-1,-1],[1,-1,1,-1],[1,-1,-1,1]];
+let checks=0,degenerate=0;for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)for(let c=-2;c<=2;c++){const Q=[[a,1,0],[0,b,1],[0,0,c]],X=mul(tr(U),Q),G=mul(tr(X),X),N=X.map((_,i)=>{let f=X.filter((_,j)=>i!==j);return cross(sub(f[1],f[0]),sub(f[2],f[0])).map(v=>v*((-1)**i))});assert(eq(mul(tr(N),N),scale(adj(G),4)),"face Gram");assert(N[0].every((_,j)=>N.reduce((s,r)=>s+r[j],0)===0),"closure");if(det(G)===0)degenerate++;checks++}
+const examples=[[1,1,1],[3,2,1],[8,1,1],[2,1,0],[1,0,0]].map(p=>{let S=p.reduce((a,b)=>a+b,0),pairs=[p[1]*p[2],p[0]*p[2],p[0]*p[1]],prod=p.reduce((a,b)=>a*b,1);return{p,S,faceGramEigenNumerators:pairs,denominator:S*S,trace:pairs.reduce((a,b)=>a+b,0)/(S*S),effort:prod?S**3/prod:null}});
+let grid=0;for(let a=1;a<32;a++)for(let b=1;b<32-a;b++){let c=32-a-b;assert(27*a*b*c<=32**3,"AMGM");assert(a*b+b*c+c*a<=32**2/3,"area bound");let f=[a,b,c].map(x=>x*([a,b,c].reduce((z,y)=>z+y*y,0)-32*x));assert(f.reduce((z,x)=>z+x,0)===0,"cubic sum");grid++}
+const split=Array.from({length:9},(_,n)=>({n,heightRatio:`1/${4**n}`,oneCellStiffnessRatio:4**n,volumeRatio:`1/${4**n}`,seriesStiffnessRatio:2/(1+4**(-n)),normalCapacity:1,transverseFaceCapacity:16**(-n)}));
+return {checks,degenerateChecks:degenerate,grid,examples,split,note:"integer face cross-product Gram; exact bounds; decimal series ratios diagnostic only"};
+}
+console.log(JSON.stringify(audit(),null,2));

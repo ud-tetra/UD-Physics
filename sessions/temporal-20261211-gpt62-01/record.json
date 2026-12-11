@@ -70,10 +70,14 @@
     {
       "command": "audit_v012.js (connector JS)",
       "result": "PASS_SCOPED: 250 exact derivative checks, 48 runs, 294912 steps; passive sign no-go"
+    },
+    {
+      "command": "audit_v013.js (connector JS)",
+      "result": "PASS_SCOPED: 125 exact cross-product cases, 465 simplex grid cases, 9 recursive diagnostics"
     }
   ],
-  "finding": "EXACT conditional passive reciprocal spectral actuator and low-storage rank barrier; opposite nonnegative squared potentials equally compatible with passivity; cubic is overdamped approximation with finite-lag bound. Native directional selection OPEN.",
-  "next_action": "Source or independently discriminate correlation vs area potential under actual face/seam coupling; phase/common-frame and conforming refinement open. Claim held pending integration.",
+  "finding": "EXACT shared-face scalar connectivity no-go, four-face normal Gram adj(G), isotropic prescribed flux minimum effort D=1/product p>=27 and conditional positive cubic gradient under declared mobility. Native operational demand and actuator remain OPEN.",
+  "next_action": "Audit source for independent directional demand and effort metric, register geometric three-port deformation discriminant; conforming/phase/semantic tasks remain OPEN. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
