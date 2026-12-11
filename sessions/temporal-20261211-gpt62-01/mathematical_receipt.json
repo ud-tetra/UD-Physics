@@ -1,0 +1,196 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-001",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Can identity gaps or interleaved state evolution alter an event-indexed endpoint?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "X",
+      "symbol": "X",
+      "object_type": "state space",
+      "definition": "two three-bit registers",
+      "domain": "(F2^3)^2",
+      "codomain": null,
+      "coefficient_domain": "F2",
+      "units": "dimensionless",
+      "basis_orientation": "pair labels A B C; assumed identity alignment",
+      "metric_measure": "Hamming (unused)",
+      "origin": "assumed",
+      "exact_expression": "64 states",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "none"
+    },
+    {
+      "object_id": "G",
+      "symbol": "G",
+      "object_type": "transport permutation",
+      "definition": "swap two registers",
+      "domain": "X",
+      "codomain": "X",
+      "coefficient_domain": "F2",
+      "units": "dimensionless",
+      "basis_orientation": "same as X",
+      "metric_measure": "Hamming (unused)",
+      "origin": "assumed",
+      "exact_expression": "G(a,b)=(b,a)",
+      "source_refs": [],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "X"
+      ],
+      "normalization": "none"
+    },
+    {
+      "object_id": "W",
+      "symbol": "W_m",
+      "object_type": "write permutation",
+      "definition": "XOR mask into first register",
+      "domain": "X",
+      "codomain": "X",
+      "coefficient_domain": "F2",
+      "units": "dimensionless",
+      "basis_orientation": "same as X",
+      "metric_measure": "Hamming (unused)",
+      "origin": "assumed",
+      "exact_expression": "W_m(a,b)=(a XOR m,b)",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "X"
+      ],
+      "normalization": "none"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "experiments/history-present-collision/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Source and bounded record theorem",
+      "source_status": "conditional toy"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "experiments/history-source-update/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Q198 Q200",
+      "source_status": "source gate"
+    },
+    {
+      "source_id": "S3",
+      "url_or_repo_path": "experiments/history-sequential-receipts/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "SA-TIME-018",
+      "source_status": "source gate"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "Assumed pair-aligned swap and XOR writes, complete endpoint readout, no physical mapping"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "finite-state algebra and modular parity",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "derive endpoint and replay"
+    },
+    {
+      "technique": "physical calibration, chain topology, factorization",
+      "applicability": "NA",
+      "purpose_or_na_reason": "no native law or physical measurement; counts only"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "8*8*3^3*choose(6,3)",
+    "reduced_expression": "34560",
+    "factor_origins": [
+      "64 initial states",
+      "27 ordered words",
+      "20 schedules"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "operation index; parity of remaining swaps",
+    "modulus": 2,
+    "residue_convention": "0=A, 1=B",
+    "update_rule": "G swaps; W writes",
+    "initial_phase": 0,
+    "coupling": "assumed",
+    "period_claim": "G^2=I",
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "X",
+    "generator_or_update": "G and W",
+    "initial_boundary_conditions": "all 64 states; open input write",
+    "conservation_and_sources": "G preserves a XOR b; W XORs m",
+    "projection_and_kernel": "total XOR discards distribution",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "no physical target; chosen illustrative model",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [],
+    "search_domain_and_budget": "exhaustive declared finite schedules",
+    "selection_criterion": "exact endpoint distinguishability",
+    "baseline": "time-blind and parity-aware replay"
+  },
+  "calculation_steps": [
+    "identity composition",
+    "noncommutation for nonzero m",
+    "move writes through swaps",
+    "enumerate schedules"
+  ],
+  "result": {
+    "exact_expression": "GW_m != W_mG; endpoint formula in journal",
+    "approximation": null,
+    "units": "dimensionless",
+    "precision_and_error": "exact bitwise",
+    "scope": "assumed model only",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "constructor exhaustive enumeration",
+      "command_or_proof_path": "audit.js",
+      "source_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "identity gaps cannot distinguish elapsed external time; parity-aware finite-state baseline exact"
+  ],
+  "limitations": [
+    "no native transport selection",
+    "no continuous physical duration",
+    "no energy or awareness inference",
+    "repository validation NOT_RUN"
+  ],
+  "changed_dependencies": [],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Review source gate and exact toy; source a face-local rule, then compare matched conventional baseline. Claim held pending integration."
+}

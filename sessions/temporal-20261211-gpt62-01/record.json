@@ -1,0 +1,44 @@
+{
+  "record_type": "session",
+  "schema_version": 1,
+  "session_id": "temporal-20261211-gpt62-01",
+  "runtime": "GPT-6.2 connector-write / JS exact compute",
+  "task": "temporal-continuity-gate",
+  "goal": "Identity-gap theorem and scoped noncommutation schedule discriminant",
+  "created_at": "2026-12-11T05:05:00Z",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "source_dirty_at_boot": false,
+  "status": "handoff",
+  "claims": {
+    "temporal-continuity-gate": "9c04f72279025b1b87ab1d37e52ad4a6e010e16b"
+  },
+  "checks": [
+    {
+      "command": "audit.js (executed as JavaScript function in connector runtime)",
+      "result": "PASS_SCOPED"
+    },
+    {
+      "command": "python3 scripts/validate.py",
+      "result": "NOT_RUN",
+      "reason": "Repository not checked out in compute runtime"
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -v",
+      "result": "NOT_RUN",
+      "reason": "Repository not checked out in compute runtime"
+    }
+  ],
+  "finding": "EXACT conditional identity-gap invariance; assumed seam swap/write noncommutation; parity-aware replay reproduces all tested paths. Native constitutive law OPEN.",
+  "next_action": "Review source gate and exact toy; source a face-local rule, then compare matched conventional baseline. Claim held pending integration.",
+  "mathematical_profile": {
+    "coefficient_domain": "F2, exact integer counts",
+    "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
+    "applicable_methods": [
+      "finite-state algebra",
+      "clock parity",
+      "operator noncommutation",
+      "projection and readout"
+    ],
+    "clock_metric_units_conventions": "external operation index; dimensionless; no SI map; pair labels and seam identity assumed; no energy metric"
+  }
+}
