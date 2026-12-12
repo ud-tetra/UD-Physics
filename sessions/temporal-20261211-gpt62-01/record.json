@@ -98,10 +98,14 @@
     {
       "command": "v0.18.1 analytic equal-stock reflection and finite-gap proof",
       "result": "PASS_SCOPED: same original coarse state/stock, distinct future response; exact derivative -sqrt(3/2), finite gap >1/64"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v019.py (local container)",
+      "result": "PASS_SCOPED: 18 configs, 33 times, 16 seeded inputs; analytic ideal finite-horizon certificate; original connector JS timeout"
     }
   ],
-  "finding": "EXACT nested 15+52+322 memory, T02=T12 T01 and compression A0/2; one local diagonal changes original face moment at order4. Modular reachable lower bounds315/383, hidden memory >=300/368 (exact upper OPEN). Sequential reset changes original coarse response and discards stock. Equal-stock hidden reflection and independent exact vertex witness resolve the projection-control stock confound.",
-  "next_action": "Exact rational upper rank certificate; predeclared approximate memory budget and source-compatible hidden preparation/selector. Claim held pending integration.",
+  "finding": "EXACT prepared port moment matching through 2m+1, finite horizon 1/4096 achieved by m4/6/12 with memory56/84/<=168; arbitrary-known-initial bound stricter, m8/14 for h1/4,1/2, none through16 certified at h1. NUMERICAL replay and hidden projection stock caveat; no unique advantage.",
+  "next_action": "Sequential event error composition, hidden-state acquisition, fixed resource budget, conventional sparse baseline; exact unrestricted rank upper OPEN. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
