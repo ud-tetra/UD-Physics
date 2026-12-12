@@ -4,7 +4,7 @@
   "session_id": "temporal-20261211-gpt62-01",
   "runtime": "GPT-6.2 connector-write / JS exact compute",
   "task": "temporal-continuity-gate",
-  "goal": "Identity-gap theorem and scoped noncommutation schedule discriminant",
+  "goal": "Derive agile Structural Persistence Hypothesis: source-bound organized excitation, identity, energy protection and dynamics",
   "created_at": "2026-12-11T05:05:00Z",
   "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
   "source_dirty_at_boot": false,
@@ -106,10 +106,14 @@
     {
       "command": "audit_v020.js (connector JS)",
       "result": "PASS_SCOPED: 24 group character checks, radial rank/Gram spectrum, 17 height witnesses, 289 exact energy checks; public chemical comparison only"
+    },
+    {
+      "command": "audit_v021.js (connector JS)",
+      "result": "PASS_SCOPED: exact eigenvector, force, curl/curvature bound, 18 diamond signs, layer polynomial and 12 numerical trial inequalities"
     }
   ],
-  "finding": "CHEMISTRY comparative gap audit: substrate vs excitation/identity rank distinction; H2/D2 mass/energy gate; CH4 A1+E+2T2 and radial-only five floppy modes; NH3 signed inversion/quantum gap; joint Hamiltonian source already conditional. No chemical correspondence.",
-  "next_action": "Audit existing joint link-matter Hamiltonian for neutral two-body bound-state family, separation-dependent binding and reduced Hessian; source-block if missing, no fitted chemical constants. Claim held pending integration.",
+  "finding": "SPH energetic foundation: exact conditional neutral ground reduction; flat sector excluded, explicit energy gain, strict shared-carrier aggregation for positive diamond cost; zero-cost ground extended Perron. Energy barrier protects declared identity region; no actual localized molecular bond or native action selection.",
+  "next_action": "Source-compatible assembled carrier, localized neutral excitation and basin escape margin; fixed identical substrate comparator and gauge-reduced Hessian; no chemical backfit. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
