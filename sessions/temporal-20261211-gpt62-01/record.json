@@ -126,10 +126,14 @@
     {
       "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v025.py (local container)",
       "result": "PASS_SCOPED: 3 exact rational near/far grounded solves; 12 fixed-link product variational runs; numerical scaling shows no plateau"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v026.py (local container)",
+      "result": "PASS_SCOPED: 4 chain sizes, eigsh residual and positive-start replay, 4 active-link DOP853 runs; serialization cast correction, no full 4-slot solve"
     }
   ],
-  "finding": "SPH Coulomb: classical nonneutral equal-Gamma remains blind; candidate operator covariance splits near/far independent product exactly, favors far witness, occupation-locked neutral correlations cancel. Full connected cross-charge operator candidate, no quantization. Fixed-link independent-product M5/9/13 mean/variance grow; localization not established.",
-  "next_action": "Test full joint neutral cluster sector and same-carrier dissociation threshold, source-fixed charge statistics and correlation structure; uniform relative tightness, stationary reduced Hessian only after admissible candidate. Claim held pending integration.",
+  "finding": "SPH elementary candidate neutral pair: exact R_eff>=anchor separation/33, uniform frozen eigenstate RMS<=3+1584/a for negative energy; ground below locked subspace, active-link nonflat relative equilibrium and finite-time diagnostic. No physical or two-neutral binding.",
+  "next_action": "Gauge-reduced active-link Hessian and same-carrier two-neutral-cluster dissociation threshold with certified variational bounds, correct four-slot dimensions; no fitted repulsion. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
