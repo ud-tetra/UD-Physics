@@ -114,10 +114,14 @@
     {
       "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v022.py (local container)",
       "result": "PASS_SCOPED exact chain, glued root isolation, PF bounds and 120 feasible numerical trials; positive-kappa stationary candidate NOT_ESTABLISHED"
+    },
+    {
+      "command": "audit_v023.js (connector JS)",
+      "result": "PASS_SCOPED: 78 diamond signs, 47 ownership columns, degree Rayleigh, alias, 2401 exchange identities and FSWAP involution; analytic variational/Gram proofs"
     }
   ],
-  "finding": "SPH same-carrier screen: exact 47-node glued flat spectrum and nodewise neutral reduction; kappa=0 extended ground; kappa<=1/100 hard-support exclusion margin >183/11825. No physical constituent identity/separation, no bond or Hessian; positive-kappa numerical trials not stationary; two-sheet PR473 supplies conditional tagged exchange, not repulsion.",
-  "next_action": "Derive source-selected neutral constituent identity and relational separation on fixed substrate; audit exclusion/competing interaction and isolated relative equilibria before diatomic energy/Hessian. Claim held pending integration.",
+  "finding": "SPH discrete two-sheet: shared h conserves complete tag Gram; fixed norms only admits global cooccupation (no strict positive separation); fixed Gram sector weighted eigenvalue reduction, orthogonality not spatial exclusion. Existing complex phase supplies swap-even exchange but independent norms fail with nonzero direct hopping. Q177 ownership gives candidate W1 not physical relative distance. Nonflat ground-set stability scoped small kappa; no bond.",
+  "next_action": "Source-audit operational antisymmetric/occupation sector and gauge-invariant joint localization, same fixed Gram sector; no added repulsive target fit. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
