@@ -138,10 +138,14 @@
     {
       "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v028.py; python exact_v028.py; python cert_v028.py; python full_hessian_v028.py (local container)",
       "result": "PASS_SCOPED ten starts, one Newton polish, exact rational energy exclusions and numerical positive Hessian; exact root certificate OPEN"
+    },
+    {
+      "command": "cert_v029.py (exact fixture replay); replay_v029.py; scaling_v029.py, local container",
+      "result": "PASS_SCOPED exact rational and residual-verified binary64 local certificate, 8 active replays, Branch A numerical classification, 4 larger-carrier optimization starts and full Schur diagnostics"
     }
   ],
-  "finding": "SPH same a=1,kappa=1/100: exact flat and all-pi global exclusions; lower-energy nonbinary candidate E≈-7.70484210, min Schur≈0.00527469, min full H≈0.00521153; numerical local positive stiffness and reduced Jordan criterion conditional on exact stationarity/positivity. 76 nonbinary diamonds, reflection symmetric and conjugate partner. Relative RMS1.503764; no global or interval stability proof.",
-  "next_action": "A posteriori local equilibrium certificate and same-coefficient self-consistent M9/13 scaling; separate preregistered four-slot same-carrier composite binding threshold only after stable elementary gate. Claim held pending integration.",
+  "finding": "SPH v0.29: Branch B local equilibrium exists uniquely in radius 1e-7 rational chart under stated arithmetic model, uniform config Hessian>1/500, orthonormal full reduced >19/10000; local conjugate barrier>9e-18. Branch A numerically positive; 8 active B runs through s24 bounded. M9/M13 numerical candidates RMS1.72165/1.67003, min S0.00477118/0.00136538, M13 off-center. No global, asymptotic, physical or composite promotion.",
+  "next_action": "Construct same-carrier two-neutral dissociation reference and four-slot variational comparison with source-fixed coefficients and resource bounds; independent local-certificate review and 3D resistance-confinement comparator. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",

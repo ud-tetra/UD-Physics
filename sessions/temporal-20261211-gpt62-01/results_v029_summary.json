@@ -1,0 +1,210 @@
+{
+  "certificate": {
+    "gradient_upper": "1/100000000000",
+    "gradient_ceiling_norm": 3.666238123622087e-14,
+    "gradient_ceiling_squared_integer": "134413019791",
+    "gradient_ceiling_scale": 10000000000000000000,
+    "center_hessian_lower": "3/1000",
+    "uniform_hessian_lower": "1/500",
+    "radius": "1/10000000",
+    "barrier_lower": "9/1000000000000000000",
+    "nonbinary_center_imag_gt": "1/2",
+    "root_distance_upper": "1/200000000",
+    "orthonormal_hessian_lower": "19/10000",
+    "factor_residual": 1.9330637841327158e-14,
+    "factor_norm1": 13.3106467127152,
+    "factor_norminf": 14.50672253578804,
+    "center_entry_error_budget": "1/100000000",
+    "matter_energy": -8.670484819510115,
+    "dim": 4476,
+    "exact_basis_gram_error": 1.1556650355867379e-14,
+    "fixture_scale": 10000000000000000,
+    "notes": "Certificate conditional on stated binary64 arithmetic error model; exact rational gradient and graph inputs, verified factor residual; no interval root solver."
+  },
+  "branchA": {
+    "energy": -7.7048084508242045,
+    "gradient": 6.762166355603945e-16,
+    "matter_residual": 2.6890530183681518e-14,
+    "matter_gap": 1.0897092530261068,
+    "schur_min": 0.005063683314688851,
+    "schur_max": 0.19711554431335065,
+    "negative": 0,
+    "nearzero": 0,
+    "positive": 58,
+    "nonbinary": 78,
+    "obs": {
+      "mean": 1.1705209593483448,
+      "var": 0.8912193281218663,
+      "rms": 1.503774798430814,
+      "contact": 0.2575442742310328,
+      "same_slot": 0.0458412502022285,
+      "center_var": 0.5881840026163347
+    }
+  },
+  "replay": {
+    "runs": 8,
+    "fine_runs": 4,
+    "max": {
+      "energy_drift": 8.118146155311479e-10,
+      "norm_drift": 9.362977060334288e-11,
+      "gauss": 9.275358055942963e-16,
+      "max_loop": 0.00043847383691147034,
+      "max_density_change": 6.079721296965155e-07,
+      "max_transverse_momentum": 0.00010000000000000003
+    },
+    "ranges": {
+      "mean_range": [
+        1.1705134976294755,
+        1.1705157440453613
+      ],
+      "var_range": [
+        0.891200588815444,
+        0.891202720636598
+      ]
+    }
+  },
+  "scaling": [
+    {
+      "M": 9,
+      "n": 79,
+      "links": 180,
+      "loops": 102,
+      "pair": 6241,
+      "diamonds": 138,
+      "best": "center_embed",
+      "energy": -7.75419310657178,
+      "grad": 1.6919399224782974e-07,
+      "eigen_residual": 2.55221222570355e-14,
+      "gap": 0.9481894306313938,
+      "pi": -6.535154441586835,
+      "flat": -5.372713197253526,
+      "schur_min": 0.004771175230576536,
+      "schur_max": 0.18854787604340692,
+      "negative": 0,
+      "nearzero": 0,
+      "cg_residual": 2.2756610275503662e-11,
+      "cg_failures": 0,
+      "response_orth": 1.6759845660852418e-12,
+      "nonbinary": 136,
+      "obs": {
+        "mean": 1.3230751481126861,
+        "var": 1.2135586176851463,
+        "rms": 1.7216522486374979,
+        "contact": 0.23845791537556016,
+        "same_slot": 0.043695328500736895,
+        "center_var": 0.7749380571057856
+      },
+      "marginal": [
+        0.0031508103366129376,
+        0.017760620580038418,
+        0.07654467731688303,
+        0.24154291712317227,
+        0.32200215411155375,
+        0.24154281113790685,
+        0.07654461056896729,
+        0.017760591170420257,
+        0.0031508076544437993
+      ],
+      "reflection_density": 2.9148266992605296e-08,
+      "charge_norm": 3.689449991037353e-17,
+      "starts": [
+        {
+          "start": "center_embed",
+          "energy": -7.754193106571805,
+          "grad": 1.69193992051551e-07,
+          "matter_residual": 4.091132970312538e-15,
+          "gap": 0.9481894306314524,
+          "success": true,
+          "calls": 51,
+          "nit": 45,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": "random",
+          "energy": -7.684589206562755,
+          "grad": 9.933086300139746e-08,
+          "matter_residual": 2.741113178046115e-15,
+          "gap": 0.9561697640034312,
+          "success": true,
+          "calls": 55,
+          "nit": 50,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "center": 3.999999661561366
+    },
+    {
+      "M": 13,
+      "n": 111,
+      "links": 256,
+      "loops": 146,
+      "pair": 12321,
+      "diamonds": 198,
+      "best": "random",
+      "energy": -7.744990201320794,
+      "grad": 1.6426283792730185e-07,
+      "eigen_residual": 1.9022583194665536e-14,
+      "gap": 1.0643021352165238,
+      "pi": -5.415925877549284,
+      "flat": -5.447879969338528,
+      "schur_min": 0.0013653752474559887,
+      "schur_max": 0.2139731364405001,
+      "negative": 0,
+      "nearzero": 0,
+      "cg_residual": 1.75452939322971e-11,
+      "cg_failures": 0,
+      "response_orth": 7.570239829895936e-12,
+      "nonbinary": 198,
+      "obs": {
+        "mean": 1.2797142591660395,
+        "var": 1.1513478644176982,
+        "rms": 1.6700348647649796,
+        "contact": 0.24649935372651421,
+        "same_slot": 0.046422603515272665,
+        "center_var": 0.7235231633123078
+      },
+      "marginal": [
+        2.486955183128101e-06,
+        1.8815894305291227e-05,
+        5.903560349883347e-05,
+        0.00040315568486852884,
+        0.0055258788904986485,
+        0.03136040597492402,
+        0.1301990031843946,
+        0.3078904682466169,
+        0.32106037851202707,
+        0.15467310347237773,
+        0.041625539636443644,
+        0.006530506994060393,
+        0.0006512209507992673
+      ],
+      "reflection_density": 0.060074676101308226,
+      "charge_norm": 5.499850952684708e-17,
+      "starts": [
+        {
+          "start": "center_embed",
+          "energy": -7.732084888179186,
+          "grad": 1.9353908422654408e-07,
+          "matter_residual": 2.9434479278784443e-15,
+          "gap": 0.9939523057030373,
+          "success": true,
+          "calls": 146,
+          "nit": 124,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": "random",
+          "energy": -7.744990201320814,
+          "grad": 1.6426283791050797e-07,
+          "matter_residual": 4.2280330671544095e-15,
+          "gap": 1.0643021352165576,
+          "success": true,
+          "calls": 113,
+          "nit": 94,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "center": 7.573125780481518
+    }
+  ]
+}
