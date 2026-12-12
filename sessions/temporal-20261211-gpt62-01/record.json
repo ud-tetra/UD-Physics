@@ -134,10 +134,14 @@
     {
       "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v027.py (local container)",
       "result": "PASS_SCOPED reduced Hessian and 2266 squared modes; NUMERICAL 16 hyperbolic pairs at kappa=1/100; 4 worst-mode replay runs; AUTO_FREEZE stability"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v028.py; python exact_v028.py; python cert_v028.py; python full_hessian_v028.py (local container)",
+      "result": "PASS_SCOPED ten starts, one Newton polish, exact rational energy exclusions and numerical positive Hessian; exact root certificate OPEN"
     }
   ],
-  "finding": "SPH exact Coulomb-gauge reduced Hessian/Schur and symmetric frequency matrix, positive kappa=0 control theorem; registered kappa=1/100 pi-holonomy branch 16 numerical hyperbolic pairs, gamma≈0.204418; nonlinear finite perturbation 135x at s24. AUTO_FREEZE branch stability; confinement theorem unchanged; composite deferred.",
-  "next_action": "Find genuine constrained active-link ground/relative equilibria at SAME a=1,kappa=1/100, full loop/matter optimization, gauge-reduced stiffness and relative confinement; only then composite same-carrier threshold. Claim held pending integration.",
+  "finding": "SPH same a=1,kappa=1/100: exact flat and all-pi global exclusions; lower-energy nonbinary candidate E≈-7.70484210, min Schur≈0.00527469, min full H≈0.00521153; numerical local positive stiffness and reduced Jordan criterion conditional on exact stationarity/positivity. 76 nonbinary diamonds, reflection symmetric and conjugate partner. Relative RMS1.503764; no global or interval stability proof.",
+  "next_action": "A posteriori local equilibrium certificate and same-coefficient self-consistent M9/13 scaling; separate preregistered four-slot same-carrier composite binding threshold only after stable elementary gate. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
