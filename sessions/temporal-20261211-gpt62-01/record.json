@@ -122,10 +122,14 @@
     {
       "command": "audit_v024.js (connector JS)",
       "result": "PASS_SCOPED: 1081 pair distances, endpoint row bounds, exact Rayleigh and energy gaps, 188 Gauss derivative checks; analytic proofs"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v025.py (local container)",
+      "result": "PASS_SCOPED: 3 exact rational near/far grounded solves; 12 fixed-link product variational runs; numerical scaling shows no plateau"
     }
   ],
-  "finding": "SPH explicit conditional tensor/exterior carrier and opposite conjugate symplectic sign, exact Gauss closure; for wedge on same chain kappa<=1/100 trial beats both exact mean-distance endpoints by >=21317/7425, H<-14 protects 1/1152<d<4-1/1152. Not localized binding. Equal one-body matrices alias joint near/far correlations and all shared-link dynamics; no native joint statistics or interaction.",
-  "next_action": "Source-sensitive joint interaction and localized-vs-diffuse discriminant with pair-distance variance and same-carrier large-separation controls; no fitted core or physical promotion. Claim held pending integration.",
+  "finding": "SPH Coulomb: classical nonneutral equal-Gamma remains blind; candidate operator covariance splits near/far independent product exactly, favors far witness, occupation-locked neutral correlations cancel. Full connected cross-charge operator candidate, no quantization. Fixed-link independent-product M5/9/13 mean/variance grow; localization not established.",
+  "next_action": "Test full joint neutral cluster sector and same-carrier dissociation threshold, source-fixed charge statistics and correlation structure; uniform relative tightness, stationary reduced Hessian only after admissible candidate. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
