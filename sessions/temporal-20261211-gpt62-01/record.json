@@ -110,10 +110,14 @@
     {
       "command": "audit_v021.js (connector JS)",
       "result": "PASS_SCOPED: exact eigenvector, force, curl/curvature bound, 18 diamond signs, layer polynomial and 12 numerical trial inequalities"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v022.py (local container)",
+      "result": "PASS_SCOPED exact chain, glued root isolation, PF bounds and 120 feasible numerical trials; positive-kappa stationary candidate NOT_ESTABLISHED"
     }
   ],
-  "finding": "SPH energetic foundation: exact conditional neutral ground reduction; flat sector excluded, explicit energy gain, strict shared-carrier aggregation for positive diamond cost; zero-cost ground extended Perron. Energy barrier protects declared identity region; no actual localized molecular bond or native action selection.",
-  "next_action": "Source-compatible assembled carrier, localized neutral excitation and basin escape margin; fixed identical substrate comparator and gauge-reduced Hessian; no chemical backfit. Claim held pending integration.",
+  "finding": "SPH same-carrier screen: exact 47-node glued flat spectrum and nodewise neutral reduction; kappa=0 extended ground; kappa<=1/100 hard-support exclusion margin >183/11825. No physical constituent identity/separation, no bond or Hessian; positive-kappa numerical trials not stationary; two-sheet PR473 supplies conditional tagged exchange, not repulsion.",
+  "next_action": "Derive source-selected neutral constituent identity and relational separation on fixed substrate; audit exclusion/competing interaction and isolated relative equilibria before diatomic energy/Hessian. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
