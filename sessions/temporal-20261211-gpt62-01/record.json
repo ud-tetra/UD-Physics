@@ -102,10 +102,14 @@
     {
       "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v019.py (local container)",
       "result": "PASS_SCOPED: 18 configs, 33 times, 16 seeded inputs; analytic ideal finite-horizon certificate; original connector JS timeout"
+    },
+    {
+      "command": "audit_v020.js (connector JS)",
+      "result": "PASS_SCOPED: 24 group character checks, radial rank/Gram spectrum, 17 height witnesses, 289 exact energy checks; public chemical comparison only"
     }
   ],
-  "finding": "EXACT prepared port moment matching through 2m+1, finite horizon 1/4096 achieved by m4/6/12 with memory56/84/<=168; arbitrary-known-initial bound stricter, m8/14 for h1/4,1/2, none through16 certified at h1. NUMERICAL replay and hidden projection stock caveat; no unique advantage.",
-  "next_action": "Sequential event error composition, hidden-state acquisition, fixed resource budget, conventional sparse baseline; exact unrestricted rank upper OPEN. Claim held pending integration.",
+  "finding": "CHEMISTRY comparative gap audit: substrate vs excitation/identity rank distinction; H2/D2 mass/energy gate; CH4 A1+E+2T2 and radial-only five floppy modes; NH3 signed inversion/quantum gap; joint Hamiltonian source already conditional. No chemical correspondence.",
+  "next_action": "Audit existing joint link-matter Hamiltonian for neutral two-body bound-state family, separation-dependent binding and reduced Hessian; source-block if missing, no fitted chemical constants. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
