@@ -1,0 +1,466 @@
+{
+  "bound": {
+    "inverse_residual": 4,
+    "entry_error": "1521/2199023255552",
+    "pair_lowers": [
+      "-6352956768765920476060649/742669323732508374728704",
+      "-3176478384382965515013255/371334661866254187364352"
+    ],
+    "cross_lower": "-1764265710877/35184372088832",
+    "total_lower": "-12743153537696509014827353/742669323732508374728704",
+    "decimal": -17.158583410517014,
+    "pair_lower_decimals": [
+      -8.554219981562214,
+      -8.554219981562229
+    ],
+    "cross_decimal": -0.05014344739257126
+  },
+  "composite": [
+    {
+      "windows": [
+        0,
+        6
+      ],
+      "support": 62,
+      "active_orbitals": 8,
+      "active_dimension": 784,
+      "projected_product_norm": 0.9999199067885225,
+      "productE": -10.49634535327596,
+      "fixed_active_E": -10.49635881926889,
+      "fixed_res": 2.968082099386606e-11,
+      "fd_error": 1.942602606552768e-10,
+      "runs": [
+        {
+          "start": "arch",
+          "E": -12.66260891641954,
+          "grad": 2.4884339187275375e-06,
+          "residual": 4.6705666172144796e-15,
+          "iterations": 68,
+          "calls": 86,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "mag": 0.8727414225768899,
+          "mean": 3.674972688202307,
+          "var": 0.4421738281007581,
+          "norm": 0.9999999999999999
+        },
+        {
+          "start": "pi",
+          "E": -12.56377840713635,
+          "grad": 8.661387071800198e-07,
+          "residual": 7.419859979528826e-15,
+          "iterations": 61,
+          "calls": 68,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "mag": 0.885466388567277,
+          "mean": 3.791539175900777,
+          "var": 0.4414741675717355,
+          "norm": 0.9999999999999999
+        },
+        {
+          "start": "two_pocket",
+          "E": -12.408688147797713,
+          "grad": 1.436509621792824e-06,
+          "residual": 4.9581391146477175e-15,
+          "iterations": 56,
+          "calls": 61,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "mag": 0.8644402745821057,
+          "mean": 3.6610286162317305,
+          "var": 0.4589463374442726,
+          "norm": 0.9999999999999999
+        }
+      ]
+    },
+    {
+      "windows": [
+        1,
+        4
+      ],
+      "support": 55,
+      "active_orbitals": 8,
+      "active_dimension": 784,
+      "projected_product_norm": 0.8896844862080215,
+      "productE": -14.02387915936335,
+      "fixed_active_E": -14.378834773041788,
+      "fixed_res": 5.447810067893792e-10,
+      "fd_error": 1.5523492213898038e-11,
+      "runs": [
+        {
+          "start": "arch",
+          "E": -14.724910597007032,
+          "grad": 1.2270037773718626e-06,
+          "residual": 2.524836368992248e-14,
+          "iterations": 32,
+          "calls": 37,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "mag": 1.0018101268879231,
+          "mean": 1.8502220389101964,
+          "var": 0.49011942528770147,
+          "norm": 0.999999999999998
+        },
+        {
+          "start": "pi",
+          "E": -14.675190276440311,
+          "grad": 5.128345728724885e-07,
+          "residual": 1.557835334426395e-14,
+          "iterations": 44,
+          "calls": 48,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "mag": 1.111127603912381,
+          "mean": 1.8945888447005759,
+          "var": 0.4931322766767656,
+          "norm": 0.9999999999999984
+        }
+      ]
+    },
+    {
+      "windows": [
+        2,
+        5
+      ],
+      "support": 55,
+      "active_orbitals": 8,
+      "active_dimension": 784,
+      "projected_product_norm": 0.8896845132041769,
+      "productE": -14.023879168079436,
+      "fixed_active_E": -14.37883479582504,
+      "fixed_res": 5.44770133107821e-10,
+      "fd_error": 7.643131960666238e-11,
+      "runs": [
+        {
+          "start": "arch",
+          "E": -14.724910726211151,
+          "grad": 1.2268363517817982e-06,
+          "residual": 1.9235469615733976e-14,
+          "iterations": 32,
+          "calls": 37,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "mag": 1.0018101512402457,
+          "mean": 1.8502221141118973,
+          "var": 0.49011953716335555,
+          "norm": 1.0000000000000018
+        },
+        {
+          "start": "pi",
+          "E": -14.66426773674853,
+          "grad": 6.69633556416507e-07,
+          "residual": 5.9795870875185e-15,
+          "iterations": 46,
+          "calls": 50,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "mag": 1.12810094413034,
+          "mean": 1.8987925409268835,
+          "var": 0.494718471074441,
+          "norm": 1.0000000000000013
+        }
+      ]
+    },
+    {
+      "windows": [
+        3,
+        3
+      ],
+      "support": 31,
+      "active_orbitals": 8,
+      "active_dimension": 784,
+      "projected_product_norm": 0.03845827669060517,
+      "productE": -13.536372976464158,
+      "fixed_active_E": -14.007999411080851,
+      "fixed_res": 9.927649884762846e-10,
+      "fd_error": 1.6560532112297466e-10,
+      "runs": [
+        {
+          "start": "arch",
+          "E": -14.469481246642141,
+          "grad": 5.851500534711818e-07,
+          "residual": 6.015614350647686e-14,
+          "iterations": 56,
+          "calls": 70,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "mag": 0.9584041472916299,
+          "mean": 1.6038033309299164,
+          "var": 0.4035160210426616,
+          "norm": 0.9999999999999998
+        },
+        {
+          "start": "pi",
+          "E": -14.45558016126327,
+          "grad": 8.674533316281052e-07,
+          "residual": 3.262198615973998e-14,
+          "iterations": 59,
+          "calls": 71,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "mag": 0.96157226524237,
+          "mean": 1.5901954038238106,
+          "var": 0.40337397587893076,
+          "norm": 0.9999999999999993
+        }
+      ]
+    }
+  ],
+  "full_checks": [
+    {
+      "file": "composite_2_5_arch.npz",
+      "energy": -14.724910726211132,
+      "coulomb": 0.47165207389462593,
+      "mag": 1.0018101512402457,
+      "kinetic": -16.198372951346002,
+      "full_matter_residual": 1.0441480295532435,
+      "norm": 1.0000000000000018,
+      "charge_norm": 2.0101940703871336e-16,
+      "gauss_residual": 2.1019960273619445e-18,
+      "hard_endpoint_probability": 0.053679276472507434
+    },
+    {
+      "file": "composite_0_6_arch.npz",
+      "energy": -12.662608916419522,
+      "coulomb": 0.4513815934401285,
+      "mag": 0.8727414225768899,
+      "kinetic": -13.986731932436541,
+      "full_matter_residual": 2.6537876282497943,
+      "norm": 0.9999999999999999,
+      "charge_norm": 2.378877700089557e-16,
+      "gauss_residual": 3.2848686081928287e-18,
+      "hard_endpoint_probability": 0.9999999999999998
+    },
+    {
+      "file": "composite_3_3_arch.npz",
+      "energy": -14.469481246642083,
+      "coulomb": 0.469918790183167,
+      "mag": 0.9584041472916299,
+      "kinetic": -15.897804184116879,
+      "full_matter_residual": 1.5563001385698754,
+      "norm": 0.9999999999999998,
+      "charge_norm": 2.2728737576837983e-16,
+      "gauss_residual": 6.41870041348476e-19,
+      "hard_endpoint_probability": 0.016011557281790538
+    }
+  ],
+  "periodic": [
+    {
+      "L": 4,
+      "tetra": 384,
+      "n": 1664,
+      "full_pair": 2768896,
+      "reduced_pair": 43264,
+      "escape_dim": 25012,
+      "bloch_residual": 3.3313917969118324e-15,
+      "resistance_min": 0.0,
+      "resistance_max": 0.7231679348297229,
+      "resistance_by_d": [
+        {
+          "d": 0,
+          "mean": 0.4639617852581334,
+          "max": 0.6919948610747284,
+          "min": 0.0
+        },
+        {
+          "d": 1,
+          "mean": 0.5375320515920342,
+          "max": 0.7229738715476259,
+          "min": 0.18874882805337
+        },
+        {
+          "d": 2,
+          "mean": 0.5459507668918314,
+          "max": 0.7231679348297229,
+          "min": 0.2020126142830505
+        }
+      ],
+      "cases": [
+        {
+          "a": 0,
+          "E": -13.693883746815018,
+          "Eescape": -12.235858547456168,
+          "gap": 1.4580251993588504,
+          "residual": 1.0913781930424786e-14,
+          "escapeResidual": 9.356828888475736e-12,
+          "mean": 1.5625000000000004,
+          "var": 0.27734374999999867,
+          "rms": 1.648863244784115,
+          "escapeProb": 0.5781249999999998,
+          "same_slot": 0.0017292941547224427
+        },
+        {
+          "a": 1,
+          "E": -13.499237878507296,
+          "Eescape": -12.033172385435568,
+          "gap": 1.4660654930717278,
+          "residual": 6.841043946458906e-11,
+          "escapeResidual": 8.373701469650047e-12,
+          "mean": 1.56010131296002,
+          "var": 0.2786097052976526,
+          "rms": 1.6469747454035932,
+          "escapeProb": 0.5762122495186056,
+          "same_slot": 0.0018623055366198532
+        }
+      ],
+      "addedGap": 0.0080402937128774
+    },
+    {
+      "L": 6,
+      "tetra": 1296,
+      "n": 5616,
+      "full_pair": 31539456,
+      "reduced_pair": 146016,
+      "escape_dim": 127764,
+      "bloch_residual": 5.0994371865878985e-15,
+      "resistance_min": 0.0,
+      "resistance_max": 0.732431513309722,
+      "resistance_by_d": [
+        {
+          "d": 0,
+          "mean": 0.4644839661750349,
+          "max": 0.6928678877913323,
+          "min": 0.0
+        },
+        {
+          "d": 1,
+          "mean": 0.540697193289421,
+          "max": 0.7305879468559897,
+          "min": 0.19010398850131932
+        },
+        {
+          "d": 2,
+          "mean": 0.5541879527323069,
+          "max": 0.7323361721313004,
+          "min": 0.205475425610278
+        },
+        {
+          "d": 3,
+          "mean": 0.5562520280786003,
+          "max": 0.732431513309722,
+          "min": 0.21262577061979024
+        }
+      ],
+      "cases": [
+        {
+          "a": 0,
+          "E": -13.693883746815015,
+          "Eescape": -13.503236612150221,
+          "gap": 0.19064713466479333,
+          "residual": 5.028277334340814e-15,
+          "escapeResidual": 8.467755528187415e-11,
+          "mean": 2.291666666666672,
+          "var": 0.4751157407407254,
+          "rms": 2.3930841714933178,
+          "escapeProb": 0.875,
+          "same_slot": 0.0005123834532510932
+        },
+        {
+          "a": 1,
+          "E": -13.493432061594216,
+          "Eescape": -13.300449828898929,
+          "gap": 0.1929822326952877,
+          "residual": 1.7001021994751967e-11,
+          "escapeResidual": 7.890891699261898e-11,
+          "mean": 2.286723296717815,
+          "var": 0.4790694372681985,
+          "rms": 2.3891782840592266,
+          "escapeProb": 0.8724918763799623,
+          "same_slot": 0.0005651731187123005
+        }
+      ],
+      "addedGap": 0.0023350980304943647
+    },
+    {
+      "L": 8,
+      "tetra": 3072,
+      "n": 13312,
+      "full_pair": 177209344,
+      "reduced_pair": 346112,
+      "escape_dim": 327860,
+      "bloch_residual": 8.742609801708503e-15,
+      "resistance_min": 0.0,
+      "resistance_max": 0.7370740669162784,
+      "resistance_by_d": [
+        {
+          "d": 0,
+          "mean": 0.4646110281030824,
+          "max": 0.6930806639390638,
+          "min": 0.0
+        },
+        {
+          "d": 1,
+          "mean": 0.5414828186824261,
+          "max": 0.7327694650574674,
+          "min": 0.19042785312680308
+        },
+        {
+          "d": 2,
+          "mean": 0.5564775694659655,
+          "max": 0.7367087363050236,
+          "min": 0.2063301536921656
+        },
+        {
+          "d": 3,
+          "mean": 0.5604941277493168,
+          "max": 0.7370231691832138,
+          "min": 0.21471089295453266
+        },
+        {
+          "d": 4,
+          "mean": 0.5612823697940599,
+          "max": 0.7370740669162784,
+          "min": 0.21770679437417137
+        }
+      ],
+      "cases": [
+        {
+          "a": 0,
+          "E": -13.693883746815015,
+          "Eescape": -13.638132672983087,
+          "gap": 0.05575107383192801,
+          "residual": 5.1241191213181695e-15,
+          "escapeResidual": 2.512238014141591e-11,
+          "mean": 3.0312499999999876,
+          "var": 0.7412109375000036,
+          "rms": 3.1511406664888715,
+          "escapeProb": 0.9472656249999999,
+          "same_slot": 0.00021616176934030506
+        },
+        {
+          "a": 1,
+          "E": -13.490543673866593,
+          "Eescape": -13.433519632996347,
+          "gap": 0.05702404087024604,
+          "residual": 3.286850490211701e-11,
+          "escapeResidual": 2.3094511599810845e-11,
+          "mean": 3.0227142221704977,
+          "var": 0.7504102415969243,
+          "rms": 3.1443936634125063,
+          "escapeProb": 0.945162831735274,
+          "same_slot": 0.0002441704708618267
+        }
+      ],
+      "addedGap": 0.0012729670383180292
+    }
+  ],
+  "verification": {
+    "exact_bound_replay": "-12743153537696509014827353/742669323732508374728704",
+    "integer_inverse_residual": 4,
+    "direct_torus4_resistance_max_error": 5.773159728050814e-15,
+    "checked_resistances": 43264,
+    "type_counts": {
+      "1": 1,
+      "2": 7,
+      "3": 12,
+      "4": 6
+    },
+    "undirected_edge_orbits": 74,
+    "zero_offset_connected_types": 26,
+    "max_zero_offset_hops": 3,
+    "axis_paths": 3,
+    "sum_orbit_offset_squared": 33,
+    "rounded_inverse_asymmetry": 1
+  }
+}
