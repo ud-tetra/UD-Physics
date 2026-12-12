@@ -118,10 +118,14 @@
     {
       "command": "audit_v023.js (connector JS)",
       "result": "PASS_SCOPED: 78 diamond signs, 47 ownership columns, degree Rayleigh, alias, 2401 exchange identities and FSWAP involution; analytic variational/Gram proofs"
+    },
+    {
+      "command": "audit_v024.js (connector JS)",
+      "result": "PASS_SCOPED: 1081 pair distances, endpoint row bounds, exact Rayleigh and energy gaps, 188 Gauss derivative checks; analytic proofs"
     }
   ],
-  "finding": "SPH discrete two-sheet: shared h conserves complete tag Gram; fixed norms only admits global cooccupation (no strict positive separation); fixed Gram sector weighted eigenvalue reduction, orthogonality not spatial exclusion. Existing complex phase supplies swap-even exchange but independent norms fail with nonzero direct hopping. Q177 ownership gives candidate W1 not physical relative distance. Nonflat ground-set stability scoped small kappa; no bond.",
-  "next_action": "Source-audit operational antisymmetric/occupation sector and gauge-invariant joint localization, same fixed Gram sector; no added repulsive target fit. Claim held pending integration.",
+  "finding": "SPH explicit conditional tensor/exterior carrier and opposite conjugate symplectic sign, exact Gauss closure; for wedge on same chain kappa<=1/100 trial beats both exact mean-distance endpoints by >=21317/7425, H<-14 protects 1/1152<d<4-1/1152. Not localized binding. Equal one-body matrices alias joint near/far correlations and all shared-link dynamics; no native joint statistics or interaction.",
+  "next_action": "Source-sensitive joint interaction and localized-vs-diffuse discriminant with pair-distance variance and same-carrier large-separation controls; no fitted core or physical promotion. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
