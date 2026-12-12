@@ -209,7 +209,8 @@
         }
       ],
       "provenance": "Compact transcription of completed returned run outputs; container reset before original raw archive. Regenerated source/fixtures to be captured separately."
-    }
+    },
+    "saved_witness_replay": "PASS for all three regenerated meshes, exact same gap fractions, no floating inverse or eigensolver in witness verification. Constructor replay, not independent reviewer."
   },
   "target_exposure": "primary pre-execution protocol; extra controls separately registered after initial results; no empirical fit",
   "limitations": [
@@ -219,5 +220,11 @@
     "original raw capture interrupted by container reset; repository validation NOT_RUN, independent review pending"
   ],
   "physical_promotion": 0,
-  "next_discriminant": "Matched full-field composite relaxation and correlation variational subspace, actual d=0/interior/escape constraints, certified separated threshold; regular 3D asymptotic spectral/escape threshold and active-link gate. Claim held pending integration."
+  "next_discriminant": "Matched full-field composite relaxation and correlation variational subspace, actual d=0/interior/escape constraints, certified separated threshold; regular 3D asymptotic spectral/escape threshold and active-link gate. Claim held pending integration.",
+  "artifact_receipt": {
+    "bundle": "SPH_v030_3D_escape_replay.zip",
+    "sha256": "7cce383f6444a558304bb683b9179868f5baebdd0f99a615ce8b711d13ca1d8a",
+    "manifest": "SHA256SUMS_v030.txt",
+    "scope": "regenerated 3D exact fixtures only; original chain raw outputs unavailable after reset"
+  }
 }

@@ -146,6 +146,10 @@
     {
       "command": "soft_v030.py; composite_v030.py; separated_v030.py; ritz_v030.py; escape3d_v030.py (local container)",
       "result": "PASS_SCOPED: 13-cell polish and static mode diagnostics; 188 trial energies, 6 separated relaxations, 34 Ritz diagnostics; 3 exact finite escape inequalities. Container reset before full raw capture; compact results transcribed, replay reconstructed separately."
+    },
+    {
+      "command": "escape3d_v030.check on regenerated saved integer witnesses M1/2/3",
+      "result": "PASS, exact fractions match original runs; explicit integer overflow guards; 3D archive SHA256 7cce383f6444a558304bb683b9179868f5baebdd0f99a615ce8b711d13ca1d8a"
     }
   ],
   "finding": "SPH v0.30: M13 soft mode density translation-like but field-deforming, positive numerical Schur. Fixed elementary-pocket apparent composite preference fails against relaxed separated trials (positive differences1.12725/1.32162); no global binding verdict. Cross-charge fluctuation yields exact conditional 2-vector Ritz gain, small numerical gains. 3D finite escape gaps exact within frozen candidate, comparable free kinetic gaps; intrinsic binding OPEN.",
