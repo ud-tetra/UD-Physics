@@ -90,10 +90,14 @@
     {
       "command": "audit_v017.js (connector JS; pinned v016 moments)",
       "result": "PASS_SCOPED: 65536 map enumeration, 48/144/4608 covariance cases, exact finite interval separation and mixture covariance"
+    },
+    {
+      "command": "audit_v018.js (connector JS)",
+      "result": "PASS_SCOPED: chain/composition/Gram checks, two-prime lower rank bounds, exact moment and finite interval discrimination, numerical dwell/reset"
     }
   ],
-  "finding": "EXACT 4 S3-equivariant HOLD selectors, unique maximal minority rule six labels, no total; A4/C3 leaves 3 maximal complement-invariant rules. Minimal pointed register 3; source frame/receipt only capacity. One coherent probe distinguishes all three diagonals at s=1/2 by rigorous tail. Persistent versus redraw covariance differs. Native move OPEN.",
-  "next_action": "Two-level composed isometric embedding and memory/diagonal history observability, fixed chart and exact ranks; no source selector promotion. Claim held pending integration.",
+  "finding": "EXACT nested 15+52+322 memory, T02=T12 T01 and compression A0/2; one local diagonal changes original face moment at order4. Modular reachable lower bounds315/383, hidden memory >=300/368 (exact upper OPEN). Sequential reset changes original coarse response and discards stock.",
+  "next_action": "Exact rational rank upper, equal-stock hidden-state discrimination, controlled approximate memory and source selection. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
