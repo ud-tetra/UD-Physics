@@ -1,0 +1,223 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-030",
+  "session_id": "temporal-20261211-gpt62-01",
+  "question": "Do stable elementary candidates form persistent composites, and does 3D admit a finite escape-energy gap?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "CANDIDATE",
+    "OPEN"
+  ],
+  "source_revision": {
+    "ud": "a1cda17a7101c6073ea1077de8f1ebe1e5327879",
+    "physics": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "prior": "84403a40eda5bce78f7cd938fb413c86b47ddd44",
+    "protocol": "91530a0fbdd015603c84af6f450bca3b64662377",
+    "separated_protocol": "8c29897c637ce5f84d0fef49fecaafcb4cc8b1ae",
+    "ritz_protocol": "e4b0b1582f79bd185acd69969a8592f963a3e98c"
+  },
+  "assumptions": [
+    "same candidate action a=1,kappa=1/100; v0.29 archive, three-cell support windows, explicitly truncated antisymmetric product ansatz",
+    "classical expectation Gauss and occupation covariance replacement, no physical quantization",
+    "3D finite Kuhn cubes, unit Hasse weights, frozen nonflat links, L-infinity anchor distance"
+  ],
+  "objects": [
+    {
+      "symbol": "F_ik,jl",
+      "exact_expression": "Aij Bkl-Ail Bkj-Akj Bil+Akl Bij; normalize",
+      "scope": "four-slot trial not full ground"
+    },
+    {
+      "symbol": "W",
+      "exact_expression": "(e_i-e_j)^T G(e_k-e_l)",
+      "scope": "cross-charge term in disjoint window compression"
+    },
+    {
+      "symbol": "Ritz gain",
+      "exact_expression": "(sqrt(delta^2+4 sigma^2)-delta)/2>0 if sigma>0",
+      "scope": "exact eigenproduct with cross fluctuation"
+    },
+    {
+      "symbol": "resistance error",
+      "exact_expression": "4(n-1)^2 max|L0 Q-2^45 I|/2^45",
+      "scope": "grounded inverse bound, exact integer check"
+    },
+    {
+      "symbol": "escape gap",
+      "exact_expression": "positive-vector lower minus rational trial upper",
+      "scope": "frozen finite 3D hard-support threshold only"
+    }
+  ],
+  "verification": {
+    "constructor_only": true,
+    "summary": {
+      "soft": {
+        "gradientBefore": 1.642628379773335e-7,
+        "gradientAfter": 1.3104646935801048e-12,
+        "energy": -7.744990201321543,
+        "schur": [
+          0.0013653788546942021,
+          0.0033977213312721567,
+          0.0045353447651974455
+        ],
+        "eigenResidual": 8.317075108787692e-17,
+        "matterGap": 1.0643018238245725,
+        "cgResidual": 5.692844761135521e-13,
+        "negative": 0,
+        "modes": [
+          {
+            "densityTranslation": 0.8914235032271285,
+            "holonomyTranslation": 0.02028728142064187,
+            "centerDerivative": -0.08474850989179102,
+            "meanDerivative": 0.002592800185211212,
+            "varianceDerivative": 0.009372226850270546,
+            "nearDiamondFraction": 0.9418274462110406
+          },
+          {
+            "densityTranslation": 0.12633054461233698,
+            "holonomyTranslation": 0.13542880793928425
+          },
+          {
+            "densityTranslation": 0.278260226977855,
+            "holonomyTranslation": 0.025201943943507502
+          }
+        ]
+      },
+      "composite": {
+        "trials": 188,
+        "fullDimensions": [
+          9492561,
+          37271025
+        ],
+        "maxRestrictedDimension": 3575881,
+        "rows": [
+          {
+            "M": 9,
+            "field": "pi",
+            "offset": 5,
+            "E0": -11.77666583665486,
+            "E": -14.356126673951637,
+            "Efar": -14.34843995959656,
+            "d": 4.833822373611792,
+            "var": 0.7397757275958519
+          },
+          {
+            "M": 9,
+            "field": "elementary_relaxed",
+            "offset": 3,
+            "E0": -13.361673391237954,
+            "E": -14.024917032538662,
+            "Efar": -10.49703076441968,
+            "d": 1.8001949459499627,
+            "var": 0.44097351947831953
+          },
+          {
+            "M": 13,
+            "field": "pi",
+            "offset": 6,
+            "E0": -10.57674237079485,
+            "E": -13.170081730173106,
+            "Efar": -13.148440392224089,
+            "d": 5.99064449830361,
+            "var": 0.9021685359686558
+          },
+          {
+            "M": 13,
+            "field": "elementary_relaxed",
+            "offset": 3,
+            "E0": -12.791202579545407,
+            "E": -13.832407923045901,
+            "Efar": -8.855300270038425,
+            "d": 1.6559236388141996,
+            "var": 0.39630258293527776
+          }
+        ],
+        "separated": [
+          {
+            "M": 9,
+            "E": -15.152170339900758,
+            "gradient": 6.061455532687353e-7,
+            "d": 5.846173025493936,
+            "delta": 1.127253307362096
+          },
+          {
+            "M": 13,
+            "E": -15.154032706616263,
+            "gradient": 2.0640141443757133e-7,
+            "d": 9.863833435714216,
+            "delta": 1.321624783570362
+          }
+        ]
+      },
+      "ritz": {
+        "trials": 34,
+        "minGain": 3.383498587260591e-10,
+        "maxGain": 0.000015196952306545498,
+        "separatedGains": [
+          4.000363327517043e-7,
+          3.383498587260591e-10
+        ],
+        "fullRitzResidualMaxApprox": 0.00352
+      },
+      "escape": [
+        {
+          "M": 1,
+          "tetra": 6,
+          "n": 51,
+          "dim": 2601,
+          "threshold": 1,
+          "energy": -7.6332096134789476,
+          "escape": -6.4431251865148775,
+          "freeGap": 1.155533742853958,
+          "exactGap": "593262728058198339460459091/503102011923803664285696000",
+          "gap": 1.1792096115649202,
+          "escapeProb": 0.5621956039190923,
+          "lower": "-3227/500",
+          "inverseResidual": 4
+        },
+        {
+          "M": 2,
+          "tetra": 48,
+          "n": 293,
+          "dim": 85849,
+          "threshold": 2,
+          "energy": 1.4098024723666622,
+          "escape": 4.251194863703601,
+          "freeGap": 2.7541205734599625,
+          "exactGap": "19841492456961906483214993883/7008162779115733508947968000",
+          "gap": 2.8311974310998296,
+          "escapeProb": 0.10495930140815499,
+          "lower": "4241/1000",
+          "inverseResidual": 9
+        },
+        {
+          "M": 3,
+          "tetra": 162,
+          "n": 883,
+          "dim": 779689,
+          "threshold": 2,
+          "energy": 29.74765213896467,
+          "escape": 30.96111137098761,
+          "freeGap": 1.152139035865611,
+          "exactGap": "1638969801500781908019236931/1362008877194398165630976000",
+          "gap": 1.2033473708900455,
+          "escapeProb": 0.3276114756155636,
+          "lower": "30951/1000",
+          "inverseResidual": 10
+        }
+      ],
+      "provenance": "Compact transcription of completed returned run outputs; container reset before original raw archive. Regenerated source/fixtures to be captured separately."
+    }
+  },
+  "target_exposure": "primary pre-execution protocol; extra controls separately registered after initial results; no empirical fit",
+  "limitations": [
+    "differences of trial energies not certified binding energy; combined field not fully optimized",
+    "M13 numerical Schur, not full dynamical mode classification or interval certificate",
+    "finite 3D gap dominated by comparable kinetic finite-box control, no intrinsic binding",
+    "original raw capture interrupted by container reset; repository validation NOT_RUN, independent review pending"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Matched full-field composite relaxation and correlation variational subspace, actual d=0/interior/escape constraints, certified separated threshold; regular 3D asymptotic spectral/escape threshold and active-link gate. Claim held pending integration."
+}

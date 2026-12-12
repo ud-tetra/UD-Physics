@@ -142,10 +142,14 @@
     {
       "command": "cert_v029.py (exact fixture replay); replay_v029.py; scaling_v029.py, local container",
       "result": "PASS_SCOPED exact rational and residual-verified binary64 local certificate, 8 active replays, Branch A numerical classification, 4 larger-carrier optimization starts and full Schur diagnostics"
+    },
+    {
+      "command": "soft_v030.py; composite_v030.py; separated_v030.py; ritz_v030.py; escape3d_v030.py (local container)",
+      "result": "PASS_SCOPED: 13-cell polish and static mode diagnostics; 188 trial energies, 6 separated relaxations, 34 Ritz diagnostics; 3 exact finite escape inequalities. Container reset before full raw capture; compact results transcribed, replay reconstructed separately."
     }
   ],
-  "finding": "SPH v0.29: Branch B local equilibrium exists uniquely in radius 1e-7 rational chart under stated arithmetic model, uniform config Hessian>1/500, orthonormal full reduced >19/10000; local conjugate barrier>9e-18. Branch A numerically positive; 8 active B runs through s24 bounded. M9/M13 numerical candidates RMS1.72165/1.67003, min S0.00477118/0.00136538, M13 off-center. No global, asymptotic, physical or composite promotion.",
-  "next_action": "Construct same-carrier two-neutral dissociation reference and four-slot variational comparison with source-fixed coefficients and resource bounds; independent local-certificate review and 3D resistance-confinement comparator. Claim held pending integration.",
+  "finding": "SPH v0.30: M13 soft mode density translation-like but field-deforming, positive numerical Schur. Fixed elementary-pocket apparent composite preference fails against relaxed separated trials (positive differences1.12725/1.32162); no global binding verdict. Cross-charge fluctuation yields exact conditional 2-vector Ritz gain, small numerical gains. 3D finite escape gaps exact within frozen candidate, comparable free kinetic gaps; intrinsic binding OPEN.",
+  "next_action": "Matched full-field composite relaxation and correlation variational subspace, actual d=0/interior/escape constraints, certified separated threshold; regular 3D asymptotic spectral/escape threshold and active-link gate. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
