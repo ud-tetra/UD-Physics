@@ -1,0 +1,189 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-032",
+  "session_id": "temporal-20261211-gpt62-01",
+  "question": "Quantify 3D frozen relative binding and test active torus stability and full-residual composite enrichment at unchanged coefficients",
+  "source_revision": {
+    "ud": "a1cda17a7101c6073ea1077de8f1ebe1e5327879",
+    "physics": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "prior": "1d492351c39a7fe38bbc23f8f5d108bc87426d0c",
+    "protocol": "6336f12e4fda99c3d4d88dfc28ce0e8bff660403"
+  },
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "symbol": "Delta_3D",
+      "exact_expression": ">1/167270400",
+      "scope": "infinite frozen periodic model a=1"
+    },
+    {
+      "symbol": "D_G",
+      "exact_expression": "(21/10)(I+ones(3))",
+      "scope": "unit Hasse orbit conductivity"
+    },
+    {
+      "symbol": "negative_count",
+      "exact_expression": "ceil((288 L^3/100-28)/(24/100))",
+      "scope": "all-pi active full periodic Schur, lower count only"
+    },
+    {
+      "symbol": "residual_basis",
+      "exact_expression": "span{Y,HY,...,H^5Y}",
+      "scope": "fixed link full-slot numerical Ritz; orbital enrichment separate"
+    }
+  ],
+  "verification": {
+    "summary": {
+      "scope": "compact transcription of executed local results; complete raw witnesses in ZIP",
+      "parameters": {
+        "a": 1,
+        "kappa": "1/100"
+      },
+      "gap": {
+        "exactLower": "1/167270400",
+        "epsilon": -6.740945960618827,
+        "threshold": -13.481891921237654,
+        "greenTensor": [
+          [
+            "21/5",
+            "21/10",
+            "21/10"
+          ],
+          [
+            "21/10",
+            "21/5",
+            "21/10"
+          ],
+          [
+            "21/10",
+            "21/10",
+            "21/5"
+          ]
+        ],
+        "c": 0.07926032136095504,
+        "radial": {
+          "gap": 0.0000889834016756679,
+          "rms": 224.25337014752543
+        },
+        "corrected": [
+          {
+            "basis": 5,
+            "gap": 0.0002692165104545245,
+            "rms": 87.16054245635443
+          },
+          {
+            "basis": 6,
+            "gap": 0.0002692816130266645,
+            "rms": 86.69976741347269
+          },
+          {
+            "basis": 8,
+            "gap": 0.0002692968437805233,
+            "rms": 86.7660557645194
+          }
+        ],
+        "continuum": {
+          "gap": 0.0002695979469260478,
+          "rms": 86.07358552268128
+        }
+      },
+      "torus": {
+        "counts": [
+          {
+            "L": 4,
+            "loops": 3073,
+            "negativeMin": 652
+          },
+          {
+            "L": 6,
+            "loops": 10369,
+            "negativeMin": 2476
+          },
+          {
+            "L": 8,
+            "loops": 24577,
+            "negativeMin": 6028
+          }
+        ],
+        "harmonic": 3,
+        "uniform": {
+          "E": -8.93676510364998,
+          "gradient": 9.34686340583203e-7,
+          "matterResidual": 4.1509077598294887e-14,
+          "nonbinary": 60,
+          "rms": 1.6459506081389634,
+          "escape": 0.5752711075711198,
+          "schurMin": 0.0030944463477107498,
+          "schurMax": 0.10313108066866025,
+          "uniformCount": 49,
+          "nonuniformUntested": 3024,
+          "harmonicCompression": [
+            0.0037204359196529356,
+            0.00372043628078564,
+            0.003720436743545164
+          ],
+          "cgResidual": 6.204014610657204e-11
+        }
+      },
+      "composite": {
+        "krylovE": [
+          -14.724910726212112,
+          -14.941746713711597,
+          -14.971838971090449,
+          -14.982491403655716,
+          -14.985343710448015,
+          -14.98661375926525
+        ],
+        "krylovResidual": [
+          1.0441480295532175,
+          0.41898886218987563,
+          0.26797510619360626,
+          0.15619045219313438,
+          0.10358390041732035,
+          0.0698939149380893
+        ],
+        "expanded": {
+          "orbitals": 10,
+          "dim": 2025,
+          "externalEigenvalues": [
+            0.691754258301115,
+            0.39246881087584945
+          ],
+          "externalTrace": 1.094267352577155,
+          "fixedE": -14.951308740500755,
+          "E": -14.961887992974443,
+          "fullResidual": 0.3872635763438123,
+          "projectedResidual": 3.586764025951514e-14,
+          "mean": 1.8757370145918575,
+          "var": 0.5215622875938553
+        },
+        "priorSeparated": -15.152170339900758,
+        "lower": -17.158583410517014
+      },
+      "artifact": {
+        "sha256": "e00a97cc129f94d38bccd85b423c2c35ad84dacb10ffea885153d6de9b8e0a50",
+        "size": 34914394
+      }
+    },
+    "constructor_only": true
+  },
+  "artifact_receipt": {
+    "bundle": "SPH_v032_replay_bundle.zip",
+    "sha256": "e00a97cc129f94d38bccd85b423c2c35ad84dacb10ffea885153d6de9b8e0a50",
+    "size_bytes": 34914394,
+    "scope": "complete source and local witnesses in downloadable archive; compact repository transcription, not uploaded bulk files"
+  },
+  "limitations": [
+    "actual full infinite eigenvalue and radius not computed; approximate Galerkin and effective-mass estimates",
+    "uniform active Schur only, nonuniform3024 directions unchecked",
+    "no full four-slot or matched separated enrichment and binding certificate",
+    "repo-wide tests NOT_RUN; independent review pending"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Full nonuniform momentum blocks active Schur, independently controlled frozen relative spectral gap/radius, iterative orbital/phase enrichment both channels and sharper separated threshold. Claim held pending integration."
+}

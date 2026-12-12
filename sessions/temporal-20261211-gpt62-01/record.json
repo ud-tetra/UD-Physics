@@ -154,10 +154,14 @@
     {
       "command": "composite_v031.py bound and four placements; check_v031.py; periodic_v031.py L4/6/8; verify_v031.py",
       "result": "PASS_SCOPED: exact separated hard-sector lower, 9 projected optimizations, full-space residual audit, 3 periodic tori, saved integer witness replay and direct resistance check; new analytic infinite-periodic frozen relative spectral binding proof. Raw arrays immediately saved; archive checksum verified."
+    },
+    {
+      "command": "quantitative_v032.py; corrected_v032.py; active_torus_v032.py relax; uniform_schur_v032.py; residual_v032.py; orbital_v032.py; verify_v032.py (local container)",
+      "result": "PASS_SCOPED executed projected estimates, exact graph/rational bound and count, restricted active relaxation, full residual-directed Krylov and nested orbital enrichment; manifest-verified ZIP"
     }
   ],
-  "finding": "SPH v0.31: matched 784-dimensional active-orbital four-slot phase relaxation best -14.724910726, improves fixed-pocket trial but loses to prior separated trial by +0.427259614; exact hard-endpoint lower -17.1585834105, full matter residual1.044148, no certified composite binding. Periodic L4/6/8 added gaps0.008040294/0.002335098/0.001272967, relative spread grows. Exact conditional infinite-periodic frozen theorem: 26 types and axis paths imply integrable Green, attractive expectation >=c/R and kinetic penalty O(R^-2), bound below separated continuum for every a>0; exponential relative localization via exterior weighted resolvent. No active 3D stability or finite numerical radius.",
-  "next_action": "Quantify infinite-periodic frozen binding gap and radius via variational/resolvent estimates and relative-fiber finite-torus convergence; test active 3D branch with finite energy relative to background. Composite enlarge/reoptimize orbital bases and same-field freedom on both channels; sharpen separated lower including magnetic/matter tradeoff. Claim held pending integration.",
+  "finding": "SPH v0.32 exact conditional frozen gap>1/167270400; corrected projected estimate gap0.000269297 and Euclidean RMS86.766; true full eigenvalue/radius OPEN. Exact torus all-pi trace lower count652/2476/6028 hyperbolic pairs. Relaxed L4 uniform 49 positive incl3 harmonic compression; nonuniform3024 unchecked. Six full-slot Krylov E=-14.986614 residual.069894; 10-orbital residual-marginal expansion E=-14.961888 residual.387264; neither beats prior separated trial.",
+  "next_action": "Full nonuniform momentum blocks active Schur, independently controlled frozen relative spectral gap/radius, iterative orbital/phase enrichment both channels and sharper separated threshold. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
