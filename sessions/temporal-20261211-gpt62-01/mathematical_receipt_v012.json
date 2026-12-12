@@ -1,0 +1,196 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-012",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Does a reciprocal passive auxiliary actuator select stabilizing ternary exchange?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "a",
+      "symbol": "a",
+      "object_type": "signed spectral amplitude",
+      "definition": "p_i=a_i², sum p_i=1",
+      "domain": "unit sphere R^3",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "dimensionless",
+      "basis_orientation": "fixed common eigenframe",
+      "metric_measure": "Euclidean",
+      "origin": "assumed",
+      "exact_expression": "a'=Y a",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "unit stock"
+    },
+    {
+      "object_id": "Y",
+      "symbol": "y_ij",
+      "object_type": "antisymmetric auxiliary",
+      "definition": "three pair coordinates",
+      "domain": "R^3",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native rate",
+      "basis_orientation": "i<j",
+      "metric_measure": "sum squares",
+      "origin": "assumed",
+      "exact_expression": "y'=sigma F-gamma y",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "a"
+      ],
+      "normalization": "unit coupling"
+    },
+    {
+      "object_id": "V",
+      "symbol": "V_sigma",
+      "object_type": "model potential",
+      "definition": "C/4 or (1-C)/4",
+      "domain": "unit sphere",
+      "codomain": "nonnegative real",
+      "coefficient_domain": "real",
+      "units": "model storage",
+      "basis_orientation": "permutation invariant",
+      "metric_measure": "quadratic Gram correlation",
+      "origin": "assumed alternatives",
+      "exact_expression": "(sigma C+(1-sigma)/2)/4",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "a"
+      ],
+      "normalization": "no physical energy map"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/NATIVE_TERNARY_EXCHANGE_v0.11.md",
+      "version_or_commit": "42f0cee18531aa967eb60fb03896e1f37a492a54",
+      "section_or_object_id": "vector readout and cubic class",
+      "source_status": "conditional mathematical result"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/PASSIVE_ACTUATOR_PROTOCOL_v0.12.md",
+      "version_or_commit": "8d7febb8541eb81df250464fe531694742529348",
+      "section_or_object_id": "design",
+      "source_status": "candidate pre-execution protocol"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "fixed spectral frame, added antisymmetric auxiliary, chosen two potentials, damping, no physical mapping"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "skew exchange, Lyapunov storage, LaSalle, rank barrier, convolution error",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "derive sign ambiguity and conditional stabilization"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "C_rank2>=1/2; V=C/4",
+    "reduced_expression": "E0<1/8",
+    "factor_origins": [
+      "Cauchy rank2",
+      "chosen model potential normalization"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "candidate continuous time",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "spectral actuator ODE",
+    "initial_phase": null,
+    "coupling": "candidate auxiliary",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "unit sphere x R^3 auxiliary plus sink",
+    "generator_or_update": "a'=Ya; y'=sigma F-gamma y",
+    "initial_boundary_conditions": "declared p,y=0",
+    "conservation_and_sources": "amplitude stock and V+K+H",
+    "projection_and_kernel": "spectral representation; no native detector",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "design freeze; no empirical target; cubic integration correction disclosed",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "two potentials, rates chosen; no fit"
+    ],
+    "search_domain_and_budget": "48 runs, 294912 actuator steps, 250 exact checks",
+    "selection_criterion": "passive sign discrimination",
+    "baseline": "opposite sign, zero damping, instantaneous cubic"
+  },
+  "calculation_steps": [
+    "skew balance",
+    "two potentials",
+    "rank barrier",
+    "LaSalle",
+    "finite-lag bound",
+    "constructor replay"
+  ],
+  "result": {
+    "exact_expression": "V+K+H invariant; m>=[1-sqrt(6Ccap-2)]/3; sign not selected; k approx 2sigma/gamma",
+    "approximation": null,
+    "units": "dimensionless",
+    "precision_and_error": "exact proof; RK4 uncertified",
+    "scope": "assumed actuator only",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic and constructor replay",
+      "command_or_proof_path": "audit_v012.js",
+      "source_revision": "8d7febb8541eb81df250464fe531694742529348",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "passive opposite sign concentrates",
+    "zero damping not attracting",
+    "rank-one zero auxiliary fixed",
+    "initial naive cubic off-simplex drift corrected"
+  ],
+  "limitations": [
+    "native potential and gain unselected",
+    "spectral detector assumed",
+    "no physical energy",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "added auxiliary dynamics"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Source or independently discriminate correlation vs area potential under actual face/seam coupling; phase/common-frame and conforming refinement open. Claim held pending integration."
+}

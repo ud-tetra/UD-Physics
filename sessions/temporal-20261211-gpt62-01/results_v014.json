@@ -1,0 +1,69 @@
+{
+  "localSpectrum": [
+    1,
+    1,
+    4
+  ],
+  "globalSpectrum": [
+    2,
+    2,
+    4,
+    4,
+    4,
+    8
+  ],
+  "localTraceInverse": 2.25,
+  "globalTraceInverse": 1.875,
+  "globalRank": 6,
+  "balancedDimension": 9,
+  "gridCases": 455,
+  "inverseChecks": 16380,
+  "gridMinTotal": 9,
+  "depths": [
+    {
+      "n": 0,
+      "relativeHeight": 1,
+      "quality": 1
+    },
+    {
+      "n": 1,
+      "relativeHeight": 0.25,
+      "quality": 0.4385619557494744
+    },
+    {
+      "n": 2,
+      "relativeHeight": 0.0625,
+      "quality": 0.114484264855485
+    },
+    {
+      "n": 3,
+      "relativeHeight": 0.015625,
+      "quality": 0.02869970269035744
+    },
+    {
+      "n": 4,
+      "relativeHeight": 0.00390625,
+      "quality": 0.00717615735604992
+    },
+    {
+      "n": 5,
+      "relativeHeight": 0.0009765625,
+      "quality": 0.0017940585869916726
+    },
+    {
+      "n": 6,
+      "relativeHeight": 0.000244140625,
+      "quality": 0.00044851494750045
+    },
+    {
+      "n": 7,
+      "relativeHeight": 0.00006103515625,
+      "quality": 0.0001121287415743736
+    },
+    {
+      "n": 8,
+      "relativeHeight": 0.0000152587890625,
+      "quality": 0.00002803218546701936
+    }
+  ]
+}

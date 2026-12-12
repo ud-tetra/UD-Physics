@@ -1,0 +1,148 @@
+{
+  "sel": [
+    3,
+    0,
+    1,
+    2,
+    2,
+    1,
+    0,
+    3
+  ],
+  "valid": [
+    [
+      3,
+      0,
+      1,
+      2,
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      3,
+      3,
+      2,
+      3,
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      0,
+      1,
+      3,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  ],
+  "total": 0,
+  "comp": 2,
+  "cyclicValid": 16,
+  "cyclicTotal": 0,
+  "cyclicComp": 4,
+  "cov": 48,
+  "oneBitTransitions": {
+    "holdHold": 0,
+    "holdMove": 6,
+    "moveHold": 6,
+    "same": 0,
+    "changed": 12
+  },
+  "frameChecks": 144,
+  "fullFrameChecks": 4608,
+  "kernel": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "signaturesNumerators": [
+    [
+      -2,
+      -1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      -1
+    ]
+  ],
+  "oneProbeFourthNumerators": [
+    -3,
+    3,
+    0
+  ],
+  "finiteProbe": {
+    "t": "1/2",
+    "scale": "sqrt(2) times unit-input output",
+    "numerators": [
+      "-9904969917059849",
+      "9904969917059849",
+      "0"
+    ],
+    "denominator": "5484783832399872000",
+    "tailNumerator": "4950377337647764960",
+    "tailDenominator": "2468843807342824783872000",
+    "values": [
+      -0.00180589978014246,
+      0.00180589978014246,
+      0
+    ],
+    "tail": 0.0000020051399456394824,
+    "gaps": [
+      0.003607789280393641,
+      0.001801889500251181,
+      0.001801889500251181
+    ]
+  },
+  "fourthMomentCovNumerator": [
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "fourthMomentCovDenominator": 16
+}

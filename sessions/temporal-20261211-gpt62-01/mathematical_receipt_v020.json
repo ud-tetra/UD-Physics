@@ -1,0 +1,57 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-020",
+  "session_id": "temporal-20261211-gpt62-01",
+  "question": "What chemical structural persistence requirements constrain UD dynamics?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "EMPIRICAL_COMPARATOR",
+    "OPEN"
+  ],
+  "source_revision": {
+    "ud": "a1cda17a7101c6073ea1077de8f1ebe1e5327879",
+    "physics": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "prior": "aa623010613d13d33974be699806766f4485812b"
+  },
+  "assumptions": [
+    "chosen nuclear geometry readout, no atom-to-packet identification",
+    "conventional radial spring, Morse and double-well comparators, not native UD",
+    "public chemical values already exposed"
+  ],
+  "objects": [
+    {
+      "symbol": "Gamma_vib",
+      "exact_expression": "A1+E+2T2",
+      "scope": "methane Td equilibrium displacement representation"
+    },
+    {
+      "symbol": "R M^-1 R^T",
+      "exact_expression": "I/m_H+U U^T/M_C",
+      "scope": "four central stretch springs only"
+    },
+    {
+      "symbol": "G(h)",
+      "exact_expression": "diag(3R²/2,3R²/2,3h²/4)",
+      "scope": "chosen unweighted ammonia geometric readout"
+    },
+    {
+      "symbol": "H",
+      "exact_expression": "p²/2+(q²-1)²",
+      "scope": "dimensionless conventional illustrative barrier"
+    }
+  ],
+  "verification": {
+    "command": "audit_v020.js",
+    "result": "PASS_SCOPED",
+    "constructor_only": true
+  },
+  "target_exposure": "public data seen before audit; no fit; not prediction",
+  "limitations": [
+    "no chemical Hamiltonian or native mass/action map established",
+    "no quantum simulation or empirical measurement",
+    "no repository-wide validation or independent review"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Audit existing joint link-matter Hamiltonian for neutral two-body bound-state family, separation-dependent binding and reduced Hessian; source-block if missing, no fitted chemical constants. Claim held pending integration."
+}

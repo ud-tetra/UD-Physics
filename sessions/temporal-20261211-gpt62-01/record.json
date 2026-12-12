@@ -1,0 +1,168 @@
+{
+  "record_type": "session",
+  "schema_version": 1,
+  "session_id": "temporal-20261211-gpt62-01",
+  "runtime": "GPT-6.2 connector-write / JS exact compute",
+  "task": "temporal-continuity-gate",
+  "goal": "Derive agile Structural Persistence Hypothesis: source-bound organized excitation, identity, energy protection and dynamics",
+  "created_at": "2026-12-11T05:05:00Z",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "source_dirty_at_boot": false,
+  "status": "handoff",
+  "claims": {
+    "temporal-continuity-gate": "9c04f72279025b1b87ab1d37e52ad4a6e010e16b"
+  },
+  "checks": [
+    {
+      "command": "audit.js (executed as JavaScript function in connector runtime)",
+      "result": "PASS_SCOPED"
+    },
+    {
+      "command": "python3 scripts/validate.py",
+      "result": "NOT_RUN",
+      "reason": "Repository not checked out in compute runtime"
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -v",
+      "result": "NOT_RUN",
+      "reason": "Repository not checked out in compute runtime"
+    },
+    {
+      "command": "audit_v02.js (executed as JavaScript function in connector runtime)",
+      "result": "PASS_SCOPED: 68 top moment pairs, 109 boundary nilpotency columns, 2999 skew entries"
+    },
+    {
+      "command": "audit_v03.js (executed in connector JS)",
+      "result": "PASS_SCOPED: Gram determinant 15; 128-step sweep; contrast, budget and collision checks at 1e-12"
+    },
+    {
+      "command": "audit_v04.js (executed in connector JS)",
+      "result": "PASS_SCOPED: RK4 step refinement, reset/no-read/no-write/frozen controls, idle retention, stock checks"
+    },
+    {
+      "command": "audit_v05.js (connector JS)",
+      "result": "PASS_SCOPED: 36 runs, 15360 cycles, exact integer reversal inequality, numerical perturbation and refinement checks"
+    },
+    {
+      "command": "audit_v06.js (connector JS)",
+      "result": "PASS_SCOPED: full-carrier controls, 8 repeated runs/4608 cycles, 32/64 RK4, stock ledger"
+    },
+    {
+      "command": "audit_v07.js (connector JS)",
+      "result": "PASS_SCOPED: 128 synthetic histories, 4096 cycles, 768 probes; baseline advantage not established"
+    },
+    {
+      "command": "audit_v08.js (connector JS)",
+      "result": "PASS_SCOPED: 143360 episodes, zero EMA action/greedy disagreements, zero integration-refinement action/greedy disagreements; NO_ADVANTAGE"
+    },
+    {
+      "command": "audit_v09.js (connector JS)",
+      "result": "PASS_SCOPED: exact integer relabeling, Gram and phase-pencil checks; analytic dynamics and recursion"
+    },
+    {
+      "command": "audit_v010.js (connector JS)",
+      "result": "PASS_SCOPED: 153 integer pair-current cases, 36 runs, 1152 stages; no computational advantage"
+    },
+    {
+      "command": "audit_v011.js (connector JS)",
+      "result": "PASS_SCOPED: native projector identities, 125 frame readout cases, 625 coefficient tuples and exact aliases"
+    },
+    {
+      "command": "audit_v012.js (connector JS)",
+      "result": "PASS_SCOPED: 250 exact derivative checks, 48 runs, 294912 steps; passive sign no-go"
+    },
+    {
+      "command": "audit_v013.js (connector JS)",
+      "result": "PASS_SCOPED: 125 exact cross-product cases, 465 simplex grid cases, 9 recursive diagnostics"
+    },
+    {
+      "command": "audit_v014.js (connector JS)",
+      "result": "PASS_SCOPED: local/global Gram, 455 insertion cases, 16380 exact inverse checks, conforming no-go analytic"
+    },
+    {
+      "command": "audit_v015.js (connector JS)",
+      "result": "PASS_SCOPED: six exact shape spectra, 4680 cells, nested mesh, chain and compression/leakage identities"
+    },
+    {
+      "command": "audit_v016.js (connector JS)",
+      "result": "PASS_SCOPED: all three diagonal carriers, exact BigInt rank closure, moments and finite response discriminant"
+    },
+    {
+      "command": "audit_v017.js (connector JS; pinned v016 moments)",
+      "result": "PASS_SCOPED: 65536 map enumeration, 48/144/4608 covariance cases, exact finite interval separation and mixture covariance"
+    },
+    {
+      "command": "audit_v018.js (connector JS)",
+      "result": "PASS_SCOPED: chain/composition/Gram checks, two-prime lower rank bounds, exact moment and finite interval discrimination, numerical dwell/reset"
+    },
+    {
+      "command": "v0.18.1 analytic equal-stock reflection and finite-gap proof",
+      "result": "PASS_SCOPED: same original coarse state/stock, distinct future response; exact derivative -sqrt(3/2), finite gap >1/64"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v019.py (local container)",
+      "result": "PASS_SCOPED: 18 configs, 33 times, 16 seeded inputs; analytic ideal finite-horizon certificate; original connector JS timeout"
+    },
+    {
+      "command": "audit_v020.js (connector JS)",
+      "result": "PASS_SCOPED: 24 group character checks, radial rank/Gram spectrum, 17 height witnesses, 289 exact energy checks; public chemical comparison only"
+    },
+    {
+      "command": "audit_v021.js (connector JS)",
+      "result": "PASS_SCOPED: exact eigenvector, force, curl/curvature bound, 18 diamond signs, layer polynomial and 12 numerical trial inequalities"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v022.py (local container)",
+      "result": "PASS_SCOPED exact chain, glued root isolation, PF bounds and 120 feasible numerical trials; positive-kappa stationary candidate NOT_ESTABLISHED"
+    },
+    {
+      "command": "audit_v023.js (connector JS)",
+      "result": "PASS_SCOPED: 78 diamond signs, 47 ownership columns, degree Rayleigh, alias, 2401 exchange identities and FSWAP involution; analytic variational/Gram proofs"
+    },
+    {
+      "command": "audit_v024.js (connector JS)",
+      "result": "PASS_SCOPED: 1081 pair distances, endpoint row bounds, exact Rayleigh and energy gaps, 188 Gauss derivative checks; analytic proofs"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v025.py (local container)",
+      "result": "PASS_SCOPED: 3 exact rational near/far grounded solves; 12 fixed-link product variational runs; numerical scaling shows no plateau"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v026.py (local container)",
+      "result": "PASS_SCOPED: 4 chain sizes, eigsh residual and positive-start replay, 4 active-link DOP853 runs; serialization cast correction, no full 4-slot solve"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v027.py (local container)",
+      "result": "PASS_SCOPED reduced Hessian and 2266 squared modes; NUMERICAL 16 hyperbolic pairs at kappa=1/100; 4 worst-mode replay runs; AUTO_FREEZE stability"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v028.py; python exact_v028.py; python cert_v028.py; python full_hessian_v028.py (local container)",
+      "result": "PASS_SCOPED ten starts, one Newton polish, exact rational energy exclusions and numerical positive Hessian; exact root certificate OPEN"
+    },
+    {
+      "command": "cert_v029.py (exact fixture replay); replay_v029.py; scaling_v029.py, local container",
+      "result": "PASS_SCOPED exact rational and residual-verified binary64 local certificate, 8 active replays, Branch A numerical classification, 4 larger-carrier optimization starts and full Schur diagnostics"
+    },
+    {
+      "command": "soft_v030.py; composite_v030.py; separated_v030.py; ritz_v030.py; escape3d_v030.py (local container)",
+      "result": "PASS_SCOPED: 13-cell polish and static mode diagnostics; 188 trial energies, 6 separated relaxations, 34 Ritz diagnostics; 3 exact finite escape inequalities. Container reset before full raw capture; compact results transcribed, replay reconstructed separately."
+    },
+    {
+      "command": "escape3d_v030.check on regenerated saved integer witnesses M1/2/3",
+      "result": "PASS, exact fractions match original runs; explicit integer overflow guards; 3D archive SHA256 7cce383f6444a558304bb683b9179868f5baebdd0f99a615ce8b711d13ca1d8a"
+    }
+  ],
+  "finding": "SPH v0.30: M13 soft mode density translation-like but field-deforming, positive numerical Schur. Fixed elementary-pocket apparent composite preference fails against relaxed separated trials (positive differences1.12725/1.32162); no global binding verdict. Cross-charge fluctuation yields exact conditional 2-vector Ritz gain, small numerical gains. 3D finite escape gaps exact within frozen candidate, comparable free kinetic gaps; intrinsic binding OPEN.",
+  "next_action": "Matched full-field composite relaxation and correlation variational subspace, actual d=0/interior/escape constraints, certified separated threshold; regular 3D asymptotic spectral/escape threshold and active-link gate. Claim held pending integration.",
+  "mathematical_profile": {
+    "coefficient_domain": "F2, exact integer counts",
+    "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
+    "applicable_methods": [
+      "finite-state algebra",
+      "clock parity",
+      "operator noncommutation",
+      "projection and readout"
+    ],
+    "clock_metric_units_conventions": "external operation index; dimensionless; no SI map; pair labels and seam identity assumed; no energy metric"
+  }
+}

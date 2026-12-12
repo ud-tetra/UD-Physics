@@ -1,0 +1,171 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-005",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Does repeated training saturate hidden memory and can a bounded leaky candidate guarantee reversal?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "r",
+      "symbol": "r",
+      "object_type": "retained scalar",
+      "definition": "v0.4 memory with candidate leak",
+      "domain": "R",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native normalized",
+      "basis_orientation": "exchange odd",
+      "metric_measure": "no memory energy metric",
+      "origin": "assumed",
+      "exact_expression": "r'=-2f(a-b)-lambda*r",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "lambda=1/4 chosen"
+    },
+    {
+      "object_id": "e",
+      "symbol": "e",
+      "object_type": "per-cycle error",
+      "definition": "additive post-idle perturbation",
+      "domain": "[-1/4096,1/4096]",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native r",
+      "basis_orientation": "scalar",
+      "metric_measure": "absolute value",
+      "origin": "assumed",
+      "exact_expression": "|e|<=1/4096",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [],
+      "normalization": "quantization step 1/2048"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/ADAPTIVE_SEAM_MEMORY_v0.4.md",
+      "version_or_commit": "cebdf1887e09ae10fecfa611719209420eabe3aa",
+      "section_or_object_id": "candidate equations",
+      "source_status": "conditional design"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/RETRAINING_PROTOCOL_v0.5.md",
+      "version_or_commit": "c24e562573cf092df16b26d092d74974929e058c",
+      "section_or_object_id": "pre-execution protocol",
+      "source_status": "design freeze"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "v0.4 restricted lane, chosen linear leak, external unit preparation and reset, h=1/8 d=1"
+    },
+    {
+      "id": "A2",
+      "description": "scalar bounded error only after idle; no measured noise"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "ODE inequalities, invariant interval, exact integer reversal",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "bound memory and retraining latency"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "1/5+3/64; (4/5)^31/5<1/4096",
+    "reduced_expression": "79/320; 4096*4^31<5^32",
+    "factor_origins": [
+      "cycle cap",
+      "unit-prep integrated write bound",
+      "leak and error envelope"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "native generator parameter plus external preparation count",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "train h=1/8, reset, idle d=1",
+    "initial_phase": null,
+    "coupling": "candidate seam",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "R^5 times R",
+    "generator_or_update": "v0.4 amplitude equations, leaky write",
+    "initial_boundary_conditions": "r=0, unit preparations externally supplied",
+    "conservation_and_sources": "amplitude stock during training; reset export OPEN",
+    "projection_and_kernel": "r, tanh r, probe curvature",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "pre-execution registered exploratory test; no empirical targets",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "chosen leak and error bounds, not fitted"
+    ],
+    "search_domain_and_budget": "36 runs, 15360 cycles",
+    "selection_criterion": "boundedness and sign reversal",
+    "baseline": "original integrator, conventional leaky oscillator"
+  },
+  "calculation_steps": [
+    "uniform original growth",
+    "variation of constants cap",
+    "signed write lower bound",
+    "reversal recurrence",
+    "RK4 replay"
+  ],
+  "result": {
+    "exact_expression": "|r_post|<=1/5; |r_train|<=79/320; reversal <=31 cycles",
+    "approximation": "3 cycles in tested leaky switch cases",
+    "units": "native r and cycle count",
+    "precision_and_error": "exact inequalities; RK4 uncertified",
+    "scope": "specified candidate external-cycle protocol",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic proof and constructor replay",
+      "command_or_proof_path": "audit_v05.js",
+      "source_revision": "c24e562573cf092df16b26d092d74974929e058c",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "original unbounded hidden state and no tested reversal",
+    "leak destroys indefinite retention",
+    "alternating training need not be unbiased"
+  ],
+  "limitations": [
+    "native write/read/leak not selected",
+    "reset export and memory energy OPEN",
+    "noise only post-idle",
+    "conventional null exact",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Source actual weighted current write/read, reciprocal memory resource and reset export; investigate multi-seam communication under matched conventional baselines. Claim held pending integration."
+}

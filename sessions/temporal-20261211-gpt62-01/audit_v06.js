@@ -1,0 +1,20 @@
+function audit(){
+ const h=1/8,assert=(v,m)=>{if(!v)throw Error(m)},cells=[[0,1,2,3],[0,1,2,4]],ss=new Map();
+ for(const c of cells)for(let m=1;m<16;m++){let t=c.filter((_,j)=>m&(1<<j));ss.set(t.join(","),t)}
+ const s=[...ss.values()].sort((a,b)=>a.length-b.length||a.join(",").localeCompare(b.join(","))),ix=new Map(s.map((x,i)=>[x.join(","),i])),n=s.length,ia=ix.get("0,1,2,3"),ib=ix.get("0,1,2,4"),f=ix.get("0,1,2"),ir=n,iH=n+1;
+ const D=Array.from({length:n},()=>Array(n).fill(0));for(let j=0;j<n;j++)if(s[j].length>1)for(let k=0;k<s[j].length;k++)D[ix.get(s[j].filter((_,i)=>i!==k).join(","))][j]=(-1)**k;
+ const A=D.map((row,i)=>row.map((x,j)=>x-D[j][i])),links=A.map(row=>row.map((v,j)=>[j,v]).filter(x=>x[1]));
+ const sq=x=>x.reduce((z,v)=>z+v*v,0),N=x=>sq(x.slice(0,n+1))+x[iH],prep=(c,r=0,H=0)=>Array.from({length:n+2},(_,i)=>i===ir?r:i===iH?H:i===(c==="A"?ia:c==="B"?ib:-1)?1:0);
+ function rhs(x,lambda,mode){let r=x[ir],m=mode==="no-feedback"||mode==="no-memory"?0:Math.tanh(r),g=1+m,k=1-m,w=g*x[ia]-k*x[ib],active=mode!=="no-write"&&mode!=="no-memory",y=links.map(row=>row.reduce((z,[j,v])=>z+v*x[j],0));y[ia]+=m*x[f];y[ib]-=m*x[f];y[f]+=-m*x[ia]+m*x[ib]+(active?2*r*w:0);y.push((active?-2*x[f]*w:0)-lambda*r,2*lambda*r*r);return y}
+ function run(x,t,k,lambda,mode="live"){let dt=t/k,max=0,stock=N(x),add=(x,y,c)=>x.map((v,j)=>v+c*y[j]);for(let i=0;i<k;i++){const a=rhs(x,lambda,mode),b=rhs(add(x,a,dt/2),lambda,mode),c=rhs(add(x,b,dt/2),lambda,mode),d=rhs(add(x,c,dt),lambda,mode);x=x.map((v,j)=>v+dt*(a[j]+2*b[j]+2*c[j]+d[j])/6);max=Math.max(max,Math.abs(N(x)-stock))}return {x,max}}
+ const idle=(r,H,l)=>{let p=r*Math.exp(-l);return [p,H+r*r-p*p]};
+ const tests=[];for(const l of [0,1/4])for(const k of [32,64]){let a=run(prep("A"),h,k,l),b=run(prep("B"),h,k,l),r=a.x[ir];assert(r>0&&Math.abs(r+b.x[ir])<1e-13,"mirror");let r0=idle(r,0,l)[0],pa=run(prep("A",r0),h,k,l),pb=run(prep("A",-r0),h,k,l),m=Math.tanh(r0);
+ const controls={};for(const mode of ["no-feedback","no-write","no-memory"]){let ta=run(prep("A"),h,k,l,mode),tb=run(prep("B"),h,k,l,mode),ra=idle(ta.x[ir],0,l)[0],rb=idle(tb.x[ir],0,l)[0],p=run(prep("A",ra),h,k,l,mode),q=run(prep("A",rb),h,k,l,mode);controls[mode]={r:ra,local:p.x[ia]-q.x[ia],receiver:p.x[ib]-q.x[ib]}}
+ const resetA=run(prep("A"),h,k,l),resetB=run(prep("A"),h,k,l);controls["full-reset"]={local:resetA.x[ia]-resetB.x[ia],receiver:resetA.x[ib]-resetB.x[ib],exportedMemoryStockEach:r0*r0};
+ const lower=sq(a.x.slice(0,n).filter((_,i)=>s[i].length<=2));assert(lower>0,"lower degrees excited");assert(pa.x[ib]>pb.x[ib],"receiver contrast");assert(controls["no-write"].receiver===0&&controls["no-memory"].receiver===0&&controls["full-reset"].receiver===0,"controls");
+ tests.push({lambda:l,steps:k,r,postIdle:r0,trainingLowerStock:lower,trainingSink:a.x[iH],probeA:{a:pa.x[ia],b:pa.x[ib]},probeB:{a:pb.x[ia],b:pb.x[ib]},localContrast:pa.x[ia]-pb.x[ia],receiverContrast:pa.x[ib]-pb.x[ib],curvatureLocal:4*(r0*(1+m*m)-m),curvatureReceiver:4*r0*(1-m*m),controls,maxStockResidual:Math.max(a.max,b.max,pa.max,pb.max)})}
+ const cycles=[];for(const count of [64,512])for(const quant of [false,true])for(const k of [32,64]){let r=0,H=0,In=0,Out=0,E=0,maxLedger=0,maxStep=0,rev=null,trace=[0];for(let j=0;j<2*count;j++){In++;const z=run(prep(j<count?"A":"B",r,H),h,k,1/4);maxStep=Math.max(maxStep,z.max);Out+=sq(z.x.slice(0,n));[r,H]=idle(z.x[ir],z.x[iH],1/4);if(quant){let v=Math.round(r*2048)/2048;E+=v*v-r*r;r=v}maxLedger=Math.max(maxLedger,Math.abs(r*r+H+Out-In-E));trace.push(r);if(j>=count&&r<0&&rev===null)rev=j-count+1;assert(Math.abs(r)<=2,"post-idle cap")}
+ assert(rev!==null,"reversal");cycles.push({count,quant,steps:k,afterA:trace[count],final:r,reversal:rev,peak:Math.max(...trace.map(Math.abs)),incoming:In,outgoing:Out,sink:H,quantizationStock:E,maxLedgerResidual:maxLedger,maxStepResidual:maxStep,trace:k===64?trace:undefined})}
+ return {dimensions:[5,9,7,2],tests,cycles,totalCycles:2*2*2*(64+512),note:"All numerical integration noncertified; exact algebra separate."}
+}
+console.log(JSON.stringify(audit(),null,2));
