@@ -130,10 +130,14 @@
     {
       "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v026.py (local container)",
       "result": "PASS_SCOPED: 4 chain sizes, eigsh residual and positive-start replay, 4 active-link DOP853 runs; serialization cast correction, no full 4-slot solve"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v027.py (local container)",
+      "result": "PASS_SCOPED reduced Hessian and 2266 squared modes; NUMERICAL 16 hyperbolic pairs at kappa=1/100; 4 worst-mode replay runs; AUTO_FREEZE stability"
     }
   ],
-  "finding": "SPH elementary candidate neutral pair: exact R_eff>=anchor separation/33, uniform frozen eigenstate RMS<=3+1584/a for negative energy; ground below locked subspace, active-link nonflat relative equilibrium and finite-time diagnostic. No physical or two-neutral binding.",
-  "next_action": "Gauge-reduced active-link Hessian and same-carrier two-neutral-cluster dissociation threshold with certified variational bounds, correct four-slot dimensions; no fitted repulsion. Claim held pending integration.",
+  "finding": "SPH exact Coulomb-gauge reduced Hessian/Schur and symmetric frequency matrix, positive kappa=0 control theorem; registered kappa=1/100 pi-holonomy branch 16 numerical hyperbolic pairs, gamma≈0.204418; nonlinear finite perturbation 135x at s24. AUTO_FREEZE branch stability; confinement theorem unchanged; composite deferred.",
+  "next_action": "Find genuine constrained active-link ground/relative equilibria at SAME a=1,kappa=1/100, full loop/matter optimization, gauge-reduced stiffness and relative confinement; only then composite same-carrier threshold. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
