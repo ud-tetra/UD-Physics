@@ -158,10 +158,14 @@
     {
       "command": "quantitative_v032.py; corrected_v032.py; active_torus_v032.py relax; uniform_schur_v032.py; residual_v032.py; orbital_v032.py; verify_v032.py (local container)",
       "result": "PASS_SCOPED executed projected estimates, exact graph/rational bound and count, restricted active relaxation, full residual-directed Krylov and nested orbital enrichment; manifest-verified ZIP"
+    },
+    {
+      "command": "momentum_v033.py; cert_denominator_v033.py; bs_finite_v033.py; orbital_separated_v033.py; residual_separated_v033.py; hard_sep_v033.py; bound_competition_v033.py",
+      "result": "PASS_SCOPED: 35 representatives cover all63 nonzero q, 3024 positive loop directions; uniform49 positive; exact nonuniform denominator >3/25; finite untruncated BS method verified; symmetric endpoint enrichment and hard-separated Ritz; exact lower improved3/25. Infinite full spectral solve OPEN. Complete ZIP manifest verified."
     }
   ],
-  "finding": "SPH v0.32 exact conditional frozen gap>1/167270400; corrected projected estimate gap0.000269297 and Euclidean RMS86.766; true full eigenvalue/radius OPEN. Exact torus all-pi trace lower count652/2476/6028 hyperbolic pairs. Relaxed L4 uniform 49 positive incl3 harmonic compression; nonuniform3024 unchecked. Six full-slot Krylov E=-14.986614 residual.069894; 10-orbital residual-marginal expansion E=-14.961888 residual.387264; neither beats prior separated trial.",
-  "next_action": "Full nonuniform momentum blocks active Schur, independently controlled frozen relative spectral gap/radius, iterative orbital/phase enrichment both channels and sharper separated threshold. Claim held pending integration.",
+  "finding": "SPH v0.33 full finite L4 momentum Schur numerical positive 3073/3073, minimum .00309444635; exact independent nonuniform matter lower >3/25; harmonic-local mixing explicit; exact equilibrium enclosure OPEN. Finite 676-type BS replay matches direct energies ~1e-14, infinite gap/radius independent verification blocked by grid memory. Matched endpoint enrichment leaves hard sector; true separated trial -15.149102972; exact hard-sector lower -17.0385834105 (gain3/25), composite binding OPEN.",
+  "next_action": "Exact local root/Hessian enclosure and 3D nonlinear Gauss replay; controlled adaptive full-type infinite BS with error bounds; joint correlated matched field relaxation and stronger dissociation lower. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",

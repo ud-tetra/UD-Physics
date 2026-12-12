@@ -1,0 +1,117 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-033",
+  "session_id": "temporal-20261211-gpt62-01",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "OPEN"
+  ],
+  "source_revision": {
+    "prior": "a10f56ecc27623a23580a16bb4ff9d039e0bc37a",
+    "protocol": "87db5f228cda01faf73134ef8d55f213efb1c68f",
+    "supplement": "b4efb4f2b84c65482ac71a89aeecfe10f3d0fa78"
+  },
+  "assumptions": [
+    "same candidate action, archived exact dyadic phase coordinates, ordinary graph resistance",
+    "finite L4 uniform phase and complete momentum tangent",
+    "hard separated endpoint support sector for exact lower"
+  ],
+  "verification": {
+    "physicalPromotion": 0,
+    "scope": "NUMERICAL/PASS_SCOPED full finite momentum Schur; exact nonuniform denominator and hard-sector lower; infinite independent spectral verification OPEN",
+    "momentum": {
+      "L": 4,
+      "representatives": 35,
+      "nonuniformBlocks": 63,
+      "positiveNonuniform": 3024,
+      "positiveUniform": 49,
+      "negative": 0,
+      "zeroNumerical": 0,
+      "minUniform": 0.003094446347711114,
+      "minNonuniform": 0.006682140070776778,
+      "maxNonuniform": 0.11528372572081913,
+      "minSchurK": [
+        0,
+        1,
+        3
+      ],
+      "minMatter": 0.2861470082200892,
+      "minMatterK": [
+        2,
+        2,
+        2
+      ],
+      "maxMatter": 1.0567876159863747,
+      "exactDenominatorLower": "10258992749472688220240619189241/79228162981182923454667554816000",
+      "exactGroundTrialUpper": "-5754174586176911164047723924269/633825303849463387637340438528",
+      "maxMatterResidual": 7.246371067319636e-9,
+      "maxCGResidual": 1.8136054556463693e-10,
+      "maxCGRelative": 1.999557417767606e-9,
+      "maxWard": 4.484078135581803e-14,
+      "maxAntiK": 2.840648085244681e-15,
+      "maxAntiW": 2.295440384595044e-15,
+      "harmonicMix": 0.0054086038297032945,
+      "harmonicEffective": [
+        0.0031384664937747836,
+        0.003138466846603598,
+        0.0031384672979827334
+      ],
+      "softestHarmonicWeight": 0.9848082486411697
+    },
+    "BS": [
+      {
+        "L": 4,
+        "dimension": 43264,
+        "E": -13.499237878507294,
+        "referenceDifference": 1.7763568394002505e-15,
+        "rmsEuclidean": 2.1188523724841914
+      },
+      {
+        "L": 8,
+        "dimension": 346112,
+        "E": -13.490543673866604,
+        "referenceDifference": 1.0658141036401503e-14,
+        "rmsEuclidean": 4.052753996565991
+      }
+    ],
+    "composite": {
+      "endpoint6": {
+        "energy": -14.578482710253413,
+        "residual": 0.32700973231235003,
+        "hardProbability": 0.8576518364833212
+      },
+      "endpoint10": {
+        "energy": -14.426214808601006,
+        "residual": 1.0786334663863113,
+        "hardProbability": 0.8069101347309315
+      },
+      "hardSector": {
+        "dimension": 923521,
+        "product": -15.149102456728961,
+        "ritz": -15.149102972025297,
+        "residual": 0.000024622559164172747
+      },
+      "newLower": "-316350830471215200246497713/18566733093312709368217600",
+      "improvement": "3/25",
+      "combinedBest": -14.98661375926525,
+      "separatedPrior": -15.152170339900758
+    },
+    "archive": {
+      "filename": "SPH_v033_replay_bundle.zip",
+      "sha256": "a7ed8514d85609843ac0b3f11e8f1c0502b38d825184535c1f4793bff8410b6b",
+      "bytes": 46567624,
+      "entries": 85,
+      "scope": "full local evidence, not uploaded to GitHub"
+    }
+  },
+  "limitations": [
+    "numerical positive Schur at approximate equilibrium, no exact root or interval full Hessian",
+    "finite BS method only, infinite scale unresolved",
+    "no certified composite binding or full matched correlated hard-sector phase relaxation",
+    "repository validation/independent review pending"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Exact local root/Hessian enclosure and 3D nonlinear Gauss replay; controlled adaptive full-type infinite BS with error bounds; joint correlated matched field relaxation and stronger dissociation lower. Claim held pending integration."
+}
