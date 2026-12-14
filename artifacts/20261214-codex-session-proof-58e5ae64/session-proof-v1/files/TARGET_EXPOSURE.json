@@ -1,0 +1,15 @@
+{
+  "mode": "RETROSPECTIVE_EXPOSED_CONSTRUCTOR_AUDIT",
+  "known_target_mentions": [
+    "fine-structure coupling",
+    "Higgs quartic 33/256",
+    "dark-matter ratio 64/37",
+    "proton/electron mass ratio"
+  ],
+  "new_target_fitting": "NONE in this capture; algebra verifies declared historical inputs and conditional illustrations",
+  "historical_formula_search_history": "NOT_RECOVERED in full; no claim of target blindness",
+  "calibration": "LC L,C,I0,mu and finite-load benchmark parameters are declared apparatus/design inputs; no measured calibration supplied",
+  "preregistration": "NOT_CLAIMED",
+  "independent_empirical_data": "NONE supplied for this capture",
+  "full_private_conversation": "NOT_CAPTURED; selected research artifacts and context index only"
+}

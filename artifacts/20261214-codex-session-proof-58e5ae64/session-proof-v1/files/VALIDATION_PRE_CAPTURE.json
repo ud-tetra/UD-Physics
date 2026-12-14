@@ -1,0 +1,7 @@
+{
+  "repository_validation": "PASS: 934 records; digests and documentation links valid",
+  "unit_tests": "PASS: 17 tests",
+  "scope": "Before final schema-2 capture; final validation is in owning session",
+  "initial_link_failure": "Preserved report required its original SVG companion; companion restored without editing source report",
+  "physical_promotion": 0
+}

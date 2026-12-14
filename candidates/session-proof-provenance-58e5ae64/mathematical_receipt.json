@@ -1,0 +1,708 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "SESSION_PROOF_V1",
+  "session_id": "20261214-codex-session-proof-58e5ae64",
+  "candidate_id": "session-proof-provenance-58e5ae64",
+  "question": "Which selected session claims have source-bound proofs and how should screening provenance be represented?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "SP01",
+      "symbol": "stipulated exposure carrier X",
+      "object_type": "stipulated exposure carrier X",
+      "definition": "|S4|*|F2^3|=24*8=192",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "|S4|*|F2^3|=24*8=192",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "L039",
+        "EXCLUSIVITY"
+      ],
+      "assumption_ids": [
+        "Cartesian product model; independent binary pair labels"
+      ],
+      "dependency_ids": [],
+      "normalization": "Does not count observed particles or force a physical group orbit."
+    },
+    {
+      "object_id": "SP02",
+      "symbol": "selected defect set and complement",
+      "object_type": "selected defect set and complement",
+      "definition": "D={e}x(Theta minus {0}); |D|=7; |X minus D|=185",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "D={e}x(Theta minus {0}); |D|=7; |X minus D|=185",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "EXCLUSIVITY",
+        "L039"
+      ],
+      "assumption_ids": [
+        "Stated reference-fiber defect law"
+      ],
+      "dependency_ids": [],
+      "normalization": "Selection law remains an assumption; carrier symmetry alone permits alternatives."
+    },
+    {
+      "object_id": "SP03",
+      "symbol": "structural ratios, response dimension, reciprocal",
+      "object_type": "structural ratios, response dimension, reciprocal",
+      "definition": "7/192; 185/192; dim Sym^2_0(R3)=5; (7/192)/5=7/960; reciprocal=960/7",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "7/192; 185/192; dim Sym^2_0(R3)=5; (7/192)/5=7/960; reciprocal=960/7",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "L039",
+        "EXCLUSIVITY"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "No electromagnetic coupling, probability, or dynamic allocation follows from equality alone."
+    },
+    {
+      "object_id": "SP04",
+      "symbol": "scalar attenuation prefix",
+      "object_type": "scalar attenuation prefix",
+      "definition": "X_n=X0*(185/192)^n",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "X_n=X0*(185/192)^n",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "METHOD"
+      ],
+      "assumption_ids": [
+        "Assumed positive scalar fixed-response recurrence"
+      ],
+      "dependency_ids": [],
+      "normalization": "This law leaves every stopping depth admissible."
+    },
+    {
+      "object_id": "SP05",
+      "symbol": "native multi-loop count selector",
+      "object_type": "native multi-loop count selector",
+      "definition": "No source-complete selector recovered in the bounded inspected source set; no proof of universal source absence. Edge count, layer count and perturbative order remain distinct.",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "imported",
+      "exact_expression": null,
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "MASTER",
+        "L039"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "No source-complete selector recovered in the bounded inspected source set; no proof of universal source absence. Edge count, layer count and perturbative order remain distinct."
+    },
+    {
+      "object_id": "SP06",
+      "symbol": "K4 cycle space and one-use closed route",
+      "object_type": "K4 cycle space and one-use closed route",
+      "definition": "dim ker B1=6-4+1=3; four degree-3 vertices",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "dim ker B1=6-4+1=3; four degree-3 vertices",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "METHOD"
+      ],
+      "assumption_ids": [
+        "Unweighted undirected K4 one-skeleton; one traversal per edge"
+      ],
+      "dependency_ids": [],
+      "normalization": "No closed trail uses all six edges exactly once; does not refute arbitrary six-factor interactions."
+    },
+    {
+      "object_id": "SP07",
+      "symbol": "finite clock and continuous recurrence",
+      "object_type": "finite clock and continuous recurrence",
+      "definition": "period=m/gcd(a,m); joint lcm for independent common ticks; sqrt(5/3) irrational",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "period=m/gcd(a,m); joint lcm for independent common ticks; sqrt(5/3) irrational",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "METHOD",
+        "R120"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "No physical tick duration or common full-state period for simultaneous sqrt3/sqrt5 active modes."
+    },
+    {
+      "object_id": "SP08",
+      "symbol": "four-coordinate invariant module",
+      "object_type": "four-coordinate invariant module",
+      "definition": "M=[[4,1],[1,4]]; q_prime=v; v_prime=-Mq; H4=diag(I,M^-1)",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "M=[[4,1],[1,4]]; q_prime=v; v_prime=-Mq; H4=diag(I,M^-1)",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "R120",
+        "R121"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Fixed oriented two-tetrahedron carrier and unit simplex metric only."
+    },
+    {
+      "object_id": "SP09",
+      "symbol": "two ideal voltage outputs and reconstruction",
+      "object_type": "two ideal voltage outputs and reconstruction",
+      "definition": "yF=-(v1+v2)/5; yP=v1-v2; observability rank 4",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "yF=-(v1+v2)/5; yP=v1-v2; observability rank 4",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "R121"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Balanced ideal unloaded module; each output alone has rank 2."
+    },
+    {
+      "object_id": "SP10",
+      "symbol": "sample-error bound",
+      "object_type": "sample-error bound",
+      "definition": "||delta c||<9nu for nu>0; <=9nu for nu>=0",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "||delta c||<9nu for nu>0; <=9nu for nu>=0",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "R121"
+      ],
+      "assumption_ids": [
+        "Four normalized sample errors bounded by nu; h=1/4; exact ideal model"
+      ],
+      "dependency_ids": [],
+      "normalization": "Positive-budget qualification is made explicit; no gain/timing/model-error guarantee."
+    },
+    {
+      "object_id": "SP11",
+      "symbol": "passive LC state and energy map",
+      "object_type": "passive LC state and energy map",
+      "definition": "q=I/I0; tau=t/sqrt(LC); E=L I0^2 H4",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "q=I/I0; tau=t/sqrt(LC); E=L I0^2 H4",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "R121"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Apparatus design inputs set SI scale; does not derive universal time/action units."
+    },
+    {
+      "object_id": "SP12",
+      "symbol": "loaded apparatus balance and dynamics",
+      "object_type": "loaded apparatus balance and dynamics",
+      "definition": "Edot=-Gp VF^2-Rs J^2; two cubic modal factors; benchmark dynamic observability rank 6",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "Edot=-Gp VF^2-Rs J^2; two cubic modal factors; benchmark dynamic observability rank 6",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "R121"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Strict six-mode decay under stated positive loading assumptions; four static offsets remain; excludes full recorder/reset/bath cost."
+    },
+    {
+      "object_id": "SP13",
+      "symbol": "three bipyramid carrier spectra and weighted star",
+      "object_type": "three bipyramid carrier spectra and weighted star",
+      "definition": "spoke 11D; two-cell 23D; hub subdivision 41D; explicit spectra and two-weight characteristic polynomial",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "spoke 11D; two-cell 23D; hub subdivision 41D; explicit spectra and two-weight characteristic polynomial",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "R120"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Selected finite carriers, metrics and interaction weights; no unique physical carrier inferred."
+    },
+    {
+      "object_id": "SP14",
+      "symbol": "refinement metric and intertwining",
+      "object_type": "refinement metric and intertwining",
+      "definition": "H=R^T R+(I-SR)^T(I-SR); A_f,H S=S A_c",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "derived",
+      "exact_expression": "H=R^T R+(I-SR)^T(I-SR); A_f,H S=S A_c",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "R120"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "A constructive metric choice preserves coarse dynamics; native metric selection remains open."
+    },
+    {
+      "object_id": "SP15",
+      "symbol": "proposed Higgs quartic correspondence",
+      "object_type": "proposed Higgs quartic correspondence",
+      "definition": "33/256",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "imported",
+      "exact_expression": "33/256",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "L039",
+        "MASTER"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Exact current source equations, observable definitions, selection history, scale conventions and independent correspondence evidence were not recovered; no physical identification asserted."
+    },
+    {
+      "object_id": "SP16",
+      "symbol": "proposed dark-matter density correspondence",
+      "object_type": "proposed dark-matter density correspondence",
+      "definition": "64/37",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "imported",
+      "exact_expression": "64/37",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "L039",
+        "MASTER"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Exact current source equations, observable definitions, selection history, scale conventions and independent correspondence evidence were not recovered; no physical identification asserted."
+    },
+    {
+      "object_id": "SP17",
+      "symbol": "proposed proton/electron mass correspondence",
+      "object_type": "proposed proton/electron mass correspondence",
+      "definition": "Exact current source equations, observable definitions, selection history, scale conventions and independent correspondence evidence were not recovered; no physical identification asserted.",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "imported",
+      "exact_expression": null,
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "L039",
+        "MASTER"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Exact current source equations, observable definitions, selection history, scale conventions and independent correspondence evidence were not recovered; no physical identification asserted."
+    },
+    {
+      "object_id": "SP18",
+      "symbol": "historical versus later G05/G06 scope",
+      "object_type": "historical versus later G05/G06 scope",
+      "definition": "v0.39 G05 open -> later universal scalar retired; O14 eta_A=A0/hbar numerical value open",
+      "domain": "Explicit per PROOFS.md P1-P9; OPEN physical claims have no supplied complete map",
+      "codomain": null,
+      "coefficient_domain": "Z/Q exact with real conditional dynamics; source-typed OPEN otherwise",
+      "units": "dimensionless unless explicitly apparatus SI",
+      "basis_orientation": "sorted simplex orientation where applicable",
+      "metric_measure": "unit simplex/inherited H4 or declared LC metric; no undeclared probability measure",
+      "origin": "imported",
+      "exact_expression": "v0.39 G05 open -> later universal scalar retired; O14 eta_A=A0/hbar numerical value open",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "L039",
+        "G0506"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Preserve older reports as dated strata. Do not silently reuse a retired universal scalar or unqualified reciprocal notation."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BOOT",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/BOOTLOADER.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "v1.1; load order",
+      "source_status": "current runtime instruction"
+    },
+    {
+      "source_id": "AGENTS",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/AGENTS.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "repository-wide",
+      "source_status": "current runtime instruction"
+    },
+    {
+      "source_id": "DISCOVERY",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/instructions/UD_DISCOVERY_v1.3.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "v1.3",
+      "source_status": "current runtime instruction"
+    },
+    {
+      "source_id": "METHOD",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/docs/UD_MATHEMATICAL_METHOD_v1.0.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "v1.0 §§1-8",
+      "source_status": "current mathematical method"
+    },
+    {
+      "source_id": "CONCURRENCY",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/docs/CONCURRENCY.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "v2.0",
+      "source_status": "current runtime instruction"
+    },
+    {
+      "source_id": "ARTIFACTS",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/docs/ARTIFACTS.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "schema 2 capture",
+      "source_status": "current runtime instruction"
+    },
+    {
+      "source_id": "MISSION",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/docs/proposals/UD-MISSION-002-v0.2-authorized-implementation.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "v0.2",
+      "source_status": "architect-authorized computational mission"
+    },
+    {
+      "source_id": "LENS",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/docs/UD_COMPUTATIONAL_REVIEWER_LENS_v0.1.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "v0.1",
+      "source_status": "review scope"
+    },
+    {
+      "source_id": "CURRENT",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/state/CURRENT.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "pinned integrated index",
+      "source_status": "index; not standalone proof"
+    },
+    {
+      "source_id": "EXCLUSIVITY",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/candidates/aw5-gap4-native-holonomy/AW5_STRUCTURAL_EXCLUSIVITY_AND_GAP4_DRAFT.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "§1 conditional defect law and carrier-only no-go",
+      "source_status": "constructor draft; independent review open"
+    },
+    {
+      "source_id": "MASTER",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/artifacts/g0506step-20261105-01/exact-001/inputs/001-004-UD_Master_Full.tex",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Fine-Structure Dressing; mass hierarchy; cosmological screening",
+      "source_status": "source stratum; not current certification"
+    },
+    {
+      "source_id": "G0506",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/experiments/g05-g06-joint-proof/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Versioned status and objects; G05 restricted scalar theorem",
+      "source_status": "later integrated scope amendment"
+    },
+    {
+      "source_id": "L039",
+      "url_or_repo_path": "20-UD_COEFFICIENT_PROVENANCE_LEDGER_v0.39-2-.md",
+      "version_or_commit": "v0.39 (22 August 2026)",
+      "section_or_object_id": "P01-P06, P10, C01-C06, G05-G06, H01",
+      "source_status": "historical user-supplied source; not current canonical ledger"
+    },
+    {
+      "source_id": "CRL2",
+      "url_or_repo_path": "21-UD_GOVERNANCE_CRL2_SUBDIVISION_v1.0.md",
+      "version_or_commit": "v1.0",
+      "section_or_object_id": "§§1-6; status governance proposal",
+      "source_status": "user-supplied governance proposal"
+    },
+    {
+      "source_id": "R120",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD/commit/53c96276623fee508f521c6c6a983f0798c1aacd",
+      "version_or_commit": "53c96276623fee508f521c6c6a983f0798c1aacd",
+      "section_or_object_id": "report and full package",
+      "source_status": "recovered historical constructor development; not newly integrated mainline evidence"
+    },
+    {
+      "source_id": "R121",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD/commit/e7f3ee66485a9d3dcd76724cf9e42fcfc3a28a59",
+      "version_or_commit": "e7f3ee66485a9d3dcd76724cf9e42fcfc3a28a59",
+      "section_or_object_id": "report and full package",
+      "source_status": "recovered historical constructor development; not newly integrated mainline evidence"
+    },
+    {
+      "source_id": "R120_MANIFEST",
+      "url_or_repo_path": "sources/R120_MANIFEST.json",
+      "version_or_commit": "53c96276623fee508f521c6c6a983f0798c1aacd",
+      "section_or_object_id": "every original entry",
+      "source_status": "original public immutable capture manifest; every listed entry verified against recovered bytes"
+    },
+    {
+      "source_id": "R121_MANIFEST",
+      "url_or_repo_path": "sources/R121_MANIFEST.json",
+      "version_or_commit": "e7f3ee66485a9d3dcd76724cf9e42fcfc3a28a59",
+      "section_or_object_id": "every original entry",
+      "source_status": "original public immutable capture manifest; every listed entry verified against recovered bytes"
+    }
+  ],
+  "assumptions": [
+    "Stipulated exposure product and separately imposed seven-defect law",
+    "Scalar screening recurrence is illustrative, not a sourced physical law",
+    "Fixed oriented complexes, unit metrics and source-specified readout",
+    "LC material values and loading are apparatus/design inputs; balanced preparation"
+  ],
+  "technique_plan": [
+    {
+      "technique": "Exact counting",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "Separate carrier, defect and response objects"
+    },
+    {
+      "technique": "Rational and symbolic algebra",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "Independent finite-matrix certificates"
+    },
+    {
+      "technique": "Clock/modular analysis",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "Separate event periods from continuous irrational spectra and seconds"
+    },
+    {
+      "technique": "Topology/spectra",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "Boundary nilpotency, cycle rank and complete characteristic polynomials"
+    },
+    {
+      "technique": "Conservation/readout",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "Prove energy metrics, observability, noise and loading loss"
+    },
+    {
+      "technique": "Source/fit audit",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "Preserve target exposure and unsupported selectors"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "4!*2^3; 2^3-1; 192-7; 3*4/2-1",
+    "reduced_expression": "192;7;185;5;7/960",
+    "factor_origins": [
+      "permutations",
+      "binary labels on three opposite pairs",
+      "declared defect law",
+      "traceless symmetric operator dimension"
+    ],
+    "factorization": "192=2^6*3;960=2^6*3*5",
+    "divisibility_gcd_lcm": "P4: period m/gcd(a,m); joint lcm under independent common ticks"
+  },
+  "clock_receipt": {
+    "clock_type": "integer register versus real continuous phase",
+    "modulus": "explicit variable m for finite illustration",
+    "residue_convention": "0,...,m-1",
+    "update_rule": "x(n+1)=x(n)+a mod m; q_prime=v,v_prime=-Mq separately",
+    "initial_phase": "declared per P4/P5",
+    "coupling": "independent finite illustration; coupled two-tetrahedron modes",
+    "period_claim": "P4; no common period for simultaneously active sqrt3/sqrt5 modes",
+    "physical_unit_map": "LC tau=t/sqrt(LC) is a declared apparatus map, not a native event-time derivation"
+  },
+  "dynamics_readout": {
+    "state_space": "P5 R4 embedded in 23D chain carrier; 9/10-state electrical analogue",
+    "generator_or_update": "A=D^T-D, A4=[[0,I],[-M,0]], loaded equations in P8",
+    "initial_boundary_conditions": "fixed complex, balanced charge prep; declared initial cell excitation",
+    "conservation_and_sources": "H4 energy conservation; loaded E_dot=-Gp VF^2-Rs J^2; drive I^T U separately",
+    "projection_and_kernel": "each ideal single channel rank2; joint rank4; loaded benchmark dynamics rank6 plus four offsets",
+    "physical_mapping": "P7 calibrated LC analogue only"
+  },
+  "target_exposure": {
+    "mode": "RETROSPECTIVE_EXPOSED_CONSTRUCTOR_AUDIT",
+    "known_target_mentions": [
+      "fine-structure coupling",
+      "Higgs quartic 33/256",
+      "dark-matter ratio 64/37",
+      "proton/electron mass ratio"
+    ],
+    "new_target_fitting": "NONE in this capture; algebra verifies declared historical inputs and conditional illustrations",
+    "historical_formula_search_history": "NOT_RECOVERED in full; no claim of target blindness",
+    "calibration": "LC L,C,I0,mu and finite-load benchmark parameters are declared apparatus/design inputs; no measured calibration supplied",
+    "preregistration": "NOT_CLAIMED",
+    "independent_empirical_data": "NONE supplied for this capture",
+    "full_private_conversation": "NOT_CAPTURED; selected research artifacts and context index only"
+  },
+  "calculation_steps": [
+    "Recover archives and verify expected digests/inventories",
+    "Inspect original scripts and intentionally replay in fresh directories",
+    "Derive P1-P9; independently reconstruct central identities using SymPy",
+    "Cross-reference all substantive claims to proofs or OPEN gates"
+  ],
+  "result": {
+    "exact_expression": "P1-P9 and 44 symbolic certificates; 29 source-file integrity checks",
+    "approximation": "14 recovered numerical corroborations, separately typed",
+    "units": "dimensionless formal quantities or explicitly declared apparatus SI",
+    "precision_and_error": "Exact arithmetic for symbolic identities; original numerical tolerances preserved",
+    "scope": "Selected visible session and recovered source archives; no universal source-absence proof",
+    "physical_interpretation": "CANDIDATE_ANALOGUE; Physical Promotion 0"
+  },
+  "verification": [
+    {
+      "method": "written proofs",
+      "command_or_proof_path": "PROOFS.md P1-P9",
+      "source_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "actual_result": "COMPLETE_WITH_EXPLICIT_ASSUMPTIONS",
+      "review_relationship": "constructor"
+    },
+    {
+      "method": "independent symbolic implementation",
+      "command_or_proof_path": "verify_session_proofs.py; proof_checks.json",
+      "source_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "actual_result": "PASS: 44 exact algebra, 29 integrity checks",
+      "review_relationship": "same constructor; separate implementation"
+    },
+    {
+      "method": "recovered original script replay",
+      "command_or_proof_path": "REPLAY_RECEIPTS.json",
+      "source_revision": "R120/R121 commits",
+      "actual_result": "PASS: 98 exact and 14 numerical checks; original output JSON bytes match",
+      "review_relationship": "constructor recovery replay"
+    },
+    {
+      "method": "cross-origin archive provenance",
+      "command_or_proof_path": "RECOVERY_RECEIPT.json and sources/R120_MANIFEST.json, sources/R121_MANIFEST.json",
+      "source_revision": "R120/R121 commits",
+      "actual_result": "PASS: 33 original public manifest entries match recovered bytes",
+      "review_relationship": "constructor byte verification"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "Three-defect relabeling-invariant alternative refutes carrier-only uniqueness",
+    "Fixed scalar response permits every finite depth",
+    "K4 has no closed trail using all six edges once",
+    "Single-channel readout misses a normal mode; Euclidean refinement does not intertwine",
+    "Finite loads dissipate both modes; original coarse quadrature failure preserved in original report"
+  ],
+  "limitations": [
+    "Nonconstructor review PENDING",
+    "No physical acquisition or independent calibration",
+    "No complete historical formula-search or conversation export",
+    "Missing Gap2_FINAL_Finite_Genesis.png",
+    "Physical target aliases and screening selector remain OPEN"
+  ],
+  "changed_dependencies": [
+    "SP-A01 positive-noise endpoint qualification",
+    "SP-A02 preserve later G05 retirement and G06 convention scope"
+  ],
+  "artifact_manifest_refs": [
+    "artifacts/20261214-codex-session-proof-58e5ae64/session-proof-v1/manifest.json"
+  ],
+  "next_discriminant": "Name one intended screening observable/operator and derive its source-bound path/depth selection without choosing the count for agreement."
+}

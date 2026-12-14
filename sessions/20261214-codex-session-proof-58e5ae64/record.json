@@ -1,0 +1,71 @@
+{
+  "record_type": "session",
+  "schema_version": 1,
+  "session_id": "20261214-codex-session-proof-58e5ae64",
+  "runtime": "Codex GPT-6 (runtime description; serving identifier unavailable)",
+  "task": "session-proof-provenance-58e5ae64",
+  "goal": "Capture selected session research, prove central algebra, and prepare a provenance-complete UD SOA handoff",
+  "created_at": "2026-12-14T22:57:57.433828+00:00",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "source_dirty_at_boot": false,
+  "status": "handoff",
+  "claims": {
+    "session-proof-provenance-58e5ae64": {
+      "ref": "refs/heads/claims/session-proof-provenance-58e5ae64",
+      "sha": "7dc648e525ffc50d81f76388f95271933b6498cd",
+      "status": "held"
+    }
+  },
+  "checks": [
+    {
+      "name": "source_recovery",
+      "status": "PASS",
+      "details": "29 internal inventory checks, 33 original public capture entries"
+    },
+    {
+      "name": "historical_replays",
+      "status": "PASS",
+      "details": "98 exact and 14 numerical; original output JSON bytes match"
+    },
+    {
+      "name": "independent_symbolic_implementation",
+      "status": "PASS",
+      "details": "44 exact algebra checks; same constructor, not independent review"
+    },
+    {
+      "name": "fresh_bundle_replay",
+      "status": "PASS",
+      "details": "Exact proof receipt matches"
+    },
+    {
+      "name": "final_repository_validation",
+      "status": "PASS",
+      "details": "PASS: 935 records; manifest digests and local documentation links valid."
+    },
+    {
+      "name": "unit_tests",
+      "status": "PASS",
+      "details": "17 tests; final run after capture; see UNIT_TESTS.log"
+    }
+  ],
+  "finding": "Proof/provenance package complete under declared scope; screening selector and physical aliases OPEN.",
+  "next_action": "Nonconstructor review of P1-P9, then a source-bound screening-depth selector.",
+  "mathematical_profile": {
+    "coefficient_domain": "Z and Q exact; real continuous normalized dynamics; numerical corroboration separately labeled",
+    "exactness_or_precision_plan": "Written proofs plus independent Fraction/SymPy finite-matrix replay; preserved historical check receipts",
+    "applicable_methods": [
+      "typed counting",
+      "rational algebra",
+      "boundary nilpotency",
+      "spectra and observability",
+      "continuous versus modular clocks",
+      "screening-depth underdetermination"
+    ],
+    "clock_metric_units_conventions": "Unit simplex metrics and normalized time for module; separately declared LC parameters for physical analogue; scalar attenuation only conditional."
+  },
+  "checkpoint_at": "2026-12-14T23:10:58.001440+00:00",
+  "checkpoint_source": {
+    "revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "dirty": true
+  }
+}

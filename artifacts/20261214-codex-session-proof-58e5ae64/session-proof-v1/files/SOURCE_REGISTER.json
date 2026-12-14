@@ -1,0 +1,206 @@
+{
+  "version": "1.0",
+  "verified_at": "2026-12-14T23:07:09.086915+00:00",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "sources": [
+    {
+      "source_id": "BOOT",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "BOOTLOADER.md",
+      "section": "v1.1; load order",
+      "source_status": "current runtime instruction",
+      "sha256": "62ba6bbd13f011cf551f8e292d56ca44f2b92a7a9a8de17fa577301c3ba93aea",
+      "size_bytes": 5419,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/BOOTLOADER.md"
+    },
+    {
+      "source_id": "AGENTS",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "AGENTS.md",
+      "section": "repository-wide",
+      "source_status": "current runtime instruction",
+      "sha256": "7b56330bf1897a1e18a64978007efcddffad3c55cc2976d51b53e686dc9f101f",
+      "size_bytes": 2810,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/AGENTS.md"
+    },
+    {
+      "source_id": "DISCOVERY",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "instructions/UD_DISCOVERY_v1.3.md",
+      "section": "v1.3",
+      "source_status": "current runtime instruction",
+      "sha256": "d96fffb8f736847dd660b59d46c40369164bd46005f5f8174a730389000119d2",
+      "size_bytes": 11457,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/instructions/UD_DISCOVERY_v1.3.md"
+    },
+    {
+      "source_id": "METHOD",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "docs/UD_MATHEMATICAL_METHOD_v1.0.md",
+      "section": "v1.0 \u00a7\u00a71-8",
+      "source_status": "current mathematical method",
+      "sha256": "911585ef0707dba0720f5bd8465cf18c801b0b8aa5adb75b6be9504c392282a6",
+      "size_bytes": 15719,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/docs/UD_MATHEMATICAL_METHOD_v1.0.md"
+    },
+    {
+      "source_id": "CONCURRENCY",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "docs/CONCURRENCY.md",
+      "section": "v2.0",
+      "source_status": "current runtime instruction",
+      "sha256": "c63f8e1747bb13c08616332050588f48e0ff440da3e0979fe251172b4b469be3",
+      "size_bytes": 4628,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/docs/CONCURRENCY.md"
+    },
+    {
+      "source_id": "ARTIFACTS",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "docs/ARTIFACTS.md",
+      "section": "schema 2 capture",
+      "source_status": "current runtime instruction",
+      "sha256": "eec17ff364c3d17aff616d4cb297d740c9cad2f3193dd530b4b2f517b9d4e4f0",
+      "size_bytes": 4745,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/docs/ARTIFACTS.md"
+    },
+    {
+      "source_id": "MISSION",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "docs/proposals/UD-MISSION-002-v0.2-authorized-implementation.md",
+      "section": "v0.2",
+      "source_status": "architect-authorized computational mission",
+      "sha256": "62551b1a2fdb89478bf937e794fb10490ba3bac194e648a8bc105e147c22ba71",
+      "size_bytes": 4548,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/docs/proposals/UD-MISSION-002-v0.2-authorized-implementation.md"
+    },
+    {
+      "source_id": "LENS",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "docs/UD_COMPUTATIONAL_REVIEWER_LENS_v0.1.md",
+      "section": "v0.1",
+      "source_status": "review scope",
+      "sha256": "9ac8043ed09b1bea28beb23aa38781eb7e93885808a12d2c67cb24a8ba1e7acf",
+      "size_bytes": 2709,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/docs/UD_COMPUTATIONAL_REVIEWER_LENS_v0.1.md"
+    },
+    {
+      "source_id": "CURRENT",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "state/CURRENT.md",
+      "section": "pinned integrated index",
+      "source_status": "index; not standalone proof",
+      "sha256": "59918e9e001777b5ccbd18f88d5882ea11b72457a04e237eeaf4977ed9dad538",
+      "size_bytes": 67218,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/state/CURRENT.md"
+    },
+    {
+      "source_id": "EXCLUSIVITY",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "candidates/aw5-gap4-native-holonomy/AW5_STRUCTURAL_EXCLUSIVITY_AND_GAP4_DRAFT.md",
+      "section": "\u00a71 conditional defect law and carrier-only no-go",
+      "source_status": "constructor draft; independent review open",
+      "sha256": "68d10ec33e3f5ba090dabf76bcda310496317c2f6d32d5d1d30d74be9a046d8a",
+      "size_bytes": 6462,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/candidates/aw5-gap4-native-holonomy/AW5_STRUCTURAL_EXCLUSIVITY_AND_GAP4_DRAFT.md"
+    },
+    {
+      "source_id": "MASTER",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "artifacts/g0506step-20261105-01/exact-001/inputs/001-004-UD_Master_Full.tex",
+      "section": "Fine-Structure Dressing; mass hierarchy; cosmological screening",
+      "source_status": "source stratum; not current certification",
+      "sha256": "4c93f63cb57f9de7959919e20a7d2811f6a29832701b20aa98c4de4c99e4feb3",
+      "size_bytes": 42577,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/artifacts/g0506step-20261105-01/exact-001/inputs/001-004-UD_Master_Full.tex"
+    },
+    {
+      "source_id": "G0506",
+      "repository": "ud-tetra/UD-Physics",
+      "commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "path": "experiments/g05-g06-joint-proof/README.md",
+      "section": "Versioned status and objects; G05 restricted scalar theorem",
+      "source_status": "later integrated scope amendment",
+      "sha256": "9cda91b4c97473e0b7c36d1ce8119b2ae25051372f527b01e3f3a43efbb758ff",
+      "size_bytes": 8584,
+      "url": "https://github.com/ud-tetra/UD-Physics/blob/80525f1296a15f4a87f0efecc491679deec39b9b/experiments/g05-g06-joint-proof/README.md"
+    },
+    {
+      "source_id": "L039",
+      "version": "v0.39 (22 August 2026)",
+      "source_status": "historical user-supplied source; not current canonical ledger",
+      "sha256": "1281aa8454013fbbdbcf8ada07af0aefe81014003f25a27f3929ad43afffae63",
+      "size_bytes": 43009,
+      "original_name": "20-UD_COEFFICIENT_PROVENANCE_LEDGER_v0.39-2-.md",
+      "section": "P01-P06, P10, C01-C06, G05-G06, H01",
+      "preserved_in": "both recovered source archives; explicit current run input"
+    },
+    {
+      "source_id": "CRL2",
+      "version": "v1.0",
+      "source_status": "user-supplied governance proposal",
+      "sha256": "8e9e8159fe2e5c4bdc234712e02db0151fc77f4a92c140372279a1e9717689a4",
+      "size_bytes": 4882,
+      "original_name": "21-UD_GOVERNANCE_CRL2_SUBDIVISION_v1.0.md",
+      "section": "\u00a7\u00a71-6; status governance proposal",
+      "preserved_in": "both recovered source archives; explicit current run input"
+    },
+    {
+      "source_id": "R120",
+      "repository": "ud-tetra/UD",
+      "commit": "53c96276623fee508f521c6c6a983f0798c1aacd",
+      "version": "v0.1",
+      "original_archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "report": "UD_Bipyramid_Bridge_Exploration_v0.1.md",
+      "source_status": "recovered historical constructor development; not newly integrated mainline evidence",
+      "sha256": "4b544d5031a329bb33a81af271f65cb16b366687ed4e9161f1fab124a1b473a2",
+      "size_bytes": 154536,
+      "preserved_in": "run inputs; downloadable bundle inputs",
+      "url": "https://github.com/ud-tetra/UD/commit/53c96276623fee508f521c6c6a983f0798c1aacd"
+    },
+    {
+      "source_id": "R121",
+      "repository": "ud-tetra/UD",
+      "commit": "e7f3ee66485a9d3dcd76724cf9e42fcfc3a28a59",
+      "version": "v0.1",
+      "original_archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "report": "UD_Four_Coordinate_Physical_Realization_and_Two_Channel_Readout_v0.1.md",
+      "source_status": "recovered historical constructor development; not newly integrated mainline evidence",
+      "sha256": "7b5a152114c7caf41e9de0a9cbb4cdbb50167d3d93a0ca5b08845bd8d75e4c58",
+      "size_bytes": 219752,
+      "preserved_in": "run inputs; downloadable bundle inputs",
+      "url": "https://github.com/ud-tetra/UD/commit/e7f3ee66485a9d3dcd76724cf9e42fcfc3a28a59"
+    },
+    {
+      "source_id": "R120_MANIFEST",
+      "repository": "ud-tetra/UD",
+      "commit": "53c96276623fee508f521c6c6a983f0798c1aacd",
+      "path_in_capture": "sources/R120_MANIFEST.json",
+      "sha256": "3449bd2eb6f0f5862580696631001f85c19de776ab7c4dd5b20c90f86893a575",
+      "size_bytes": 5395,
+      "source_status": "original public immutable capture manifest; every listed entry verified against recovered bytes",
+      "section": "full file inventory"
+    },
+    {
+      "source_id": "R121_MANIFEST",
+      "repository": "ud-tetra/UD",
+      "commit": "e7f3ee66485a9d3dcd76724cf9e42fcfc3a28a59",
+      "path_in_capture": "sources/R121_MANIFEST.json",
+      "sha256": "478ce2cfc9c4f263d75a08303f9d60b2dc7a3c47b61d3e4844d2fc0a6aff1e14",
+      "size_bytes": 5862,
+      "source_status": "original public immutable capture manifest; every listed entry verified against recovered bytes",
+      "section": "full file inventory"
+    }
+  ],
+  "source_priority_note": "Do not promote the attached v0.39 snapshot to current canon; retain G0506 later retirement and convention amendments."
+}

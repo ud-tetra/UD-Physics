@@ -1,0 +1,34 @@
+{
+  "record_type": "candidate",
+  "schema_version": 1,
+  "candidate_id": "session-proof-provenance-58e5ae64",
+  "session_id": "20261214-codex-session-proof-58e5ae64",
+  "question": "Which selected session claims have source-complete proofs and which remain conditional or open?",
+  "status": "EXPORT_CANDIDATE",
+  "evidence": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "OPEN"
+  ],
+  "assumptions": [
+    "Declared exposure product and defect selection",
+    "Fixed carrier and metric",
+    "Illustrative scalar attenuation law is not derived from counts",
+    "LC physical mapping is an apparatus model"
+  ],
+  "physical_mapping": "Conditional LC analogue; physical promotion 0",
+  "target_exposure": "RETROSPECTIVE_EXPOSED; see TARGET_EXPOSURE.json",
+  "fitted_choices": [
+    "Historical target-selection history not fully recovered; no new physical fit performed"
+  ],
+  "sources": [
+    "SOURCE_REGISTER.json"
+  ],
+  "baseline": "Exact native incidence, ordinary passive LC model, alternative defect/depth choices",
+  "result": "98 recovered exact and 14 numerical checks pass again; 44 new exact symbolic checks and 29 integrity checks pass; proof dossier P1-P9 complete under stated premises",
+  "next_discriminant": "Nonconstructor review and source-bound screening depth selector",
+  "mathematical_receipts": [
+    "mathematical_receipt.json"
+  ]
+}

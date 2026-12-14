@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "command": "python verify_session_proofs.py --bipyramid-zip inputs/UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip --physical-zip inputs/UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip --output proof_checks_replayed.json",
+  "stdout": "{\"status\": \"PASS\", \"exact_algebra_checks\": 44, \"integrity_file_checks\": 29, \"physical_promotion\": 0, \"review_relationship\": \"separate symbolic implementation by the same constructor; not nonconstructor review\", \"scope\": \"Finite identities plus written general proofs P1-P9; no loop-count source or physical constant identification\"}\n",
+  "same_proof_receipt": true,
+  "package_sha256": "b932aa1badaa659c7623ff13fd89a757b902efb9ffd51a4d19f6bc824106eb3d",
+  "package_size_bytes": 527015,
+  "manifest_file_count": 40
+}
