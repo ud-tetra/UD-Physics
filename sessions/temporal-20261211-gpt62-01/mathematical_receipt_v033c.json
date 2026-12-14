@@ -1,0 +1,106 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-033c",
+  "session_id": "temporal-20261211-gpt62-01",
+  "question": "Independent full momentum Schur, full-internal-type frozen momentum-window estimates, and matched hard-separated residual and lower bound?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "OPEN"
+  ],
+  "source_revision": {
+    "prior": "a10f56ecc27623a23580a16bb4ff9d039e0bc37a",
+    "protocol": "87db5f228cda01faf73134ef8d55f213efb1c68f",
+    "supplement": "ba3a4de1f763b1694b7f7a3ed67f917001fb4216"
+  },
+  "assumptions": [
+    "same candidate action a=1,kappa=1/100",
+    "archived near-stationary L4 periodic candidate; full momentum and conjugation pairing",
+    "full 676 internal pair types but finite momentum-window quadrature, prior numerical self energies",
+    "nine-cell disjoint hard endpoint windows, full graph Green, classical expectation Gauss"
+  ],
+  "results": {
+    "momentum": {
+      "representatives": 36,
+      "blocks": 64,
+      "loopModes": 3073,
+      "negative": 0,
+      "zero": 0,
+      "minUniform": 0.003094446347828174,
+      "minNonuniform": 0.006682140070776822,
+      "minNonuniformMatterGap": 0.2861470082201123,
+      "maxCG": 1.8136054671824015e-10,
+      "maxEigResidual": 8.250552576311315e-10,
+      "harmonicMix": 0.005408603829642608,
+      "harmonicEliminatedMin": 0.003138466493893936,
+      "softHarmonicWeight": 0.984808248641099
+    },
+    "fullType": [
+      {
+        "n": 13,
+        "h": 0.009,
+        "cutoff": 0.054,
+        "dim": 1485172,
+        "gap": 0.0002443176728338328,
+        "rmsDiagnostic": 88.2235217872808,
+        "residual": 2.284239897148182e-8
+      },
+      {
+        "n": 21,
+        "h": 0.005,
+        "cutoff": 0.05,
+        "dim": 6260436,
+        "gap": 0.00024255581433631475,
+        "rmsDiagnostic": 93.3198895802908,
+        "residual": 8.550054356669939e-8
+      },
+      {
+        "n": 21,
+        "h": 0.007,
+        "cutoff": 0.07,
+        "dim": 6260436,
+        "gap": 0.0002537604663578088,
+        "rmsDiagnostic": 87.22514771232031,
+        "residual": 1.9940924992972077e-8
+      }
+    ],
+    "composite": {
+      "combinedReplay": -14.98661375926525,
+      "combinedResidual": 0.0698939149380893,
+      "hardProduct": -15.150286447800527,
+      "hardKrylov": -15.150286939049712,
+      "hardResidual": 0.000023516935089792104,
+      "hardOrbital8": -15.14972108268131,
+      "hardOrbital10": -15.149852984818741,
+      "strongestPriorSeparated": -15.152170339900758,
+      "exactBaseLower": "-8554221/500000",
+      "magneticMatterExtra": "3/25",
+      "exactImprovedLower": "-8494221/500000",
+      "integerChecks": 923521,
+      "ratioChecks": 5719872,
+      "minimumIntegerMargin": "59650681516369707898880"
+    }
+  },
+  "artifact_receipt": {
+    "replay": {
+      "filename": "SPH_v033c_replay_bundle.zip",
+      "bytes": 37340793,
+      "sha256": "ee2f549b40176e64386039fa09c129b364cf512de410dbbc7bc3831b360e36fe"
+    },
+    "momentum": {
+      "filename": "SPH_v033c_momentum_arrays.zip",
+      "bytes": 192482794,
+      "sha256": "207cc1d41cfb10e73cf327a29e3ec55a7b318c1d9a2fd066207a316954b34170"
+    },
+    "scope": "local ZIPs with source, witnesses, numerical arrays, manifests; repo compact report and receipt only"
+  },
+  "limitations": [
+    "numerical Schur signs and archived stationary residual not interval-certified",
+    "full BZ not solved; cutoff and quadrature bias, radius finite-difference diagnostic; two finer-grid memory failures",
+    "hard separated lower not all-channel dissociation bound, no full matched global minima",
+    "repo tests NOT_RUN, independent review pending"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "A posteriori exact active 3D stationary point/Hessian enclosure and Gauss-preserving nonuniform replay; adaptive full-BZ integral with controlled cutoff/quadrature and radius; jointly correlated composite field relaxation and stronger all-channel dissociation threshold. Claim held pending integration."
+}

@@ -162,10 +162,14 @@
     {
       "command": "momentum_v033.py; cert_denominator_v033.py; bs_finite_v033.py; orbital_separated_v033.py; residual_separated_v033.py; hard_sep_v033.py; bound_competition_v033.py",
       "result": "PASS_SCOPED: 35 representatives cover all63 nonzero q, 3024 positive loop directions; uniform49 positive; exact nonuniform denominator >3/25; finite untruncated BS method verified; symmetric endpoint enrichment and hard-separated Ritz; exact lower improved3/25. Infinite full spectral solve OPEN. Complete ZIP manifest verified."
+    },
+    {
+      "command": "Independent v033c replay: momentum_v033.py; fulltype_v033.py 13/21; matched_sep_v033.py; separated_orbital_v033.py; combined_krylov_v033.py; magnetic_bound_v033.py; verify_v033c.py",
+      "result": "PASS_SCOPED: 64 momentum blocks/3073 loops, 3 full-internal-type momentum-window solves, matched hard-sector Ritz/orbital enrichment, exact positive integer full-channel and magnetic competition witness. 25-grid OOM; full BZ OPEN. Archives SHA256 manifests checked."
     }
   ],
-  "finding": "SPH v0.33 full finite L4 momentum Schur numerical positive 3073/3073, minimum .00309444635; exact independent nonuniform matter lower >3/25; harmonic-local mixing explicit; exact equilibrium enclosure OPEN. Finite 676-type BS replay matches direct energies ~1e-14, infinite gap/radius independent verification blocked by grid memory. Matched endpoint enrichment leaves hard sector; true separated trial -15.149102972; exact hard-sector lower -17.0385834105 (gain3/25), composite binding OPEN.",
-  "next_action": "Exact local root/Hessian enclosure and 3D nonlinear Gauss replay; controlled adaptive full-type infinite BS with error bounds; joint correlated matched field relaxation and stronger dissociation lower. Claim held pending integration.",
+  "finding": "v0.33c independently corroborates all 3073 numerical Schur signs; 676-channel momentum-window estimates gap 0.00024256–0.00025376, finite-difference radius 87.23–93.32, full BZ/error enclosure OPEN. Matched 8->10 hard-separated orbital and six-vector Krylov, combined six-vector replay. Exact sharper hard endpoint lower -8494221/500000=-16.988442 including full correlated charge witness and 3/25 magnetic tradeoff, 923521 integer checks +5719872 ratios; binding OPEN.",
+  "next_action": "A posteriori exact active 3D stationary point/Hessian enclosure and Gauss-preserving nonuniform replay; adaptive full-BZ integral with controlled cutoff/quadrature and radius; jointly correlated composite field relaxation and stronger all-channel dissociation threshold. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",
