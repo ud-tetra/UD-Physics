@@ -1,0 +1,421 @@
+{
+  "status": "PASS",
+  "exact_algebra_checks": 44,
+  "integrity_file_checks": 29,
+  "checks": [
+    {
+      "name": "product_carrier_192",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P1"
+    },
+    {
+      "name": "conditional_defect_and_retained_counts",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P1"
+    },
+    {
+      "name": "alternative_invariant_defect_size",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P1"
+    },
+    {
+      "name": "rational_factor_origins",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P1"
+    },
+    {
+      "name": "prime_factorization_192_960",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P1"
+    },
+    {
+      "name": "conditional_attenuation_induction_examples",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P2"
+    },
+    {
+      "name": "same_step_law_allows_distinct_depths",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P2"
+    },
+    {
+      "name": "K4_cycle_rank_three",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P3"
+    },
+    {
+      "name": "K4_all_degrees_odd",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P3"
+    },
+    {
+      "name": "triangle_and_four_edge_closed_walks",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P3"
+    },
+    {
+      "name": "finite_clock_period_examples",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P4"
+    },
+    {
+      "name": "modal_ratio_not_rational_square",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P4"
+    },
+    {
+      "name": "star_boundary_nilpotent",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "star_generator_skew",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "star_independent_characteristic",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "old_boundary_nilpotent",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "old_generator_skew",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "old_independent_characteristic",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "fine_boundary_nilpotent",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "fine_generator_skew",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "fine_independent_characteristic",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "native_module_Gram",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P5"
+    },
+    {
+      "name": "native_module_intertwiner",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P5"
+    },
+    {
+      "name": "native_module_metric",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P5"
+    },
+    {
+      "name": "module_archive_agrees",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P5"
+    },
+    {
+      "name": "ideal_complementary_readout",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P6"
+    },
+    {
+      "name": "single_channel_rank_two",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P6"
+    },
+    {
+      "name": "state_reconstruction_inverse",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P6"
+    },
+    {
+      "name": "noise_Taylor_lower_bounds",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P6"
+    },
+    {
+      "name": "inherited_noise_bound",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P6"
+    },
+    {
+      "name": "physical_energy_pullback",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P7"
+    },
+    {
+      "name": "ideal_charge_offsets",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P7"
+    },
+    {
+      "name": "general_common_Routh_margin",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P8"
+    },
+    {
+      "name": "general_difference_Routh_margin",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P8"
+    },
+    {
+      "name": "loaded_generator_independently_constructed",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P8"
+    },
+    {
+      "name": "loaded_energy_loss_identity",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P8"
+    },
+    {
+      "name": "loaded_observable_dynamic_dimension",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P8"
+    },
+    {
+      "name": "loaded_characteristic_factorization",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P8"
+    },
+    {
+      "name": "capacitance_tolerance",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P8"
+    },
+    {
+      "name": "refinement_chain_and_left_inverse",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "refinement_Gram_metric",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "refinement_metric_skew_and_intertwiner",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "Euclidean_refinement_fails_intertwiner",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    },
+    {
+      "name": "weighted_star_symbolic_characteristic",
+      "status": "PASS",
+      "evidence": "EXACT_CONDITIONAL",
+      "proof": "P9"
+    }
+  ],
+  "integrity": [
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "BIPYRAMID_CHECKS.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "BIPYRAMID_DATA.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "Bipyramid_models.png",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "Bipyramid_models.svg",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "CLAIM_LEDGER.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "CLEAN_REPLAY_RESULT.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "ENVIRONMENT.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "README.md",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "SOURCE_REGISTER.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "UD_Bipyramid_Bridge_Exploration_v0.1.md",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "sources/20-UD_COEFFICIENT_PROVENANCE_LEDGER_v0.39-2-.md",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "sources/21-UD_GOVERNANCE_CRL2_SUBDIVISION_v1.0.md",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "sources/bipyramid_reference.png",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_BIPYRAMID_BRIDGE_v0.1_PACKAGE.zip",
+      "path": "verify_bipyramid.py",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "CLAIM_REGISTER.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "ENVIRONMENT.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "Four_Coordinate_Circuit.png",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "Four_Coordinate_Circuit.svg",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "PHYSICAL_MODULE_CHECKS.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "PHYSICAL_MODULE_DATA.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "README.md",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "SOURCE_REGISTER.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "UD_Four_Coordinate_Physical_Realization_and_Two_Channel_Readout_v0.1.md",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "make_schematic.py",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "sources/20-UD_COEFFICIENT_PROVENANCE_LEDGER_v0.39-2-.md",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "sources/21-UD_GOVERNANCE_CRL2_SUBDIVISION_v1.0.md",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "sources/BIPYRAMID_DATA.json",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "sources/UD_Bipyramid_Bridge_Exploration_v0.1.md",
+      "status": "PASS"
+    },
+    {
+      "archive": "UD_FOUR_COORDINATE_READOUT_v0.1_PACKAGE.zip",
+      "path": "verify_physical_module.py",
+      "status": "PASS"
+    }
+  ],
+  "physical_promotion": 0,
+  "review_relationship": "separate symbolic implementation by the same constructor; not nonconstructor review",
+  "scope": "Finite identities plus written general proofs P1-P9; no loop-count source or physical constant identification"
+}

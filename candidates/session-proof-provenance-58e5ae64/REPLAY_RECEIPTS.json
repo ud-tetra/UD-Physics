@@ -1,0 +1,30 @@
+[
+  {
+    "package": "bipyramid",
+    "script": "verify_bipyramid.py",
+    "returncode": 0,
+    "stdout": "{\"status\": \"PASS\", \"exact_checks\": 71, \"numerical_checks\": 5, \"independent_review\": false, \"physical_promotion\": 0}\n{\"f_vectors\": {\"spoke_graph\": [6, 5, 0, 0], \"two_tetrahedra\": [5, 9, 7, 2], \"hub_refinement\": [6, 14, 15, 6]}, \"squared_generator_spectra\": {\"spoke_graph\": {\"0\": 1, \"1\": 8, \"6\": 2}, \"two_tetrahedra\": {\"0\": 1, \"3\": 8, \"5\": 14}, \"hub_refinement\": {\"0\": 1, \"1\": 2, \"3\": 4, \"4\": 12, \"6\": 22}}, \"spoke_inclusion_leak_rank\": 8, \"hub_bright_dimensions\": {\"star\": 3, \"fine\": 3}}\n",
+    "stderr": "",
+    "elapsed_seconds": 4.703135689000192,
+    "relationship": "constructor recovery replay; not independent review",
+    "status": "PASS",
+    "exact_checks": 71,
+    "numerical_checks": 5,
+    "check_receipt_byte_identical": true,
+    "data_byte_identical": true
+  },
+  {
+    "package": "physical",
+    "script": "verify_physical_module.py",
+    "returncode": 0,
+    "stdout": "{\"status\": \"PASS\", \"exact_checks\": 27, \"numerical_checks\": 9, \"independent_review\": false, \"physical_promotion\": 0}\n{\"common_roots\": [{\"real\": -0.0019683736340855547, \"imag\": 2.2316295986544334}, {\"real\": -0.0019683736340855547, \"imag\": -2.2316295986544334}, {\"real\": -0.005964242830838794, \"imag\": 0.0}], \"difference_roots\": [{\"real\": -10.198246513534677, \"imag\": 0.0}, {\"real\": -0.002917559559191804, \"imag\": 1.732543792934836}, {\"real\": -0.002917559559191804, \"imag\": -1.732543792934836}], \"max_sample_noise_amplification_corrob\": 6.038058733133578, \"loaded_energy_initial\": 0.26331159956037176, \"loaded_energy_final_at100\": 0.15521895191964724}\n",
+    "stderr": "",
+    "elapsed_seconds": 0.8580756580049638,
+    "relationship": "constructor recovery replay; not independent review",
+    "status": "PASS",
+    "exact_checks": 27,
+    "numerical_checks": 9,
+    "check_receipt_byte_identical": true,
+    "data_byte_identical": true
+  }
+]

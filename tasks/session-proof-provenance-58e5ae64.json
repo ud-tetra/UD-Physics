@@ -1,0 +1,14 @@
+{
+  "record_type": "task",
+  "schema_version": 1,
+  "task_id": "session-proof-provenance-58e5ae64",
+  "goal": "Session proof and provenance capture for UD SOA",
+  "owned_paths": [
+    "sessions/20261214-codex-session-proof-58e5ae64",
+    "tasks/session-proof-provenance-58e5ae64.json",
+    "candidates/session-proof-provenance-58e5ae64",
+    "artifacts/20261214-codex-session-proof-58e5ae64"
+  ],
+  "dependencies": [],
+  "status": "active"
+}
