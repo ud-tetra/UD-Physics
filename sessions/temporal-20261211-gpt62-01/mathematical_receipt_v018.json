@@ -1,0 +1,199 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-018",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Does a second midpoint refinement preserve coarse predictive closure and distinguish child diagonal history?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "T02",
+      "symbol": "T02=T12 T01",
+      "object_type": "composed normalized subdivision",
+      "definition": "two dyadic isometries",
+      "domain": "R^15",
+      "codomain": "R^389",
+      "coefficient_domain": "algebraic",
+      "units": "native amplitude",
+      "basis_orientation": "fixed barycentric chart",
+      "metric_measure": "unit",
+      "origin": "derived",
+      "exact_expression": "T02^T T02=I; B0=A0/2",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "degree factors"
+    },
+    {
+      "object_id": "H",
+      "symbol": "H",
+      "object_type": "nested memory complement generator",
+      "definition": "orthogonal 52+322 blocks",
+      "domain": "R^374",
+      "codomain": "R^374",
+      "coefficient_domain": "real",
+      "units": "native generator",
+      "basis_orientation": "nested projection",
+      "metric_measure": "unit",
+      "origin": "derived",
+      "exact_expression": "M2=K^T exp(tH)K",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "T02"
+      ],
+      "normalization": "orthogonal"
+    },
+    {
+      "object_id": "R",
+      "symbol": "R",
+      "object_type": "reachable span",
+      "definition": "Krylov [S02,A2 S02,...]",
+      "domain": "R^389",
+      "codomain": null,
+      "coefficient_domain": "integer/rational",
+      "units": "dimension count",
+      "basis_orientation": "signed simplices",
+      "metric_measure": "unit",
+      "origin": "computed lower bound",
+      "exact_expression": "rank>=315 or >=383",
+      "source_refs": [
+        "S3"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "T02"
+      ],
+      "normalization": "modular minors"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/BOUNDARY_COORDINATED_REFINEMENT_v0.15.md",
+      "version_or_commit": "15ebd8492f17f7bcb902b1e802172bfb30ae9fb3",
+      "section_or_object_id": "dyadic refinement",
+      "source_status": "conditional geometry"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/PROJECTED_MEMORY_DIAGONAL_GATE_v0.16.md",
+      "version_or_commit": "4aab9e9667b69d15ff417cc04f88d662a3c2273b",
+      "section_or_object_id": "projection memory",
+      "source_status": "exact conditional"
+    },
+    {
+      "source_id": "S3",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/MULTILEVEL_MEMORY_PROTOCOL_v0.18.md",
+      "version_or_commit": "9e67600d82a6ff98c6916a0dd8dc268f27d0823c",
+      "section_or_object_id": "registered test",
+      "source_status": "pre-execution design"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "fixed ordered chart, unit Q169, normalized embeddings, one chosen child-diagonal variation, no physical mapping"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "integer subdivision, orthogonal block elimination, finite-field rank, exact moment bounds, Taylor response",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "memory composition and observable history"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "389-67=322; 67-15=52; (3/16)/4!",
+    "reduced_expression": "374 complement; 1/128 leading gap",
+    "factor_origins": [
+      "simplex counts",
+      "normalized moment difference"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "dimensionless generator",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "fixed dwell then isometric embedding",
+    "initial_phase": null,
+    "coupling": "nested memory",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "15+52+322",
+    "generator_or_update": "Q169 and normalized subdivision",
+    "initial_boundary_conditions": "fixed unit probes; zero fine complement at initial embed",
+    "conservation_and_sources": "full unit stock, reset discards hidden stock",
+    "projection_and_kernel": "nested M2; original face distinction",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "registered before replay; analytic finite probe after moment comparison; corrected vertex index",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "fixed chart and single child alternative, dwell pairs"
+    ],
+    "search_domain_and_budget": "2 meshes, 2 primes, order16 moments, 2 dwell pairs and 2 inputs",
+    "selection_criterion": "history observability and rank bounds",
+    "baseline": "direct propagation and lossy reset"
+  },
+  "calculation_steps": [
+    "chain composition",
+    "nested elimination",
+    "modular rank",
+    "moments and tail",
+    "sequential replay"
+  ],
+  "result": {
+    "exact_expression": "T02=T12 T01; hidden rank>=300/368; fourth difference 3/16",
+    "approximation": null,
+    "units": "native",
+    "precision_and_error": "exact algebra/finite-field lower; numerical Taylor uncertified roundoff",
+    "scope": "declared two-level histories and probes",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic and constructor replay",
+      "command_or_proof_path": "audit_v018.js",
+      "source_revision": "9e67600d82a6ff98c6916a0dd8dc268f27d0823c",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "child diagonal observable",
+    "34-state exact one-level closure insufficient",
+    "lossy reset differs"
+  ],
+  "limitations": [
+    "modular rank not exact real rank",
+    "reset not equal-stock",
+    "source selector absent",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "second refinement and nested memory"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Exact rational rank upper, equal-stock hidden-state discrimination, controlled approximate memory and source selection. Claim held pending integration."
+}

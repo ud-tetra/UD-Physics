@@ -1,0 +1,199 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-006",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Can actual weighted-current memory exchange preserve full-carrier stock and adaptation with explicit external resource accounting?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "x",
+      "symbol": "x",
+      "object_type": "full simplicial carrier",
+      "definition": "two face-sharing filled tetrahedra, all oriented simplices",
+      "domain": "R^23",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native amplitude",
+      "basis_orientation": "ascending labels",
+      "metric_measure": "unit Euclidean",
+      "origin": "source carrier; modified interaction",
+      "exact_expression": "A(r) skew",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "unit stock"
+    },
+    {
+      "object_id": "r",
+      "symbol": "r",
+      "object_type": "memory amplitude",
+      "definition": "actual weighted-current contrast integrator with leak",
+      "domain": "R",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native normalized",
+      "basis_orientation": "exchange odd",
+      "metric_measure": "r² stock",
+      "origin": "assumed",
+      "exact_expression": "r'=-2fw-lambda*r",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "x"
+      ],
+      "normalization": "chosen unit write gain"
+    },
+    {
+      "object_id": "H",
+      "symbol": "H",
+      "object_type": "sink ledger",
+      "definition": "cumulative squared-stock loss",
+      "domain": "nonnegative real",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native stock",
+      "basis_orientation": "scalar",
+      "metric_measure": "additive",
+      "origin": "derived ledger for assumed leakage",
+      "exact_expression": "H'=2lambda*r²",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "r"
+      ],
+      "normalization": "no energy calibration"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "experiments/cosmology-native-spatial/CELL_SUPPORT_INVARIANTS_v0.1.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Q169",
+      "source_status": "conditional source-defined generator"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/RECIPROCAL_PROTOCOL_v0.6.md",
+      "version_or_commit": "6d8c8858a060ea286815a4507613d5d343a0e8c8",
+      "section_or_object_id": "pre-execution design",
+      "source_status": "candidate protocol"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "chosen tanh gain, actual weighted-current write, reciprocal seam transfer, lambda=0 or 1/4, full incidence lane"
+    },
+    {
+      "id": "A2",
+      "description": "external ideal full-vector swap and unit preparation; quantization stock correction"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "signed incidence, skew exchange, stock ledger, Taylor expansion, symmetry",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "prove balance and local adaptation"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "5+9+7+2",
+    "reduced_expression": "23",
+    "factor_origins": [
+      "simplicial union counts"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "continuous native parameter",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "ODE plus external swap",
+    "initial_phase": null,
+    "coupling": "weighted signed incidences and reciprocal memory",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "R^23 times R, plus H ledger",
+    "generator_or_update": "x'=A(r)x+2rw e_F; r'=-2fw-lambda*r",
+    "initial_boundary_conditions": "unit top prep, idle, reset/export",
+    "conservation_and_sources": "||x||²+r²+H+O-I-E invariant",
+    "projection_and_kernel": "local/receiving top signed response",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "design registered before replay; no empirical targets",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "candidate functional law and coefficients, not fitted"
+    ],
+    "search_domain_and_budget": "registered 8 repeated runs, 4608 cycles; control and refinement runs",
+    "selection_criterion": "stock balance, reset discriminant, reversal",
+    "baseline": "conventional equivalent adaptive oscillator"
+  },
+  "calculation_steps": [
+    "skew cancellation",
+    "swap ledger",
+    "bounded cycle recurrence",
+    "mirror training",
+    "probe curvature",
+    "leading lower-degree term",
+    "numerical replay"
+  ],
+  "result": {
+    "exact_expression": "stock invariant; Delta b''=4r(1-tanh² r); Delta a''=4[r(1+tanh² r)-tanh r]",
+    "approximation": "receiver contrast 0.000361649274558 at registered leaky probe; 3 cycle reversal observed",
+    "units": "native",
+    "precision_and_error": "analytic exact; RK4 not certified",
+    "scope": "candidate full carrier and external cycle",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic proof and constructor replay",
+      "command_or_proof_path": "audit_v06.js",
+      "source_revision": "6d8c8858a060ea286815a4507613d5d343a0e8c8",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "no-feedback still reads via reciprocal backreaction",
+    "reduced lane not invariant",
+    "v0.5 31-cycle theorem not inherited"
+  ],
+  "limitations": [
+    "not source-selected law",
+    "stock not physical energy",
+    "external reset; sink ledger not resolved bath",
+    "no held-out benchmark",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "v0.5 lane and reference current replaced"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "multi-seam reciprocal network, held-out communication task and matched baseline"
+}

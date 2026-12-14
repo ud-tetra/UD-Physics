@@ -1,0 +1,147 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-027",
+  "session_id": "temporal-20261211-gpt62-01",
+  "question": "Is the v0.26 nonflat elementary neutral equilibrium stable after full gauge reduction?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "OPEN",
+    "AUTO_FREEZE"
+  ],
+  "source_revision": {
+    "ud": "a1cda17a7101c6073ea1077de8f1ebe1e5327879",
+    "physics": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "prior": "2979993428f853e4d3a3a346b6c81e2346f8bc0d",
+    "protocol": "7af4e5cb6384602f19d1800ea80dbe025e118f09"
+  },
+  "assumptions": [
+    "unchanged v0.26 candidate classical link plus occupation covariance, elementary pair, a=1, kappa=0 and1/100, same fixed carrier",
+    "local Coulomb gauge and projective norm chart"
+  ],
+  "objects": [
+    {
+      "symbol": "S",
+      "exact_expression": "M-2 W^T D^-1 W=S0-kappa Q",
+      "scope": "reduced loop Hessian"
+    },
+    {
+      "symbol": "Omega²",
+      "exact_expression": "[[D²,sqrt(2a) D^(1/2) W],[sqrt(2a) W^T D^(1/2),a M]]",
+      "scope": "all squared-frequency modes"
+    },
+    {
+      "symbol": "kappa_*",
+      "exact_expression": "min l^T S0 l/(l^T Q l)>0",
+      "scope": "fixed background, exact conditional threshold; numerical estimate only"
+    }
+  ],
+  "verification": {
+    "command": "audit_v027.py",
+    "constructor_only": true,
+    "numerical": {
+      "n": 47,
+      "links": 104,
+      "diamonds": 78,
+      "loops": 58,
+      "matterComplexTangent": 2208,
+      "realReducedDim": 4532,
+      "squaredModes": 2266,
+      "e": -9.00470600882992,
+      "groundResidual": 3.844280299428201e-15,
+      "symGap": 0.648911057245563,
+      "antiGap": 0.7344884881467628,
+      "gaugeMatterResidual": 4.440892098500626e-16,
+      "gaugeLinkResidual": 8.326672684688674e-17,
+      "symEigenResidual": 5.390953730456526e-14,
+      "antiEigenResidual": 4.350436423265564e-14,
+      "loopCurlRank": 58,
+      "loopCurlRange": [
+        1.1613714213955517,
+        9.206595421968531
+      ],
+      "kappaThreshold": 0.0035168641205615566,
+      "thresholdsFirst": [
+        0.0035168641205615566,
+        0.003516864410522028,
+        0.003939256878223855,
+        0.003939257409504922
+      ],
+      "thresholdMax": 0.08216543779948961,
+      "case0": {
+        "kappa": 0,
+        "schurMin": 0.01876668532395336,
+        "schurMax": 0.2116882115489565,
+        "inertia": [
+          0,
+          0,
+          58
+        ],
+        "minSquaredFrequency": 0.018760219709988535,
+        "minHessian": 0.018759111760436903,
+        "negativeSquared": 0,
+        "residual": 5.709351031818863e-13
+      },
+      "case1": {
+        "kappa": 0.01,
+        "schurMin": -0.041787511353866255,
+        "schurMax": 0.15771184406229233,
+        "inertia": [
+          16,
+          0,
+          42
+        ],
+        "minHessian": -0.041785705738463054,
+        "negativeSquared": [
+          -0.04178662046629055,
+          -0.04178507834280488,
+          -0.04128302786694768,
+          -0.0412820319980435,
+          -0.02679254888368926,
+          -0.02678647917197909,
+          -0.020870067006836805,
+          -0.020864904245848005,
+          -0.019774574743092584,
+          -0.01976961487582593,
+          -0.0175479901640799,
+          -0.017545851517016615,
+          -0.006185813104375772,
+          -0.006155380958348082,
+          -0.0014690363310592464,
+          -0.0014616430841309762
+        ],
+        "growth": 0.20441775966459116,
+        "residual": 5.857989771622945e-13
+      },
+      "fdMax": [
+        0.0018394258752252313,
+        0.000018414409150270173,
+        0.0000026429114008408305
+      ],
+      "active": {
+        "amplitude": 0.0001,
+        "horizon": 24,
+        "samples": 49,
+        "initialLoopNorm": 0.0000979719142547172,
+        "finalLoopNorm": 0.013236105915265922,
+        "amplification": 135.10102375713245,
+        "growthEndpoint": 0.20441761761293512,
+        "energyDriftMaxFine": 6.815099595769425e-10,
+        "normDriftMaxFine": 7.56854579009314e-11,
+        "gaussMaxFine": 2.5211088642076995e-16,
+        "coarseAmplification": 135.1010245174495
+      },
+      "note": "Compact transcription of executed local audit; full spectrum and ODE traces reproducible from script; floating-point not interval-certified."
+    }
+  },
+  "target_exposure": "registered primary parameters before run; post-spectrum worst-mode amplitude/time and finite difference step refinement disclosed; no empirical fit",
+  "limitations": [
+    "floating eigenvalues not interval certified",
+    "finite-amplitude runs not rigorous nonlinear instability theorem",
+    "no stable positive-kappa replacement or composite DeltaE",
+    "repo tests NOT_RUN; independent review pending"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Find genuine constrained active-link ground/relative equilibria at SAME a=1,kappa=1/100, full loop/matter optimization, gauge-reduced stiffness and relative confinement; only then composite same-carrier threshold. Claim held pending integration."
+}

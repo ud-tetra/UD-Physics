@@ -1,0 +1,30 @@
+{
+  "stutter_checks": 1536,
+  "commuting_single_write_cases": 0,
+  "noncommuting_single_write_cases": 192,
+  "schedules_per_input_word": 20,
+  "paths": 34560,
+  "timestamp_parity_replay_pass": 34560,
+  "total_xor_checks": 34560,
+  "time_blind_replay_matches": 10368,
+  "distinct_endpoint_histogram": {
+    "2": 192,
+    "4": 1152,
+    "8": 384
+  },
+  "witness": {
+    "initial": [
+      0,
+      0
+    ],
+    "mask": 1,
+    "WG": [
+      0,
+      1
+    ],
+    "GW": [
+      1,
+      0
+    ]
+  }
+}

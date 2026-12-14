@@ -1,0 +1,204 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-007",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Can a reciprocal multi-seam carrier recover hidden sender context from an identical new probe, beyond direct conventional memory?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "x",
+      "symbol": "x",
+      "object_type": "full simplicial amplitudes",
+      "definition": "three face-linked tetrahedra, all oriented unique simplices",
+      "domain": "R^31",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native amplitude",
+      "basis_orientation": "ascending labels, sign gauge on R and face 013",
+      "metric_measure": "unit Euclidean",
+      "origin": "derived carrier; assumed weighted interactions",
+      "exact_expression": "A(r) skew",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "unit stock"
+    },
+    {
+      "object_id": "r",
+      "symbol": "r_L,r_R",
+      "object_type": "memory vector",
+      "definition": "one reciprocal current memory per seam",
+      "domain": "R^2",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "native amplitude",
+      "basis_orientation": "leaf to center",
+      "metric_measure": "sum squares",
+      "origin": "assumed extension",
+      "exact_expression": "r_j'=-2f_j w_j-r_j/4",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "x"
+      ],
+      "normalization": "unit write gain"
+    },
+    {
+      "object_id": "score",
+      "symbol": "y=x_R-x_L",
+      "object_type": "fixed decoder readout",
+      "definition": "signed leaf difference after identical center probe",
+      "domain": "R^31",
+      "codomain": "R",
+      "coefficient_domain": "real",
+      "units": "native amplitude",
+      "basis_orientation": "gauge as above",
+      "metric_measure": "absolute score",
+      "origin": "assumed readout; curvature derived",
+      "exact_expression": "y''(0)=K(r_L)-K(r_R)",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "x",
+        "r"
+      ],
+      "normalization": "unit center probe"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/RECIPROCAL_MEMORY_v0.6.md",
+      "version_or_commit": "f58628cc1e58e026c945d1687b51af620046a694",
+      "section_or_object_id": "full carrier reciprocal law",
+      "source_status": "conditional candidate"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/MULTISEAM_PROTOCOL_v0.7.md",
+      "version_or_commit": "5ffbd7f1f3b772ac5990aa4b5f0efab16779fb29",
+      "section_or_object_id": "registered task",
+      "source_status": "design freeze"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "two local v0.6 exchanges on full carrier, lambda=1/4, external swap/export and idle"
+    },
+    {
+      "id": "A2",
+      "description": "synthetic iid biased sender, fixed probe and sign decoder, specified score errors"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "chain algebra, skew exchange, Taylor readout, controlled synthetic classification",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "derive multi-seam balance and test context against baselines"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "6+12+10+3; 115/128; (125+1/2)/128",
+    "reduced_expression": "31; 115/128; 251/256",
+    "factor_origins": [
+      "unique simplices",
+      "correct live trials",
+      "majority half credit"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "dimensionless continuous native parameter",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "v0.6 seam extension plus external pulses, swaps and idle",
+    "initial_phase": null,
+    "coupling": "two face-local reciprocal interactions",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "R^31 times R^2, plus H ledger",
+    "generator_or_update": "summed reciprocal local ODE",
+    "initial_boundary_conditions": "zero memory; specified leaf pulses; center probe",
+    "conservation_and_sources": "||x||²+||r||²+H+O-I invariant",
+    "projection_and_kernel": "signed leaf difference",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "design frozen before synthetic history generation; no model fit",
+    "known_targets": [
+      "known synthetic sender probability 3/4"
+    ],
+    "fitted_parameters_or_formula_choices": [
+      "fixed decoder and protocol choices, not fitted"
+    ],
+    "search_domain_and_budget": "128 sequences, 4096 cycles over resolutions, 768 probes",
+    "selection_criterion": "context sign classification",
+    "baseline": "passive, frozen gain-only, direct EMA, majority, conventional identical ODE"
+  },
+  "calculation_steps": [
+    "incidence counts and nilpotency",
+    "sum reciprocal balance",
+    "bounded memory stock",
+    "probe curvature",
+    "fixed synthetic scoring",
+    "baseline comparisons"
+  ],
+  "result": {
+    "exact_expression": "stock invariant; ||r||²<=25/8 after idle; K(r_L)-K(r_R)",
+    "approximation": "live 115/128; EMA 115/128; majority half-credit 251/256",
+    "units": "native / counts",
+    "precision_and_error": "analytic exact; RK4 refinement not certification",
+    "scope": "registered synthetic context test only",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic proof and constructor replay",
+      "command_or_proof_path": "audit_v07.js",
+      "source_revision": "5ffbd7f1f3b772ac5990aa4b5f0efab16779fb29",
+      "actual_result": "PASS_SCOPED; NO_ADVANTAGE",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "majority better on static context task",
+    "frozen polarity reverses; post-hoc correction not primary",
+    "no emergent code demonstrated"
+  ],
+  "limitations": [
+    "no physical calibration",
+    "not native selected update",
+    "externally encoded stimulus and reset",
+    "resource costs not matched",
+    "repo validation NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "two-seam extension of v0.6"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "changing-context and independently adaptive sender/receiver code tests; optimal sequential filter and matched baseline"
+}

@@ -1,0 +1,120 @@
+{
+  "permutationChecks": 24,
+  "childGramChecks": 12,
+  "arbitraryCentroidChecks": 9,
+  "phasePencilChecks": 81,
+  "phasePencilGram": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      2
+    ]
+  ],
+  "recursion": [
+    {
+      "n": 0,
+      "gram_eigenvalues": [
+        "1",
+        "1",
+        "1/1"
+      ],
+      "volumeRatio": "1/1",
+      "normalizedQuality": 1
+    },
+    {
+      "n": 1,
+      "gram_eigenvalues": [
+        "1",
+        "1",
+        "1/16"
+      ],
+      "volumeRatio": "1/4",
+      "normalizedQuality": 0.4385619557494744
+    },
+    {
+      "n": 2,
+      "gram_eigenvalues": [
+        "1",
+        "1",
+        "1/256"
+      ],
+      "volumeRatio": "1/16",
+      "normalizedQuality": 0.114484264855485
+    },
+    {
+      "n": 3,
+      "gram_eigenvalues": [
+        "1",
+        "1",
+        "1/4096"
+      ],
+      "volumeRatio": "1/64",
+      "normalizedQuality": 0.02869970269035744
+    },
+    {
+      "n": 4,
+      "gram_eigenvalues": [
+        "1",
+        "1",
+        "1/65536"
+      ],
+      "volumeRatio": "1/256",
+      "normalizedQuality": 0.00717615735604992
+    },
+    {
+      "n": 5,
+      "gram_eigenvalues": [
+        "1",
+        "1",
+        "1/1048576"
+      ],
+      "volumeRatio": "1/1024",
+      "normalizedQuality": 0.0017940585869916726
+    },
+    {
+      "n": 6,
+      "gram_eigenvalues": [
+        "1",
+        "1",
+        "1/16777216"
+      ],
+      "volumeRatio": "1/4096",
+      "normalizedQuality": 0.00044851494750045
+    },
+    {
+      "n": 7,
+      "gram_eigenvalues": [
+        "1",
+        "1",
+        "1/268435456"
+      ],
+      "volumeRatio": "1/16384",
+      "normalizedQuality": 0.0001121287415743736
+    },
+    {
+      "n": 8,
+      "gram_eigenvalues": [
+        "1",
+        "1",
+        "1/4294967296"
+      ],
+      "volumeRatio": "1/65536",
+      "normalizedQuality": 0.00002803218546701936
+    }
+  ],
+  "unitMetricTopChainStock": [
+    1,
+    4
+  ],
+  "note": "integer checks of identities; trigonometric proof analytic, no numerical ODE or physical mapping"
+}

@@ -1,0 +1,185 @@
+{
+  "protocol": "79662e059c9d8809d3e0cb32ddbfb2ce17914d01",
+  "carrier": {
+    "n": 47,
+    "links": 104,
+    "diamonds": 78,
+    "loops": 58,
+    "pair": 2209,
+    "reducedReal": 4532
+  },
+  "parameters": {
+    "a": 1,
+    "kappa": "1/100"
+  },
+  "starts": [
+    [
+      "pi",
+      -7.444706008829947,
+      0,
+      0,
+      1
+    ],
+    [
+      "identity",
+      -5.18445739796932,
+      1.7755449701523748e-14,
+      0,
+      1
+    ],
+    [
+      "mode+",
+      -7.704808450824228,
+      2.5090945559850624e-8,
+      52,
+      68
+    ],
+    [
+      "mode-",
+      -7.704808450824228,
+      2.5090945559850624e-8,
+      52,
+      68
+    ],
+    [
+      "random0",
+      -7.70484210043377,
+      4.235081606990611e-8,
+      51,
+      57
+    ],
+    [
+      "random1",
+      -7.704842100433732,
+      5.3653583244700613e-8,
+      53,
+      62
+    ],
+    [
+      "random2",
+      -7.70484210043377,
+      1.993071597981486e-8,
+      61,
+      71
+    ],
+    [
+      "random3",
+      -7.704808450824183,
+      6.622340959960368e-8,
+      56,
+      68
+    ],
+    [
+      "random4",
+      -7.704842100433775,
+      3.320057522252168e-8,
+      68,
+      75
+    ],
+    [
+      "random5",
+      -7.704808450824228,
+      1.0494569209382128e-8,
+      56,
+      64
+    ]
+  ],
+  "startFields": [
+    "name",
+    "E",
+    "gradientNorm",
+    "iterations",
+    "calls"
+  ],
+  "selected": "random4",
+  "polishSteps": 1,
+  "energy": -7.704842100433763,
+  "groundEigenvalues": [
+    -8.670484819510094,
+    -7.64771774776781
+  ],
+  "matterGap": 1.0227670717422832,
+  "eigenResidual": 2.0878346853105283e-14,
+  "loopGradientNorm": 3.637232888982717e-15,
+  "fullLinkGradientNorm": 3.6382591645247e-15,
+  "gaugeGradientNorm": 1.3948288338482687e-16,
+  "resolventResidual": 6.178382419405018e-16,
+  "resolventOrthogonality": 8.309304339378475e-17,
+  "chargeNorm": 3.8696072540384523e-17,
+  "electricNorm": 2.0912655612277633e-17,
+  "gaussResidual": 3.572676839653247e-19,
+  "nonbinaryDiamondCount": 76,
+  "nonflatNorm": 13.897069612521415,
+  "allPiDistance": 10.902818726583225,
+  "maxAbsSin": 0.9959521997780141,
+  "magnetic": 0.9656427190763305,
+  "reflectionDensityDifference": 2.0568646439039433e-15,
+  "reflectionHolonomyDifference": 1.393631592142075e-12,
+  "conjugateHolonomyDifference": 6.299874840967291,
+  "schurRange": [
+    0.005274688853720744,
+    0.19714206800060924
+  ],
+  "fullHessianMinEigenvalues": [
+    0.005211534355331424,
+    0.0053085146509040445,
+    0.006716404249269625
+  ],
+  "fullHessianResiduals": [
+    1.7541542238313412e-14,
+    2.6345628823630635e-14,
+    6.59367575331409e-13
+  ],
+  "responseNorm": 0.1542044387753703,
+  "congruenceLowerEstimate": 0.003959418117532737,
+  "fdMax": [
+    [
+      0.01,
+      2.3396879100808126e-7,
+      6.191370312963462e-8
+    ],
+    [
+      0.001,
+      2.3397424105523037e-9,
+      8.918078061442847e-8
+    ],
+    [
+      0.0001,
+      4.923996823582495e-10,
+      0.000005973379946455637
+    ]
+  ],
+  "obs": {
+    "mean": 1.1705146208341741,
+    "var": 0.8912016546466861,
+    "rms": 1.503763988208674,
+    "contact": 0.25754470472014324,
+    "same_slot": 0.0458476624526656,
+    "center_var": 0.5881709626707252,
+    "cell_marginal": [
+      0.08151019,
+      0.25070798,
+      0.33556366,
+      0.25070798,
+      0.08151019
+    ]
+  },
+  "oldPiObs": {
+    "mean": 1.3674088849482473,
+    "var": 1.1296823536358647,
+    "rms": 1.731903407315568
+  },
+  "exact": {
+    "degreeRayleigh": "2170/473",
+    "degreeCoulomb": "245815293273147212199982030/774404112461246655780885933",
+    "degreeTrial": "-141291009929212852661250176363/19360102811531166394522148325",
+    "degreeTrialDecimal": -7.298050599455382,
+    "flatLower": "-11/2",
+    "allPiLowerGt": "-15/2",
+    "rationalTrialUpperLt": "-77/10",
+    "exactGainGt": "1/5",
+    "oldPiLowerDecimal": -7.44470601037053,
+    "trialDecimal": -7.704842100433784
+  },
+  "note": "Compact transcription of actual local container output; replay scripts regenerate raw arrays, rounded certificate fixtures, and local Hessian. Basis and degenerate start tie choices may differ across numerical libraries; exact rational assertions are independent of floating accuracy once fixtures constructed."
+}

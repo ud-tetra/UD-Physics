@@ -1,0 +1,183 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-016",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Does midpoint refinement admit exact predictive memory closure and are diagonal choices gauge-equivalent on fixed ports?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "M",
+      "symbol": "M(t)",
+      "object_type": "projected memory kernel",
+      "definition": "L^T exp(tH)L",
+      "domain": "real time",
+      "codomain": "R^15x15",
+      "coefficient_domain": "real",
+      "units": "native generator squared",
+      "basis_orientation": "signed coarse simplex",
+      "metric_measure": "unit",
+      "origin": "derived",
+      "exact_expression": "M=L^T exp(tH)L",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "T isometry"
+    },
+    {
+      "object_id": "R",
+      "symbol": "R",
+      "object_type": "reachable complement",
+      "definition": "span H^j L",
+      "domain": "R^52",
+      "codomain": null,
+      "coefficient_domain": "algebraic",
+      "units": "native state",
+      "basis_orientation": "orthogonal complement",
+      "metric_measure": "unit",
+      "origin": "derived",
+      "exact_expression": "dim R=34",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "M"
+      ],
+      "normalization": "Q=I-TT^T"
+    },
+    {
+      "object_id": "U",
+      "symbol": "U_k",
+      "object_type": "integer coarse moments",
+      "definition": "S^T A_f^k S",
+      "domain": "integer k>=0",
+      "codomain": "R^15x15",
+      "coefficient_domain": "integer",
+      "units": "native generator power",
+      "basis_orientation": "fixed ascending labels",
+      "metric_measure": "degree norm",
+      "origin": "derived",
+      "exact_expression": "C^(k)(0)=G_S^-1/2 U_k G_S^-1/2",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "fixed labeled probes"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/BOUNDARY_COORDINATED_REFINEMENT_v0.15.md",
+      "version_or_commit": "15ebd8492f17f7bcb902b1e802172bfb30ae9fb3",
+      "section_or_object_id": "chain, stock and leakage",
+      "source_status": "exact conditional"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "fixed midpoint triangulation choice, unit metric Q169, normalized geometric embedding and all coarse signed ports"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "block elimination, controllability/observability, exact integer moments and BigInt rank",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "memory closure and diagonal identifiability"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "67-15=52; 52-34=18; (3/4)/4!",
+    "reduced_expression": "34 memory states; 1/32 leading response coefficient",
+    "factor_origins": [
+      "fine and coarse dimensions",
+      "Krylov rank",
+      "fourth moment difference"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "dimensionless generator",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "fixed skew ODE",
+    "initial_phase": null,
+    "coupling": "exact memory convolution",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "15 coarse +52 complement; reachable 49",
+    "generator_or_update": "a'=Ba-L^Tz; z'=La+Hz",
+    "initial_boundary_conditions": "prepared T a0 or declared hidden z0",
+    "conservation_and_sources": "||a||²+||z||² invariant",
+    "projection_and_kernel": "34 minimum exact LTI kernel; fixed face probes distinguish choices",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "exploratory exact no fit",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "short native test time chosen by conservative tail bound"
+    ],
+    "search_domain_and_budget": "three choices, moments 0..16 and exact Krylov closure",
+    "selection_criterion": "full port equivalence and minimal memory",
+    "baseline": "standard exact linear projection and realization theory"
+  },
+  "calculation_steps": [
+    "block elimination",
+    "exact rank plateau",
+    "moment comparison",
+    "finite bound",
+    "permutation conjugacy"
+  ],
+  "result": {
+    "exact_expression": "M(t)=L^T exp(tH)L; dim=34; first difference order4; coefficient magnitude 1/32",
+    "approximation": null,
+    "units": "native",
+    "precision_and_error": "exact integer algebra and analytic tail",
+    "scope": "one fixed refinement, all coarse ports",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic and constructor exact replay",
+      "command_or_proof_path": "audit_v016.js",
+      "source_revision": "15ebd8492f17f7bcb902b1e802172bfb30ae9fb3",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "fixed-label diagonal choices distinguishable",
+    "unknown hidden initial forcing",
+    "clock rescaling insufficient"
+  ],
+  "limitations": [
+    "native selector and multilevel closure open",
+    "repo tests NOT_RUN",
+    "no physical data"
+  ],
+  "changed_dependencies": [
+    "projected memory closure of v0.15"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Audit parity/seam state selector or restrict observables; derive multilevel memory composition and held-out boundary predictions. Claim held pending integration."
+}

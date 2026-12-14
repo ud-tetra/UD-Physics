@@ -1,0 +1,171 @@
+{
+  "checks": 125,
+  "degenerateChecks": 61,
+  "grid": 465,
+  "examples": [
+    {
+      "p": [
+        1,
+        1,
+        1
+      ],
+      "S": 3,
+      "faceGramEigenNumerators": [
+        1,
+        1,
+        1
+      ],
+      "denominator": 9,
+      "trace": 0.3333333333333333,
+      "effort": 27
+    },
+    {
+      "p": [
+        3,
+        2,
+        1
+      ],
+      "S": 6,
+      "faceGramEigenNumerators": [
+        2,
+        3,
+        6
+      ],
+      "denominator": 36,
+      "trace": 0.3055555555555556,
+      "effort": 36
+    },
+    {
+      "p": [
+        8,
+        1,
+        1
+      ],
+      "S": 10,
+      "faceGramEigenNumerators": [
+        1,
+        8,
+        8
+      ],
+      "denominator": 100,
+      "trace": 0.17,
+      "effort": 125
+    },
+    {
+      "p": [
+        2,
+        1,
+        0
+      ],
+      "S": 3,
+      "faceGramEigenNumerators": [
+        0,
+        0,
+        2
+      ],
+      "denominator": 9,
+      "trace": 0.2222222222222222,
+      "effort": null
+    },
+    {
+      "p": [
+        1,
+        0,
+        0
+      ],
+      "S": 1,
+      "faceGramEigenNumerators": [
+        0,
+        0,
+        0
+      ],
+      "denominator": 1,
+      "trace": 0,
+      "effort": null
+    }
+  ],
+  "split": [
+    {
+      "n": 0,
+      "heightRatio": "1/1",
+      "oneCellStiffnessRatio": 1,
+      "volumeRatio": "1/1",
+      "seriesStiffnessRatio": 1,
+      "normalCapacity": 1,
+      "transverseFaceCapacity": 1
+    },
+    {
+      "n": 1,
+      "heightRatio": "1/4",
+      "oneCellStiffnessRatio": 4,
+      "volumeRatio": "1/4",
+      "seriesStiffnessRatio": 1.6,
+      "normalCapacity": 1,
+      "transverseFaceCapacity": 0.0625
+    },
+    {
+      "n": 2,
+      "heightRatio": "1/16",
+      "oneCellStiffnessRatio": 16,
+      "volumeRatio": "1/16",
+      "seriesStiffnessRatio": 1.8823529411764706,
+      "normalCapacity": 1,
+      "transverseFaceCapacity": 0.00390625
+    },
+    {
+      "n": 3,
+      "heightRatio": "1/64",
+      "oneCellStiffnessRatio": 64,
+      "volumeRatio": "1/64",
+      "seriesStiffnessRatio": 1.9692307692307693,
+      "normalCapacity": 1,
+      "transverseFaceCapacity": 0.000244140625
+    },
+    {
+      "n": 4,
+      "heightRatio": "1/256",
+      "oneCellStiffnessRatio": 256,
+      "volumeRatio": "1/256",
+      "seriesStiffnessRatio": 1.9922178988326849,
+      "normalCapacity": 1,
+      "transverseFaceCapacity": 0.0000152587890625
+    },
+    {
+      "n": 5,
+      "heightRatio": "1/1024",
+      "oneCellStiffnessRatio": 1024,
+      "volumeRatio": "1/1024",
+      "seriesStiffnessRatio": 1.9980487804878049,
+      "normalCapacity": 1,
+      "transverseFaceCapacity": 9.5367431640625e-7
+    },
+    {
+      "n": 6,
+      "heightRatio": "1/4096",
+      "oneCellStiffnessRatio": 4096,
+      "volumeRatio": "1/4096",
+      "seriesStiffnessRatio": 1.9995118379301928,
+      "normalCapacity": 1,
+      "transverseFaceCapacity": 5.960464477539063e-8
+    },
+    {
+      "n": 7,
+      "heightRatio": "1/16384",
+      "oneCellStiffnessRatio": 16384,
+      "volumeRatio": "1/16384",
+      "seriesStiffnessRatio": 1.9998779371376258,
+      "normalCapacity": 1,
+      "transverseFaceCapacity": 3.725290298461914e-9
+    },
+    {
+      "n": 8,
+      "heightRatio": "1/65536",
+      "oneCellStiffnessRatio": 65536,
+      "volumeRatio": "1/65536",
+      "seriesStiffnessRatio": 1.9999694828875292,
+      "normalCapacity": 1,
+      "transverseFaceCapacity": 2.3283064365386963e-10
+    }
+  ],
+  "note": "integer face cross-product Gram; exact bounds; decimal series ratios diagnostic only"
+}

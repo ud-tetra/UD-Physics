@@ -1,0 +1,68 @@
+{
+  "type": "analytic_addendum",
+  "parent": "08492217383e7278cef17341db27eaa1de3af8db",
+  "scope": "fixed two-level unit Q169 and normalized embeddings",
+  "source": "v0.15 vertex leakage and v0.18 chain compression",
+  "exact": {
+    "preparation": "a=e/sqrt2; z1=+/-L01 e/sqrt3",
+    "stock": 1,
+    "initial_coarse_same": true,
+    "derivative_difference": "-sqrt(3/2)",
+    "time": "1/64",
+    "finite_gap_lower": "1/64"
+  },
+  "numerical": {
+    "reflection": [
+      [
+        {
+          "t1": 0.25,
+          "t2": 0.5,
+          "fullVersusReflected": [
+            0.255161979092573,
+            0.012769218669033652
+          ],
+          "bothStock": 1
+        },
+        {
+          "t1": 0.5,
+          "t2": 0.25,
+          "fullVersusReflected": [
+            0.2387228671217922,
+            0.025256785241733457
+          ],
+          "bothStock": 1
+        }
+      ],
+      [
+        {
+          "t1": 0.25,
+          "t2": 0.5,
+          "fullVersusReflected": [
+            0.2551619709409407,
+            0.012769210296934584
+          ],
+          "bothStock": 1
+        },
+        {
+          "t1": 0.5,
+          "t2": 0.25,
+          "fullVersusReflected": [
+            0.23872286608897222,
+            0.025256784385071587
+          ],
+          "bothStock": 1
+        }
+      ]
+    ],
+    "leading": 0.019136638615493577,
+    "tail": 0.002473137490690065,
+    "lowerGap": 0.016663501124803512
+  },
+  "limitations": [
+    "external reflection not native",
+    "no additional integration",
+    "no physical units",
+    "exact rank upper open",
+    "independent review pending"
+  ]
+}

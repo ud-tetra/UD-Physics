@@ -1,0 +1,206 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-003",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Can matched pulse histories be distinguished, and which histories collide?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "U",
+      "symbol": "U(s)",
+      "object_type": "propagator",
+      "definition": "exp(sA) on R^23",
+      "domain": "R^23",
+      "codomain": "R^23",
+      "coefficient_domain": "real",
+      "units": "dimensionless parameter",
+      "basis_orientation": "increasing simplex orientation",
+      "metric_measure": "unit Euclidean",
+      "origin": "derived",
+      "exact_expression": "exp(sA)",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "unit metric"
+    },
+    {
+      "object_id": "W",
+      "symbol": "x^+=x^-+p e_A",
+      "object_type": "input map",
+      "definition": "ideal additive top impulse",
+      "domain": "R^23 times R",
+      "codomain": "R^23",
+      "coefficient_domain": "real",
+      "units": "native amplitude",
+      "basis_orientation": "top A",
+      "metric_measure": "Euclidean",
+      "origin": "assumed",
+      "exact_expression": "x+p e_A",
+      "source_refs": [
+        "S3"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [],
+      "normalization": "unit pulse for contrast"
+    },
+    {
+      "object_id": "q",
+      "symbol": "q(z)",
+      "object_type": "annihilating polynomial",
+      "definition": "(z-1) times modal characteristic polynomial",
+      "domain": "C",
+      "codomain": "C",
+      "coefficient_domain": "real coefficients",
+      "units": "dimensionless",
+      "basis_orientation": "modal planes",
+      "metric_measure": "NA",
+      "origin": "derived",
+      "exact_expression": "(z-1)(z²-2cos(sqrt(5)h)z+1)(z²-2cos(sqrt(3)h)z+1)",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1",
+        "A2"
+      ],
+      "dependency_ids": [
+        "U",
+        "W"
+      ],
+      "normalization": "monic"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "experiments/cosmology-native-spatial/CELL_SUPPORT_INVARIANTS_v0.1.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Q169 fixed carrier",
+      "source_status": "conditional source-defined operator"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/FACE_TIMING_GATE_v0.2.md",
+      "version_or_commit": "d88aef2ef818947eb9c16cfbb19b53e1110f7d2b",
+      "section_or_object_id": "Derivation",
+      "source_status": "constructor exact conditional"
+    },
+    {
+      "source_id": "S3",
+      "url_or_repo_path": "candidates/aw5-hollow-star-intake/PLATFORM_FEASIBILITY.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Analog feasibility",
+      "source_status": "engineering candidate only"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "fixed unit-metric Q169 skew flow, no damping"
+    },
+    {
+      "id": "A2",
+      "description": "chosen ideal top A pulse, signed top B measurement, no physical calibration"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "spectral/Krylov analysis, Taylor bounds, polynomial null",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "derive discriminant and complete-state collision"
+    },
+    {
+      "technique": "physical calibration and adaptive law",
+      "applicability": "NA",
+      "purpose_or_na_reason": "no sourced interface or measured data"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "h=1/8; T=3h; contrast center -3/128+5/4096",
+    "reduced_expression": "-91/4096",
+    "factor_origins": [
+      "chosen h",
+      "second and fourth cosine moments"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "dimensionless generator parameter",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "U(s)=exp(sA)",
+    "initial_phase": "zero state before first pulse",
+    "coupling": "signed incidence and assumed external impulses",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "R^23; rank-four reachable modal subspace",
+    "generator_or_update": "linear skew evolution; additive jumps",
+    "initial_boundary_conditions": "zero initial state, fixed complex",
+    "conservation_and_sources": "norm conserved between jumps; matched endpoint stock",
+    "projection_and_kernel": "signed top B projection; exact q(V) full-state null",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "exploratory constructed contrast and adversarial collision; no empirical targets or preregistered held-out run",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [],
+    "search_domain_and_budget": "declared h and two three-pulse histories, six-pulse polynomial collision, 128-step grid",
+    "selection_criterion": "analytic distinguishability and collision",
+    "baseline": "matched ordinary linear modal oscillator"
+  },
+  "calculation_steps": [
+    "orthogonal propagator pulse sum",
+    "pairwise lag stock identity",
+    "Taylor contrast bound",
+    "Krylov rank",
+    "annihilator and sum-preserving collision"
+  ],
+  "result": {
+    "exact_expression": "|b(2h)-b(h)|>1/48; rank 4; q(V)e_A=0 and q(1)=0",
+    "approximation": -0.022233050232756305,
+    "units": "native amplitude",
+    "precision_and_error": "exact symbolic bounds; JS floating replay 1e-12 tolerance",
+    "scope": "ideal additive port and fixed carrier only",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic proof and constructor replay",
+      "command_or_proof_path": "audit_v03.js",
+      "source_revision": "d88aef2ef818947eb9c16cfbb19b53e1110f7d2b",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "six positive pulse histories collide with equal budgets",
+    "conventional oscillator exact null",
+    "near-endpoint inverse sensitivity degenerates"
+  ],
+  "limitations": [
+    "no physical clock or energy units",
+    "no native source write/detector",
+    "no adaptive memory or unique advantage",
+    "repository validation NOT_RUN"
+  ],
+  "changed_dependencies": [],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "source state-dependent write/read and persistent adaptation; preregister controlled held-out tests"
+}

@@ -1,0 +1,107 @@
+{
+  "epsilon": "1/4096",
+  "normSquaredRowBound": 28,
+  "normBound": 6,
+  "fullDimension": 389,
+  "fullNnz": 1992,
+  "selectedDepths": [
+    4,
+    6,
+    12
+  ],
+  "horizons": [
+    0.25,
+    0.5,
+    1
+  ],
+  "certs": [
+    0.000036800069020206766,
+    0.00013716055150206935,
+    0.0000010876469548333121
+  ],
+  "baseline": {
+    "ranks": [
+      15,
+      29,
+      43,
+      57,
+      71,
+      85,
+      99,
+      113,
+      127,
+      141,
+      155,
+      169,
+      182,
+      195,
+      208,
+      220,
+      230
+    ],
+    "selectedFrob": [
+      2.915268860581739e-11,
+      5.14141224937311e-13,
+      9.63022048756704e-16
+    ],
+    "selectedHeldOut": [
+      7.693711910251991e-12,
+      2.091469943404238e-13,
+      9.191128640963884e-16
+    ],
+    "m6HiddenStock": 0.7958833539751242,
+    "m6HiddenErrors": [
+      5.834777610535776e-7,
+      5.834777266616805e-7
+    ],
+    "m6OrthWitness": 0.000001341400135736783,
+    "selectedNnz": [
+      650,
+      1006,
+      2056
+    ]
+  },
+  "variant": {
+    "ranks": [
+      15,
+      29,
+      43,
+      57,
+      71,
+      85,
+      99,
+      113,
+      127,
+      141,
+      155,
+      169,
+      183,
+      197,
+      211,
+      225,
+      238
+    ],
+    "selectedFrob": [
+      3.026335933168166e-11,
+      5.385328862669403e-13,
+      8.206941049621715e-16
+    ],
+    "selectedHeldOut": [
+      7.9868093395216e-12,
+      2.1939927892452726e-13,
+      8.206941049621715e-16
+    ],
+    "m6HiddenStock": 0.7978374222212172,
+    "m6HiddenErrors": [
+      6.700237090368386e-7,
+      6.700234731008556e-7
+    ],
+    "m6OrthWitness": 0.0000020303288907205153,
+    "selectedNnz": [
+      646,
+      1002,
+      2070
+    ]
+  },
+  "note": "Compact transcription of selected container outputs; standalone Python audit regenerates full 18-configuration JSON. Analytic certificate ideal exact subspace, numerical results not interval-certified. No independent review."
+}

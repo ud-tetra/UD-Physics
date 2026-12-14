@@ -1,0 +1,224 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-024",
+  "session_id": "temporal-20261211-gpt62-01",
+  "question": "Can a Gauss-consistent exterior-square lift of the existing shared-link action protect positive joint constituent separation?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "CANDIDATE",
+    "OPEN"
+  ],
+  "source_revision": {
+    "ud": "a1cda17a7101c6073ea1077de8f1ebe1e5327879",
+    "physics": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "prior": "ff02ef17d351ef7633438e1a93159c758e2a37ea"
+  },
+  "source_paths": [
+    "UD_JOINT_HAMILTONIAN_THEOREM_v0.1.tex (prior pinned source)",
+    "artifacts/20261116-chatgpt-edgeprep-6c91/exact-orbit-v0.6/inputs/seam_phase_transport.md",
+    "experiments/action-normalization-audit/sources/ledger_v0.85.json Q177-Q179"
+  ],
+  "assumptions": [
+    "explicit canonical pair-amplitude tensor/wedge lift, common one-body sum, fixed chain, unit pair norms and conjugate partner",
+    "Q177 product ownership readout and unit path steps",
+    "JOP framing provenance user supplied, not independently retrieved"
+  ],
+  "objects": [
+    {
+      "symbol": "K_U",
+      "exact_expression": "h_U tensor I+I tensor h_U restricted to wedge²",
+      "scope": "candidate joint action, 1081 states per sector"
+    },
+    {
+      "symbol": "G",
+      "exact_expression": "RE-diag Gamma_F+diag Gamma_X",
+      "scope": "nodewise moment map, conserved"
+    },
+    {
+      "symbol": "d",
+      "exact_expression": "average joint expected cell-path distance",
+      "scope": "candidate observable, not W1 or physical separation"
+    },
+    {
+      "symbol": "H_trial",
+      "exact_expression": "-4880/297+156 kappa",
+      "scope": "decomposable neutral degree-vector trial, same fixed carrier"
+    },
+    {
+      "symbol": "gap",
+      "exact_expression": "21317/7425",
+      "scope": "lower bound to d=0 or4 energy, kappa<=1/100"
+    },
+    {
+      "symbol": "persistence",
+      "exact_expression": "H<-14 => 1/1152<d<4-1/1152",
+      "scope": "closed candidate dynamics, unit norms"
+    },
+    {
+      "symbol": "alias",
+      "exact_expression": "Gamma_near=Gamma_far, d_near=0,d_far=4",
+      "scope": "nondecomposable pair states, identical link and one-body evolutions"
+    }
+  ],
+  "verification": {
+    "command": "audit_v024.js",
+    "result": "PASS_SCOPED",
+    "constructor_only": true,
+    "counts": {
+      "n": 47,
+      "links": 104,
+      "diamonds": 78,
+      "tensorDimension": 2209,
+      "wedgeDimension": 1081,
+      "maxDegree": 6,
+      "pairNormBound": 12,
+      "ownershipDenominator": 12,
+      "distanceDenominator": 144,
+      "minPositive": "1/2",
+      "maxBelow": "7/2",
+      "contactDimension": 74,
+      "farDimension": 64,
+      "endpointMaxRow": 6,
+      "trial": [
+        {
+          "size": 21,
+          "slots": [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12,
+            18,
+            20,
+            7,
+            11,
+            13,
+            14,
+            22,
+            26,
+            28,
+            15,
+            30
+          ],
+          "degrees": [
+            3,
+            4,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            5,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            4,
+            3,
+            3,
+            4,
+            4
+          ],
+          "den": 330,
+          "num": 1330,
+          "rayleigh": "133/33"
+        },
+        {
+          "size": 26,
+          "slots": [
+            16,
+            32,
+            64,
+            128,
+            24,
+            36,
+            40,
+            48,
+            72,
+            80,
+            96,
+            144,
+            160,
+            192,
+            44,
+            52,
+            56,
+            88,
+            104,
+            112,
+            176,
+            208,
+            224,
+            60,
+            120,
+            240
+          ],
+          "degrees": [
+            4,
+            5,
+            4,
+            3,
+            3,
+            3,
+            4,
+            6,
+            3,
+            5,
+            5,
+            4,
+            4,
+            4,
+            3,
+            3,
+            5,
+            4,
+            4,
+            5,
+            4,
+            4,
+            4,
+            3,
+            4,
+            4
+          ],
+          "den": 432,
+          "num": 1808,
+          "rayleigh": "113/27"
+        }
+      ],
+      "trialDistance": "4592341/1710720",
+      "trialDistanceDecimal": 2.684449237747849,
+      "trialContact": "0/1",
+      "trialFar": "1331/12960",
+      "gap": "21317/7425",
+      "uniformFloor": "1/1152",
+      "aliasSlots": [
+        15,
+        7,
+        240,
+        224
+      ],
+      "gaussDerivativeChecks": 188,
+      "integerFixtures": 4
+    }
+  },
+  "target_exposure": "exploratory exact proof and constructor checks; no fitted target or numerical minimization",
+  "limitations": [
+    "not source-selected joint carrier or statistics",
+    "mean distance not localization or asymptotic dissociation",
+    "no separated Hessian or physical realization",
+    "no ODE, independent review or repo-wide tests"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Source-sensitive joint interaction and localized-vs-diffuse discriminant with pair-distance variance and same-carrier large-separation controls; no fitted core or physical promotion. Claim held pending integration."
+}

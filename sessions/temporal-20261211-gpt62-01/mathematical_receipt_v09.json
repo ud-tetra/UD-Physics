@@ -1,0 +1,197 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-009",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Does quadratic support guarantee three-dimensional relational persistence under Q169 and recursive 1-to-4 subdivision?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "Q",
+      "symbol": "Q=UX",
+      "object_type": "three relational position modes",
+      "domain": "R^4x3",
+      "codomain": "R^3x3",
+      "coefficient_domain": "real",
+      "units": "chosen geometric coordinate",
+      "basis_orientation": "Hadamard relational rows, ascending vertices",
+      "metric_measure": "Euclidean",
+      "origin": "derived",
+      "exact_expression": "U U^T=I, G=Q^T Q",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "orthonormal rows"
+    },
+    {
+      "object_id": "G_lift",
+      "symbol": "Q^T Q+P^T P",
+      "object_type": "phase-lifted Gram",
+      "definition": "vertex and edge modal scatter",
+      "domain": "R^3x3 symmetric",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "squared native amplitude",
+      "basis_orientation": "edge E=B^T U^T/2",
+      "metric_measure": "Euclidean",
+      "origin": "derived",
+      "exact_expression": "G_lift'=0",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [
+        "Q"
+      ],
+      "normalization": "unit metric"
+    },
+    {
+      "object_id": "G_i",
+      "symbol": "G_i",
+      "object_type": "centered child scatter",
+      "definition": "geometric 1-to-4 child readout",
+      "domain": "symmetric R^3x3",
+      "codomain": null,
+      "coefficient_domain": "real",
+      "units": "coordinate squared",
+      "basis_orientation": "same spatial frame",
+      "metric_measure": "independently centered per child",
+      "origin": "derived",
+      "exact_expression": "G_i=G-5x_i x_i^T/4 at centroid; sum=11G/4",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "Q"
+      ],
+      "normalization": "unweighted geometric direct sum"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "experiments/cosmology-native-spatial/CELL_SUPPORT_INVARIANTS_v0.1.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "Q165 Q169 fixed carrier",
+      "source_status": "conditional source-defined dynamics"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "experiments/pachner-state-transport/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "1-to-4 integral chain transport",
+      "source_status": "source distinction: top chain stock not geometric scatter"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "three independent real copies of Q169, chosen vertex position readout, unit metric and gradient edge sector"
+    },
+    {
+      "id": "A2",
+      "description": "geometric Euclidean centroid subdivision, local centering, fixed face path"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "Hadamard transform, signed incidence, Gram matrices, determinant lemma, exact rational refinement",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "separate rank, support, phase, and recursive quality"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "4G-(5/4)G",
+    "reduced_expression": "11G/4",
+    "factor_origins": [
+      "four children",
+      "centering correction"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "dimensionless continuous parameter; subdivision depth distinct",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "Q'=2P,P'=-2Q",
+    "initial_phase": "chosen Q=I,P=0",
+    "coupling": "source incidence",
+    "period_claim": "modal period pi",
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "15x3 real coefficient field; geometric children separate",
+    "generator_or_update": "Q169 common skew operator; centroid subdivision",
+    "initial_boundary_conditions": "regular or full-rank parent",
+    "conservation_and_sources": "G_lift invariant; child scatter sum 11G/4 not Q165",
+    "projection_and_kernel": "vertex readout collapse at pi/4; singular skew pencil",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "exploratory analytic question, no empirical target",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "chosen geometric readout and recursive path, no fit"
+    ],
+    "search_domain_and_budget": "exact algebra, three parent examples and integer pencil samples",
+    "selection_criterion": "rank and normalized shape persistence",
+    "baseline": "standard Euclidean simplex refinement and skew transport"
+  },
+  "calculation_steps": [
+    "orthogonal mode basis",
+    "phase quadrature solution",
+    "rank collapse and lifted invariant",
+    "centroid scatter sum and determinant lemma",
+    "fixed-face recursion"
+  ],
+  "result": {
+    "exact_expression": "G_lift'=0; V_i=V/4; sum G_i=11G/4; chi_n ->0",
+    "approximation": null,
+    "units": "native/geometric; no physical map",
+    "precision_and_error": "exact algebra and integer replay",
+    "scope": "declared carrier/readout and refinement",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic proof and exact constructor integer checks",
+      "command_or_proof_path": "audit_v09.js",
+      "source_revision": "1f85c1b79e3eb5e3105f49b08d718bd3d5b44abe",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "support conserved but vertex rank zero",
+    "lift positive definite yet every common phase singular",
+    "recursive centroid path flattens",
+    "unit chain norm stock mismatch"
+  ],
+  "limitations": [
+    "no native rank-restoring mechanism",
+    "readout chosen",
+    "not physical ontology",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "new geometric interpretation, distinct from prior adaptive communication"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Test phase/readout and shape-regular refinement admissibility, source-selected feedback and conventional baselines; >=3 class communication task remains OPEN. Claim held pending integration."
+}

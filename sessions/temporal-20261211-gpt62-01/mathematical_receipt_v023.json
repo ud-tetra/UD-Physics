@@ -1,0 +1,77 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-023",
+  "session_id": "temporal-20261211-gpt62-01",
+  "question": "Can two independently conserved neutral pairs on a shared Hasse carrier derive spatial exclusion and finite separation?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "CANDIDATE",
+    "OPEN"
+  ],
+  "source_revision": {
+    "ud": "a1cda17a7101c6073ea1077de8f1ebe1e5327879",
+    "physics": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "prior": "98cb936f01729a4aeb0266599be954beb715cb90",
+    "whitneyPR473": "361aa2df2cc510e90a9b6e39825e63656127cdb0"
+  },
+  "source_paths": [
+    "UD_JOINT_HAMILTONIAN_THEOREM_v0.1.tex (prior pinned source)",
+    "captures/2026-10-15T034146Z-codex-resonance-closure-ab6b8bb1/THEOREM_SUMMARY_v0.1.md",
+    "sessions/20261123-explorer-whitney-7d2a/TWO_SHEET_v0.2.md",
+    "experiments/action-normalization-audit/sources/ledger_v0.85.json Q177-Q179"
+  ],
+  "assumptions": [
+    "candidate duplicate tagged neutral pairs on same fixed chain, unit metric, common link field, no direct exchange for independent norm sector",
+    "paired conjugate Gram constraint for fixed-overlap minimization",
+    "candidate complex stock ownership and graph-distance readout",
+    "FSWAP identity reviewer-supplied; no JOP manuscript authentication"
+  ],
+  "objects": [
+    {
+      "symbol": "F_two",
+      "exact_expression": "min_U[V+4 lambda1]",
+      "scope": "fixed norms only, global minimum includes coincident tags"
+    },
+    {
+      "symbol": "G_psi",
+      "exact_expression": "Psi^dagger Psi conserved",
+      "scope": "common Hermitian generator, no direct tag hopping"
+    },
+    {
+      "symbol": "F_c",
+      "exact_expression": "min_U[V+2((1+|c|)lambda1+(1-|c|)lambda2)]",
+      "scope": "fixed conjugate Gram sector"
+    },
+    {
+      "symbol": "N_A'",
+      "exact_expression": "2 eta Im(psi_A^dagger D_s psi_B)",
+      "scope": "declared swap-even complex hopping, not independent norms"
+    },
+    {
+      "symbol": "W1",
+      "exact_expression": "sum over four cuts |cumulative p-q|",
+      "scope": "ownership distributions on fixed path, not physical distance"
+    },
+    {
+      "symbol": "nonflat_gap",
+      "exact_expression": ">68478/11825 for 0<=kappa<=1/100",
+      "scope": "norm-only two-pair fixed graph flat exclusion"
+    }
+  ],
+  "verification": {
+    "command": "audit_v023.js",
+    "result": "PASS_SCOPED",
+    "constructor_only": true
+  },
+  "target_exposure": "analytic exploration; no empirical fit or numerical minimization",
+  "limitations": [
+    "no source-selected tag/occupation law",
+    "no authenticated exact JOP manuscript",
+    "no positive separated minimum or Hessian",
+    "no physical separation or quantum mapping",
+    "repo tests not run; independent review pending"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Source-audit operational antisymmetric/occupation sector and gauge-invariant joint localization, same fixed Gram sector; no added repulsive target fit. Claim held pending integration."
+}

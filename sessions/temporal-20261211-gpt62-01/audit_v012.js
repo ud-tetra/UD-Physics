@@ -1,0 +1,15 @@
+function audit(){
+const assert=(v,m)=>{if(!v)throw Error(m)},pairs=[[0,1],[0,2],[1,2]],sq=x=>x.reduce((s,v)=>s+v*v,0),C=x=>x.slice(0,3).reduce((s,v)=>s+v**4,0),energy=(x,sg)=>((sg===1?C(x):1-C(x))/4)+sq(x.slice(3,6))/2+x[6];
+function rhs(x,sg,g){let d=[0,0,0,0,0,0,0];for(let k=0;k<3;k++){let [i,j]=pairs[k],y=x[3+k],a=x[i],b=x[j];d[i]+=y*b;d[j]-=y*a;d[3+k]=sg*a*b*(b*b-a*a)-g*y;d[6]+=g*y*y}return d}
+const add=(a,b,k)=>a.map((v,i)=>v+k*b[i]);
+function run(p,sg,g,N){let x=[...p.map(Math.sqrt),0,0,0,0],e0=energy(x,sg),dt=1/N,stockErr=0,energyErr=0,min=1,trace=[],lagMax=0,lagViolation=0;for(let t=0;t<=64*N;t++){let pp=x.slice(0,3).map(v=>v*v);stockErr=Math.max(stockErr,Math.abs(sq(x.slice(0,3))-1));energyErr=Math.max(energyErr,Math.abs(energy(x,sg)-e0));min=Math.min(min,...pp);if(t%N===0)trace.push({t:t/N,p:pp,C:C(x),aux:sq(x.slice(3,6))/2,ledger:x[6]});if(g>0){for(let k=0;k<3;k++){let [i,j]=pairs[k],F=x[i]*x[j]*(pp[j]-pp[i]),F0=Math.sqrt(p[i]*p[j])*(p[j]-p[i]),e=Math.abs(x[3+k]-sg*F/g),bound=Math.abs(F0)/g*Math.exp(-g*t/N)+3*Math.sqrt(3)/g**3;lagMax=Math.max(lagMax,e);lagViolation=Math.max(lagViolation,e-bound)}}if(t===64*N)break;let a=rhs(x,sg,g),b=rhs(add(x,a,dt/2),sg,g),c=rhs(add(x,b,dt/2),sg,g),d=rhs(add(x,c,dt),sg,g);x=x.map((v,i)=>v+dt*(a[i]+2*b[i]+2*c[i]+d[i])/6)}
+if(sg===1&&p.reduce((s,v)=>s+v*v,0)<.5){let c0=p.reduce((s,v)=>s+v*v,0),floor=(1-Math.sqrt(Math.max(0,6*c0-2)))/3;assert(min>=floor-1e-8,"rank floor")}
+assert(stockErr<1e-7&&energyErr<1e-7,"ledger");assert(lagViolation<1e-8,"lag");
+return {p,sg,g,N,final:trace.at(-1),min,stockErr,energyErr,lagMax,lagViolation,trace}}
+function cubic(p,sg,g,N){let dt=1/N,err=0;const f=q=>{let r=[0,0,0];for(const [i,j] of pairs){let J=2*sg/g*q[i]*q[j]*(q[j]-q[i]);r[i]+=J;r[j]-=J}return r};for(let j=0;j<64*N;j++){let a=f(p),b=f(add(p,a,dt/2)),c=f(add(p,b,dt/2)),d=f(add(p,c,dt));p=p.map((v,i)=>v+dt*(a[i]+2*b[i]+2*c[i]+d[i])/6);err=Math.max(err,Math.abs(p.reduce((s,v)=>s+v,0)-1))}assert(err<1e-10,"cubic stock");return{p,err}}
+const initial=[[.5,.3,.2],[.8,.15,.05],[1,0,0],[1/3,1/3,1/3]],runs=[];for(const p of initial)for(const sg of [1,-1])for(const g of [0,1,4])for(const N of [64,128]){let r=run(p,sg,g,N);if(g>0){r.cubic=cubic(p.slice(),sg,g,N);r.cubicFinalMaxDifference=Math.max(...r.cubic.p.map((v,i)=>Math.abs(v-r.final.p[i])))}runs.push(r)}
+let refinement=[];for(let i=0;i<runs.length;i+=2){let a=runs[i],b=runs[i+1];refinement.push({p:a.p,sg:a.sg,g:a.g,maxTraceDiff:Math.max(...a.trace.map((v,j)=>Math.max(...v.p.map((x,k)=>Math.abs(x-b.trace[j].p[k])))))})}
+let exact=0;for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)for(let c=-2;c<=2;c++)for(let s of [1,-1]){let x=[a,b,c,1,-2,3,0],d=rhs(x,s,2);assert(x.slice(0,3).reduce((v,y,i)=>v+y*d[i],0)===0,"exact stock");assert(s*x.slice(0,3).reduce((v,y,i)=>v+y**3*d[i],0)+x.slice(3,6).reduce((v,y,i)=>v+y*d[i+3],0)+d[6]===0,"exact energy derivative");exact++}
+return {runs,refinement,exact,steps:48/2*(64*64+64*128),fineSummary:runs.filter(v=>v.N===128).map(({trace,...r})=>r)};
+}
+console.log(JSON.stringify(audit(),null,2));

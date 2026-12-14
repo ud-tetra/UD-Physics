@@ -1,0 +1,203 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-015",
+  "session_id": "temporal-20261211-gpt62-01",
+  "candidate_id": null,
+  "question": "Can boundary-refining recursion preserve ternary shape and native quadratic transport without hidden choices?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "G",
+      "symbol": "G",
+      "object_type": "centered geometric Gram",
+      "definition": "child scatter in ordered dyadic affine reference mesh",
+      "domain": "PSD 3x3",
+      "codomain": null,
+      "coefficient_domain": "rational",
+      "units": "coordinate squared",
+      "basis_orientation": "ordered parent chart",
+      "metric_measure": "Euclidean",
+      "origin": "derived",
+      "exact_expression": "normalized spectra (1/3,1/3,1/3) or (1/7,2/7,4/7)",
+      "source_refs": [
+        "S1"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "trace"
+    },
+    {
+      "object_id": "S",
+      "symbol": "S",
+      "object_type": "integral subdivision map",
+      "definition": "oriented descendants of old simplices",
+      "domain": "R^15",
+      "codomain": "R^67",
+      "coefficient_domain": "integer",
+      "units": "native amplitudes",
+      "basis_orientation": "ascending simplex labels",
+      "metric_measure": "unit",
+      "origin": "constructed",
+      "exact_expression": "D_f S=S D_c; S^T S=diag(2^k)",
+      "source_refs": [
+        "S2"
+      ],
+      "assumption_ids": [
+        "A1"
+      ],
+      "dependency_ids": [],
+      "normalization": "degree one"
+    },
+    {
+      "object_id": "L",
+      "symbol": "L",
+      "object_type": "orthogonal leakage",
+      "definition": "(I-TT^T) A_f T, T=S(S^TS)^-1/2",
+      "domain": "R^15",
+      "codomain": "R^67",
+      "coefficient_domain": "algebraic",
+      "units": "native generator",
+      "basis_orientation": "normalized subdivision",
+      "metric_measure": "unit",
+      "origin": "derived",
+      "exact_expression": "||L||_F²=14; total action²=42",
+      "source_refs": [
+        "S2",
+        "S3"
+      ],
+      "assumption_ids": [
+        "A2"
+      ],
+      "dependency_ids": [
+        "S"
+      ],
+      "normalization": "isometric T"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "url_or_repo_path": "sessions/temporal-20261211-gpt62-01/FOUR_CHILD_CONNECTIVITY_v0.14.md",
+      "version_or_commit": "0e5974cdae409997908ff50eeab0c18379c765cd",
+      "section_or_object_id": "interior-only shape obstruction",
+      "source_status": "exact conditional"
+    },
+    {
+      "source_id": "S2",
+      "url_or_repo_path": "experiments/pachner-state-transport/README.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "chain vs unit stock",
+      "source_status": "exact conditional"
+    },
+    {
+      "source_id": "S3",
+      "url_or_repo_path": "artifacts/graphpub-20261023-gpt6-4f9a/graphite-history-001/files/captures/2026-10-22T184902Z-codex-octa-metric-3925f4d3-8177-4f57-95a0-b4956bd2ce62/OCTAHEDRAL_DIAGONAL_METRIC_NOGO.md",
+      "version_or_commit": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "section_or_object_id": "half-edge proof",
+      "source_status": "prior conditional no-go"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "description": "regular Euclidean parent, declared ordered dyadic reference chart, uniform refinement"
+    },
+    {
+      "id": "A2",
+      "description": "Q165 unit metric and Q169 numerical skew incidence; geometric S normalized by degree"
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "ordered grid triangulation, Gram spectra, chain maps, compression and leakage",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "conforming shape and native transport"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "1,2,4,8; leakage 14/42",
+    "reduced_expression": "1/3; normalized min 1/7",
+    "factor_origins": [
+      "midpoint descendants",
+      "exact projected action",
+      "six affine shape classes"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "dimensionless generator and refinement depth",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "ordered dyadic subdivision",
+    "initial_phase": null,
+    "coupling": "A_c/sqrt2 compression, not exact dynamics",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "R^15 to R^67; geometric Gram distinct",
+    "generator_or_update": "S,T,A_f",
+    "initial_boundary_conditions": "ordered regular parent",
+    "conservation_and_sources": "S not unit isometry; T isometric not chain map",
+    "projection_and_kernel": "L nonzero; second derivative defect",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "exploratory exact analysis no fit",
+    "known_targets": [],
+    "fitted_parameters_or_formula_choices": [
+      "ordered chart declared"
+    ],
+    "search_domain_and_budget": "six shapes, four levels, exact first-level matrices",
+    "selection_criterion": "uniform shape and predictive closure",
+    "baseline": "ordinary ordered simplex refinement and prior 12-cell branch"
+  },
+  "calculation_steps": [
+    "nested mesh theorem",
+    "six Gram spectra",
+    "symmetry obstruction",
+    "chain identity",
+    "compression and leakage"
+  ],
+  "result": {
+    "exact_expression": "m_G>=1/7; chi²>=216/343; A_eff=A_c/sqrt2; leakage fraction 1/3",
+    "approximation": null,
+    "units": "normalized/native",
+    "precision_and_error": "exact analytic and integer/dyadic replay",
+    "scope": "ordered regular parent and fixed unit operators",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "analytic and constructor replay",
+      "command_or_proof_path": "audit_v015.js",
+      "source_revision": "0e5974cdae409997908ff50eeab0c18379c765cd",
+      "actual_result": "PASS_SCOPED",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "S not stock preserving",
+    "T not chain map",
+    "coarse propagator not closed",
+    "no equivariant single diagonal"
+  ],
+  "limitations": [
+    "ordered chart not native selected",
+    "no general adaptive mesh or physical rate",
+    "repo checks NOT_RUN"
+  ],
+  "changed_dependencies": [
+    "boundary-splitting move"
+  ],
+  "artifact_manifest_refs": [],
+  "next_discriminant": "Compare three diagonal propagators and symmetry-invariant observables, source-compatible metric or projected-memory closure without fitting. Claim held pending integration."
+}

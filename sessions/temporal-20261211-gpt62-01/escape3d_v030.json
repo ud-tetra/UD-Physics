@@ -1,0 +1,152 @@
+[
+  {
+    "M": 1,
+    "tetrahedra": 6,
+    "slots": 51,
+    "links": 116,
+    "diamonds": 90,
+    "pair_dimension": 2601,
+    "escape_threshold": 1,
+    "escape_slots": 1804,
+    "energy": -7.6332096134789476,
+    "escape_energy": -6.4431251865148775,
+    "numeric_gap": 1.19008442696407,
+    "ground_residual": 2.1343589040152857e-12,
+    "escape_residual": 5.459476925027114e-11,
+    "escape_probability": 0.5621956039190923,
+    "mean_anchor_distance": 0.5621956039190923,
+    "rms_anchor_distance": 0.7497970418180457,
+    "free_gap": 1.155533742853958,
+    "resistance_ranges": [
+      {
+        "d": 0,
+        "min": 0.0,
+        "max": 0.8186347293186031,
+        "mean": 0.5570349476921055
+      },
+      {
+        "d": 1,
+        "min": 0.2818962153725977,
+        "max": 0.8675451620885894,
+        "mean": 0.66222082876753
+      }
+    ],
+    "certificate": {
+      "M": 1,
+      "n": 51,
+      "integer_inverse_residual": 4,
+      "resistance_error": "625/549755813888",
+      "trial_upper": "-153611324520577087550413643/20124080476952146571427840",
+      "escape_lower": "-3227/500",
+      "gap_lower": "593262728058198339460459091/503102011923803664285696000",
+      "min_component_margin": "3639319430509223188408",
+      "gap_decimal": 1.1792096115649202
+    }
+  },
+  {
+    "M": 2,
+    "tetrahedra": 48,
+    "slots": 293,
+    "links": 748,
+    "diamonds": 648,
+    "pair_dimension": 85849,
+    "escape_threshold": 2,
+    "escape_slots": 22948,
+    "energy": 1.4098024723666622,
+    "escape_energy": 4.251194863703601,
+    "numeric_gap": 2.8413923913369388,
+    "ground_residual": 6.596303316192119e-10,
+    "escape_residual": 2.1858179377593616e-10,
+    "escape_probability": 0.10495930140815499,
+    "mean_anchor_distance": 0.9660420717578057,
+    "rms_anchor_distance": 1.0844172050341674,
+    "free_gap": 2.7541205734599625,
+    "resistance_ranges": [
+      {
+        "d": 0,
+        "min": 0.0,
+        "max": 0.7582157921327735,
+        "mean": 0.5118961810322644
+      },
+      {
+        "d": 1,
+        "min": 0.231184596514737,
+        "max": 0.9531826058032493,
+        "mean": 0.6446908740153826
+      },
+      {
+        "d": 2,
+        "min": 0.34818272444493914,
+        "max": 0.9604539490644299,
+        "mean": 0.7157621149168779
+      }
+    ],
+    "certificate": {
+      "M": 2,
+      "n": 293,
+      "integer_inverse_residual": 9,
+      "resistance_error": "47961/549755813888",
+      "trial_upper": "1976025177853583865646667681/1401632555823146701789593600",
+      "escape_lower": "4241/1000",
+      "gap_lower": "19841492456961906483214993883/7008162779115733508947968000",
+      "min_component_margin": "4624389766362041399008",
+      "gap_decimal": 2.8311974310998296
+    }
+  },
+  {
+    "M": 3,
+    "tetrahedra": 162,
+    "slots": 883,
+    "links": 2340,
+    "diamonds": 2106,
+    "pair_dimension": 779689,
+    "escape_threshold": 2,
+    "escape_slots": 491680,
+    "energy": 29.74765213896467,
+    "escape_energy": 30.96111137098761,
+    "numeric_gap": 1.2134592320229363,
+    "ground_residual": 1.728829527352481e-11,
+    "escape_residual": 7.271009531674307e-11,
+    "escape_probability": 0.3276114756155636,
+    "mean_anchor_distance": 1.2888630170757303,
+    "rms_anchor_distance": 1.4255554055248436,
+    "free_gap": 1.152139035865611,
+    "resistance_ranges": [
+      {
+        "d": 0,
+        "min": 0.0,
+        "max": 0.7566352888202914,
+        "mean": 0.49594836600591236
+      },
+      {
+        "d": 1,
+        "min": 0.19934710806265343,
+        "max": 0.8762406552476705,
+        "mean": 0.6041442161723638
+      },
+      {
+        "d": 2,
+        "min": 0.2633167108241423,
+        "max": 1.0118857720928247,
+        "mean": 0.6730670966785136
+      },
+      {
+        "d": 3,
+        "min": 0.33211381041334676,
+        "max": 1.018855537497359,
+        "mean": 0.7193563795999688
+      }
+    ],
+    "certificate": {
+      "M": 3,
+      "n": 883,
+      "integer_inverse_residual": 10,
+      "resistance_error": "972405/1099511627776",
+      "trial_upper": "8103313391308607143285020249/272401775438879633126195200",
+      "escape_lower": "30951/1000",
+      "gap_lower": "1638969801500781908019236931/1362008877194398165630976000",
+      "min_component_margin": "2731668752889610480856",
+      "gap_decimal": 1.2033473708900455
+    }
+  }
+]

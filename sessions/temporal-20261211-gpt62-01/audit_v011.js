@@ -1,0 +1,16 @@
+function audit(){
+const assert=(v,m)=>{if(!v)throw Error(m)},tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),mul=(A,B)=>A.map(r=>tr(B).map(c=>r.reduce((z,x,i)=>z+x*c[i],0))),scale=(A,k)=>A.map(r=>r.map(x=>x*k)),add=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),eye=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>+(i===j)));
+const ss=Array.from({length:15},(_,i)=>i+1).sort((a,b)=>a.toString(2).replace(/0/g,"").length-b.toString(2).replace(/0/g,"").length||a-b),ix=new Map(ss.map((x,i)=>[x,i])),verts=m=>[0,1,2,3].filter(i=>m&(1<<i));
+const D=Array.from({length:15},()=>Array(15).fill(0));for(let j=0;j<15;j++){let v=verts(ss[j]);if(v.length>1)v.forEach((k,i)=>D[ix.get(ss[j]^(1<<k))][j]=(-1)**i)}
+const A=add(D,scale(tr(D),-1)),A2=mul(A,A);assert(eq(mul(D,D),scale(eye(15),0)),"boundary");assert(eq(mul(A2,A),scale(A,-4)),"A cube");
+const pairs=[[3,12],[5,10],[9,6]],P4=pairs.map(pair=>{let R=eye(15).map((r,i)=>r.map((v,j)=>v*(pair.includes(ss[i])?1:0)));return add(scale(R,4),mul(mul(A,R),tr(A)))});
+for(let i=0;i<3;i++){assert(eq(mul(A,P4[i]),mul(P4[i],A)),"commute");assert(eq(mul(P4[i],P4[i]),scale(P4[i],4)),"projection");assert(P4[i].reduce((z,r,j)=>z+r[j],0)===16,"rank");for(let j=0;j<i;j++)assert(eq(mul(P4[i],P4[j]),scale(eye(15),0)),"orthogonal")}
+const U=[[1,1,-1,-1],[1,-1,1,-1],[1,-1,-1,1]],edges=pairs.flat(),E4=edges.map(m=>{let [a,b]=verts(m);return U.map(r=>r[b]-r[a])});assert(eq(mul(tr(E4),E4),scale(eye(3),16)),"edge frame");
+const qI=eye(3),qRank=[[1,0,0],[1,0,0],[1,0,0]],zero=scale(eye(3),0),q2=[[1,0,0],[0,1,0],[0,0,0]],p2=[[0,0,0],[0,0,0],[1,0,0]];
+const read=(Q,P)=>{let H=add(mul(Q,tr(Q)),mul(P,tr(P))),C=add(mul(tr(Q),Q),mul(tr(P),P));let t=E4.map(e=>mul(mul([e],H),tr([e]))[0][0]);let vG=add(mul(tr(mul(E4,Q)),mul(E4,Q)),mul(tr(mul(E4,P)),mul(E4,P)));assert(eq(vG,scale(C,16)),"vector Gram");return{H,C,edgeStocksTimes16:t,pairStocksTimes16:[t[0]+t[1],t[2]+t[3],t[4]+t[5]]}};
+const cases=[read(qI,zero),read(qRank,zero),read(q2,p2)];assert(eq(cases[0].pairStocksTimes16,cases[1].pairStocksTimes16),"pair alias");assert(eq(cases[0].edgeStocksTimes16,cases[2].edgeStocksTimes16),"phase alias");
+let reconstruction=0;for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)for(let c=-2;c<=2;c++){let Q=[[1,a,0],[0,1,b],[c,0,1]],r=read(Q,zero),t=r.edgeStocksTimes16;let sums=[t[0]+t[1],t[2]+t[3],t[4]+t[5]],H=scale(r.H,16);assert([0,1,2].every(i=>H[i][i]===(sums[(i+1)%3]+sums[(i+2)%3]-sums[i])),"diag reconstruct");for(let j=0;j<6;j++){let v=E4[j],nz=v.map((x,i)=>x?i:-1).filter(i=>i>=0),[k,l]=nz;assert(4*t[j]===H[k][k]+H[l][l]+2*Math.sign(v[k]*v[l])*H[k][l],"edge reconstruct")}reconstruction++}
+let coeffChecks=0,valid=[];for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)for(let c=-2;c<=2;c++)for(let d=-2;d<=2;d++){let F=p=>p.map((v,i)=>{let [w,z]=p.filter((_,j)=>j!==i);return v*(a*v*v+b*v*(w+z)+c*(w*w+z*z)+d*w*z)});let pset=[[1,0,0],[1,1,0],[1,1,1],[1,2,3]];let cons=pset.every(p=>F(p).reduce((z,v)=>z+v,0)===0);assert(cons===(a===0&&b+c===0&&d===0),"coefficient class");if(cons)valid.push([a,b,c,d]);coeffChecks++}
+return {pairs,projectorChecks:3,edgeFrameTimes4:E4,aliases:cases,reconstruction,coeffChecks,valid,conclusion:"native paired projectors conserve individual stock; cubic class is one-dimensional up to sign and scale"};
+}
+console.log(JSON.stringify(audit(),null,2));

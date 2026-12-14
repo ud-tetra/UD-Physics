@@ -1,0 +1,61 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-022",
+  "session_id": "temporal-20261211-gpt62-01",
+  "question": "Do existing conditional scalar joint dynamics produce localized neutral states on a fixed five-cell complex?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "OPEN"
+  ],
+  "source_revision": {
+    "ud": "a1cda17a7101c6073ea1077de8f1ebe1e5327879",
+    "physics": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "prior": "09f36067943c79f0b7fdf6fb6f90cd57174b13cc",
+    "protocol": "ebcbc491f5b02e1f2c0f2f2ae5ccce20e2c4e1e3",
+    "amendment": "5935183b764c2d7b877bb17f01c49c29a823b2d1",
+    "whitneyPR473": "361aa2df2cc510e90a9b6e39825e63656127cdb0"
+  },
+  "assumptions": [
+    "declared sliding-window five-cell carrier, unique Hasse and diamonds",
+    "existing candidate scalar action with equal unit species norms",
+    "identical hard-support window constraints on both species; not distinct constituent identities"
+  ],
+  "objects": [
+    {
+      "symbol": "F",
+      "exact_expression": "kappa sum(1+cos Cphi)-4 sum r_i r_j cos phi",
+      "scope": "neutral static variational reduction"
+    },
+    {
+      "symbol": "z_*",
+      "exact_expression": "largest root z^4-20z^3+141z^2-404z+376",
+      "scope": "glued identity-link squared frequency"
+    },
+    {
+      "symbol": "E_trial",
+      "exact_expression": "-2(2170/473)+156 kappa",
+      "scope": "degree-vector neutral trial on same fixed graph"
+    },
+    {
+      "symbol": "gap",
+      "exact_expression": "F_S-E_trial>183/11825 for 0<=kappa<=1/100",
+      "scope": "three registered hard-support windows only"
+    }
+  ],
+  "verification": {
+    "command": "audit_v022.py",
+    "result": "PASS_SCOPED exact certificates and feasible numerical upper bounds; equilibrium gate OPEN",
+    "constructor_only": true
+  },
+  "target_exposure": "pre-execution protocol and overlap correction; no chemical target fit",
+  "limitations": [
+    "no independent constituent or separation coordinate",
+    "no global positive-kappa minima or gauge-reduced Hessian",
+    "no physical repulsive core in audited two-sheet source",
+    "repo-wide tests not run; independent review pending"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Derive source-selected neutral constituent identity and relational separation on fixed substrate; audit exclusion/competing interaction and isolated relative equilibria before diatomic energy/Hessian. Claim held pending integration."
+}

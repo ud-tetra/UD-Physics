@@ -1,0 +1,184 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-025",
+  "session_id": "temporal-20261211-gpt62-01",
+  "question": "Does source Gauss-Coulomb energy yield correlation-sensitive localized binding under a declared occupation operator lift?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "CANDIDATE",
+    "NUMERICAL",
+    "OPEN"
+  ],
+  "source_revision": {
+    "ud": "a1cda17a7101c6073ea1077de8f1ebe1e5327879",
+    "physics": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "prior": "b996779cf53b1b00a57ce8e9a7db9494a5041fa8",
+    "protocol": "1386a069fb90443ccd4c9738ac897417ccd58cf1"
+  },
+  "source_paths": [
+    "captures/2026-10-15T034146Z-codex-resonance-closure-ab6b8bb1/UD_RESONANCE_CLOSURE_THEOREM_v0.1.tex",
+    "SPH_JOINT_OCCUPATION_v0.24.md",
+    "SPH_COULOMB_PROTOCOL_v0.25.md"
+  ],
+  "assumptions": [
+    "new charge operator and canonical joint-amplitude candidate; no operator Gauss promotion",
+    "independent conjugate product for numerical restriction, fixed nonflat links, a=1,kappa=0",
+    "Q177 cell outcome ownership and path distance"
+  ],
+  "objects": [
+    {
+      "symbol": "Vhat_C",
+      "exact_expression": "a/2 qhat^T L^+ qhat",
+      "scope": "candidate four-slot neutral occupation operator, all self terms"
+    },
+    {
+      "symbol": "E_fluct",
+      "exact_expression": "a/2 tr(L^+ Cov(qhat))",
+      "scope": "replace mean longitudinal energy, not double count"
+    },
+    {
+      "symbol": "E_near/far",
+      "exact_expression": "a/4 Delta n^T L^+ Delta n",
+      "scope": "independent conjugate product witness"
+    },
+    {
+      "symbol": "E(F)",
+      "exact_expression": "2<F,K F>+a[sum p b_p-m^T L^+ m]",
+      "scope": "fixed-link independent product static diagnostic"
+    }
+  ],
+  "verification": {
+    "command": "audit_v025.py",
+    "result": "PASS_SCOPED",
+    "constructor_only": true,
+    "summary": [
+      {
+        "L": 5,
+        "n": 47,
+        "links": 104,
+        "pair": 1081,
+        "near": "730997930575/907533385392",
+        "far": "226185028471/976388653936",
+        "gap": "7944806575794582703087/13845395321326187589108",
+        "nearDecimal": 0.8054777293501469,
+        "farDecimal": 0.23165470794770818,
+        "a0": {
+          "energy": -17.26605237884475,
+          "mean": 2.3764298637623975,
+          "var": 1.2204439302954153,
+          "contact": 0.049924510635609536
+        },
+        "best": {
+          "energy": -16.72514393049069,
+          "mean": 2.3770852576700765,
+          "var": 1.2165150128050994,
+          "contact": 0.04975615164882512,
+          "ratio": 0.5942713144175191,
+          "coulomb": 0.5386575448340927,
+          "residual": 1.1324706725658534e-7,
+          "endStock": 0.44791058844008935
+        },
+        "allIterations": [
+          4,
+          6,
+          5,
+          5
+        ],
+        "allResiduals": [
+          1.1324706725658534e-7,
+          2.9223657193949456e-7,
+          0.0000011499863328349752,
+          5.013699464249393e-7
+        ]
+      },
+      {
+        "L": 9,
+        "n": 79,
+        "links": 180,
+        "pair": 3081,
+        "near": "7160503868929366862863/6013028529079978001416",
+        "far": "10540495105162499133/45482167991739985594",
+        "gap": "131147471047089804239339914059361710411647/136742786849370371311408570835070375800552",
+        "nearDecimal": 1.190831514319284,
+        "farDecimal": 0.2317500587719732,
+        "a0": {
+          "energy": -18.587303559718517,
+          "mean": 4.108035235345641,
+          "var": 3.092663483534132,
+          "contact": 0.014672218731615706
+        },
+        "best": {
+          "energy": -18.01113481728912,
+          "mean": 4.125230297157498,
+          "var": 3.0388452266820174,
+          "contact": 0.014042902296712446,
+          "ratio": 0.5156537871446872,
+          "coulomb": 0.5715561027556147,
+          "residual": 4.2127154881134413e-7,
+          "endStock": 0.165546145715172
+        },
+        "allIterations": [
+          4,
+          7,
+          7,
+          6
+        ],
+        "allResiduals": [
+          6.083200650268485e-7,
+          0.000001341495119213219,
+          4.2127154881134413e-7,
+          6.850415145983907e-7
+        ]
+      },
+      {
+        "L": 13,
+        "n": 111,
+        "links": 256,
+        "pair": 6105,
+        "near": "5266325102842489404930688749474/3340778297213249827388399565163",
+        "far": "70257611858257056741968209101/303160771933291952786400019076",
+        "gap": "1361828078519304779785865235658925483558905208857573925817561/1012792927441157469919262336955048774898118593481293305049388",
+        "nearDecimal": 1.5763767105513877,
+        "farDecimal": 0.23175033963073782,
+        "a0": {
+          "energy": -19.068986896995217,
+          "mean": 5.702669061146447,
+          "var": 5.545899388972302,
+          "contact": 0.006196960715945478
+        },
+        "best": {
+          "energy": -18.449074450929064,
+          "mean": 5.775579808483324,
+          "var": 5.320999334810928,
+          "contact": 0.005398470445364011,
+          "ratio": 0.48129831737361034,
+          "coulomb": 0.6108522565184983,
+          "residual": 5.069808517381392e-7,
+          "endStock": 0.07001787117656358
+        },
+        "allIterations": [
+          5,
+          10,
+          9,
+          8
+        ],
+        "allResiduals": [
+          5.069808517381392e-7,
+          0.0000016154075316252904,
+          0.0000017124947192725508,
+          7.746795238745727e-7
+        ]
+      }
+    ]
+  },
+  "target_exposure": "pre-execution design, no empirical fit",
+  "limitations": [
+    "no operator Gauss or source-selected quantization",
+    "independent product not invariant in full coupled lift",
+    "no globally certified minima, full link stationarity, same-carrier dissociation or infinite volume theorem",
+    "repo tests not run; independent review pending"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Test full joint neutral cluster sector and same-carrier dissociation threshold, source-fixed charge statistics and correlation structure; uniform relative tightness, stationary reduced Hessian only after admissible candidate. Claim held pending integration."
+}

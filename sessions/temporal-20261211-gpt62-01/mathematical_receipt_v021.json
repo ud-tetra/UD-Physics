@@ -1,0 +1,66 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-021",
+  "session_id": "temporal-20261211-gpt62-01",
+  "question": "Can the existing conditional joint link-matter Hamiltonian supply an energetic foundation for the Structural Persistence Hypothesis?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "HYPOTHESIS",
+    "OPEN"
+  ],
+  "source_revision": {
+    "ud": "a1cda17a7101c6073ea1077de8f1ebe1e5327879",
+    "physics": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "prior": "e2f3cec6cf81de6ebe11b101956905d50422be21"
+  },
+  "source_paths": [
+    "captures/2026-10-15T022222Z-codex-joint-hamiltonian-f51873da/UD_JOINT_HAMILTONIAN_THEOREM_v0.1.tex",
+    "captures/2026-10-15T022222Z-codex-joint-hamiltonian-f51873da/verify_joint_hamiltonian.py"
+  ],
+  "assumptions": [
+    "scalar U(1) declared candidate action, fixed filled K4 Hasse graph, equal species norms, zero-source Gauss",
+    "identity region independently specified, continuous conserved dynamics"
+  ],
+  "objects": [
+    {
+      "symbol": "F(N)",
+      "exact_expression": "min_U[V(U)+2N lambda_min(h_U)]",
+      "scope": "neutral fixed-stock ground, mu constant removed"
+    },
+    {
+      "symbol": "f",
+      "exact_expression": "b_e(x_i x_j+y_i y_j); ||f||²=18; ||Cf||²=112",
+      "scope": "explicit flat eigenvector trial"
+    },
+    {
+      "symbol": "F_upper",
+      "exact_expression": "-4N-81N²/(896 kappa+132N)",
+      "scope": "upper bound, not ground equality"
+    },
+    {
+      "symbol": "rho",
+      "exact_expression": "sqrt(8+2 sqrt10)",
+      "scope": "unsigned Hasse adjacency Perron root"
+    },
+    {
+      "symbol": "E_exit",
+      "exact_expression": "inf_{relative boundary B} H",
+      "scope": "declared identity region; sufficient barrier criterion"
+    }
+  ],
+  "verification": {
+    "command": "audit_v021.js",
+    "result": "PASS_SCOPED",
+    "constructor_only": true
+  },
+  "target_exposure": "analytic exploration, no empirical fit; chemistry references prior exposed",
+  "limitations": [
+    "conditional action, no localization or separation coordinate",
+    "subadditivity compares independent graph copies, not bond",
+    "no physical kinetic/action map",
+    "no repo validation or independent review"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Source-compatible assembled carrier, localized neutral excitation and basin escape margin; fixed identical substrate comparator and gauge-reduced Hessian; no chemical backfit. Claim held pending integration."
+}
