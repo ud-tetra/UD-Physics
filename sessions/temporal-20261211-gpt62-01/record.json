@@ -166,10 +166,14 @@
     {
       "command": "Independent v033c replay: momentum_v033.py; fulltype_v033.py 13/21; matched_sep_v033.py; separated_orbital_v033.py; combined_krylov_v033.py; magnetic_bound_v033.py; verify_v033c.py",
       "result": "PASS_SCOPED: 64 momentum blocks/3073 loops, 3 full-internal-type momentum-window solves, matched hard-sector Ritz/orbital enrichment, exact positive integer full-channel and magnetic competition witness. 25-grid OOM; full BZ OPEN. Archives SHA256 manifests checked."
+    },
+    {
+      "command": "v034 exact_center --saved, compact_schur verify, compact_budget, six replay integrations, relaxed_fulltype 13/21, matched_field both channels, verify_retained",
+      "result": "PASS_SCOPED conditional local finite-torus certificate, compact response replay all 64, six Gauss-preserving numerical runs, frozen spectral comparison, matched composite sweeps and exact stronger hard-sector lower. Negative-sign replay timed out; full BZ and composite binding OPEN. Three manifests verified."
     }
   ],
-  "finding": "v0.33c independently corroborates all 3073 numerical Schur signs; 676-channel momentum-window estimates gap 0.00024256–0.00025376, finite-difference radius 87.23–93.32, full BZ/error enclosure OPEN. Matched 8->10 hard-separated orbital and six-vector Krylov, combined six-vector replay. Exact sharper hard endpoint lower -8494221/500000=-16.988442 including full correlated charge witness and 3/25 magnetic tradeoff, 923521 integer checks +5719872 ratios; binding OPEN.",
-  "next_action": "A posteriori exact active 3D stationary point/Hessian enclosure and Gauss-preserving nonuniform replay; adaptive full-BZ integral with controlled cutoff/quadrature and radius; jointly correlated composite field relaxation and stronger all-channel dissociation threshold. Claim held pending integration.",
+  "finding": "SPH v0.34 conditional exact rational-center/bounded-binary64 certificate: all64 momentum blocks S>149/50000, full reduced neighborhood Hessian>9/10000 radius1e-8, local stationary existence and orbital stability. Six full-state Gauss-preserving replay runs through s1, fine Gauss<1.2e-16. Frozen relaxed uniform field also has exact positive binding-gap lower; full-type window estimates gap .0003084-.0003259, RMS69-72, full BZ OPEN. Matched full-state correlated field sweeps combined -15.0327643 vs prior separated -15.1521703; exact hard-separated lower -16.850651, no composite binding. Physical Promotion=0.",
+  "next_action": "Independent review of finite local certificate and longer nonlinear replay; size dependence and finite-energy nonuniform 3D localization; controlled infinite-BZ spectrum; improve matched composite coupled stationarity and certified separated threshold. Claim held pending integration.",
   "mathematical_profile": {
     "coefficient_domain": "F2, exact integer counts",
     "exactness_or_precision_plan": "exact XOR exhaustive enumeration",

@@ -1,0 +1,157 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "temporal-continuity-034",
+  "session_id": "temporal-20261211-gpt62-01",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "PASS_SCOPED",
+    "OPEN"
+  ],
+  "source_revision": {
+    "ud_observed": "2eeca91844a381b4ac2d5b604aaaf59e853eff0c",
+    "physics": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "prior": "80fcf45fc2a9d5339313cba142fcdf77bc9398a9",
+    "protocols": [
+      "b20ebfbb0100c90f7afd802b6747e199e70fd52b",
+      "ddbc5c176873175fa87a0ce86987ff2239e28639",
+      "dfe3b4fd0d61ca574ad7bf7fbd953de659bd8564"
+    ]
+  },
+  "verification": {
+    "physical_promotion": 0,
+    "parameters": {
+      "a": 1,
+      "kappa": "1/100"
+    },
+    "center": {
+      "energy": -8.93676510365012,
+      "link_gradient": 1.2356493695e-15,
+      "matter_denominator_uniform": "2/5",
+      "matter_denominator_nonuniform": "3/25",
+      "momentum_blocks": 64,
+      "independent_representatives": 36,
+      "loops": 3073,
+      "schur_floor": "149/50000",
+      "center_hessian_floor": "1/1000",
+      "neighborhood_hessian_floor": "9/10000",
+      "radius": "1/100000000",
+      "gradient_upper": "3/10000000000000",
+      "boundary_margin": "21/500000000000000000000",
+      "root_distance_upper": "1/3000000000",
+      "compact_max_error": 0.00000820452,
+      "scope": "finite local orbital stability conditional on declared action and arithmetic verification model; no interval Newton/global/infinite result"
+    },
+    "dynamics": {
+      "completed": 6,
+      "sign": 1,
+      "amplitude": 0.0001,
+      "interval": [
+        0,
+        1
+      ],
+      "step_sizes": [
+        0.025,
+        0.0125
+      ],
+      "perturbations": [
+        "softest nonuniform q=(pi/2,0,0)",
+        "global harmonic Wilson loop",
+        "transverse electric first diamond"
+      ],
+      "fine_max_energy_drift": 2.9292e-12,
+      "fine_max_norm_drift": 5.1503e-13,
+      "fine_max_gauss": 1.16812e-16,
+      "rms_range": [
+        1.645950607641,
+        1.645950608305
+      ],
+      "escape_range": [
+        0.575271106913,
+        0.575271107654
+      ],
+      "limitations": "negative sign attempts timed out; s=4/24 not completed; exact subflow Gauss preservation in ideal arithmetic, no projection"
+    },
+    "spectral": {
+      "exact_gap_lower": "1/167270400",
+      "scope": "frozen uniform periodic complex phase including relaxed background; unchanged graph G; not infinite active equilibrium",
+      "full_type_channels": 676,
+      "rows": [
+        {
+          "background": "all-pi",
+          "grid": 13,
+          "cutoff": 0.054,
+          "gap": 0.0002443176728338,
+          "rms": 88.2235218
+        },
+        {
+          "background": "relaxed",
+          "grid": 13,
+          "cutoff": 0.054,
+          "gap": 0.00030836654545969837,
+          "rms": 72.06751113788282
+        },
+        {
+          "background": "all-pi",
+          "grid": 21,
+          "cutoff": 0.07,
+          "gap": 0.0002537604663578,
+          "rms": 87.2251477
+        },
+        {
+          "background": "relaxed",
+          "grid": 21,
+          "cutoff": 0.07,
+          "gap": 0.0003258868743741308,
+          "rms": 69.2400626426044
+        }
+      ],
+      "limitations": "momentum-window quadrature and radius diagnostics not full-BZ error-enclosed"
+    },
+    "composite": {
+      "combined_start": -14.9866137592765,
+      "combined_final": -15.03276427861797,
+      "combined_residual": 0.0330689352,
+      "combined_link_gradient": 0.0544217113,
+      "separated_final": -15.150286939146007,
+      "separated_residual": 3.2257e-7,
+      "separated_link_gradient": 1.5081e-7,
+      "prior_stronger_separated": -15.152170339900758,
+      "exact_hard_sector_lower": "-16850651/1000000",
+      "improvement": 0.137791,
+      "integer_checks": 3694084,
+      "scope": "two matched alternating sweeps; not coupled stationarity or certified binding"
+    },
+    "archives": [
+      {
+        "name": "SPH_v034_replay_bundle.zip",
+        "bytes": 124976773,
+        "sha256": "fa6b9593fe175d59ee5701a6fa463b9f6eafa21bcf190698fcc7f613fb472df0",
+        "entries": 303
+      },
+      {
+        "name": "SPH_v034_Schur_witnesses.zip",
+        "bytes": 227806959,
+        "sha256": "aacab3a31e860010ff14e71177df541cdfb849164d67d132f72c8428f22da9da",
+        "entries": 39
+      },
+      {
+        "name": "SPH_v034_numerical_arrays.zip",
+        "bytes": 281144086,
+        "sha256": "41497526af2fa96a5b2caf9026ede592ae359b60c1a163aea9eb3a9f54eea35f",
+        "entries": 4
+      }
+    ]
+  },
+  "limitations": [
+    "arithmetic model and proof independently unaudited",
+    "six positive-sign runs s=1; negative sign attempts timed out",
+    "no controlled full BZ or exact radius",
+    "two matched sweeps not converged combined joint state; hard endpoint lower only",
+    "external notebook not modified",
+    "repository-wide validation NOT_RUN"
+  ],
+  "physical_promotion": 0,
+  "next_discriminant": "Independent review of finite local certificate and longer nonlinear replay; size dependence and finite-energy nonuniform 3D localization; controlled infinite-BZ spectrum; improve matched composite coupled stationarity and certified separated threshold. Claim held pending integration."
+}
