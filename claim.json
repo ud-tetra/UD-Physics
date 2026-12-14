@@ -1,0 +1,16 @@
+{
+  "record_type": "claim",
+  "schema_version": 1,
+  "protocol_version": 2,
+  "task": "session-proof-provenance-58e5ae64",
+  "session": "20261214-codex-session-proof-58e5ae64",
+  "status": "held",
+  "created_at": "2026-12-14T22:56:51.897348+00:00",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "owned_paths": [
+    "sessions/20261214-codex-session-proof-58e5ae64",
+    "tasks/session-proof-provenance-58e5ae64.json",
+    "candidates/session-proof-provenance-58e5ae64",
+    "artifacts/20261214-codex-session-proof-58e5ae64"
+  ]
+}
