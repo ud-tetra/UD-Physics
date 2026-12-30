@@ -1,0 +1,218 @@
+[
+  {
+    "path": "witnesses/block_000.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_000.npz",
+    "sha256": "586827cbc2075d739f8f943e8f85155a94c062c6f3af88e649a0972eea9c52e2",
+    "size_bytes": 5558178
+  },
+  {
+    "path": "witnesses/block_001.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_001.npz",
+    "sha256": "17a00289b0760965b217210b56cee40bb955c0d32ce9b943af9fb40742e65361",
+    "size_bytes": 5174047
+  },
+  {
+    "path": "witnesses/block_002.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_002.npz",
+    "sha256": "01bfb7060237ae7d4b60906f7231254de028d4c62475d0c23e3eed3293cd7414",
+    "size_bytes": 5240218
+  },
+  {
+    "path": "witnesses/block_010.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_010.npz",
+    "sha256": "510cad081848263be082599914ed256cd34793f05170c0390ab9dbffe716a510",
+    "size_bytes": 5252647
+  },
+  {
+    "path": "witnesses/block_011.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_011.npz",
+    "sha256": "a9a2f7c7bdccb34ab5a72825f8040904b3edfa13472da0343667905c5eda21a8",
+    "size_bytes": 5412182
+  },
+  {
+    "path": "witnesses/block_012.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_012.npz",
+    "sha256": "4ca036150708a814b2301e8317e4f227d1c860bd28689d688a8b03450289bc25",
+    "size_bytes": 5394506
+  },
+  {
+    "path": "witnesses/block_013.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_013.npz",
+    "sha256": "23ae6f5910c0d01d645fbbad7d78d31bd8d62c497bc50eb2e8611034139df012",
+    "size_bytes": 5145697
+  },
+  {
+    "path": "witnesses/block_020.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_020.npz",
+    "sha256": "d968434fb26a12abcf8e1066969987c48da54ab19b09af5e9cc21133f6a9d47a",
+    "size_bytes": 5254911
+  },
+  {
+    "path": "witnesses/block_021.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_021.npz",
+    "sha256": "efb2b44ea1b674ec267cc9a12d5e6dccffa6936657bffe688930f3cc15ffb047",
+    "size_bytes": 5484142
+  },
+  {
+    "path": "witnesses/block_022.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_022.npz",
+    "sha256": "256ddcd540b6d2dd8ca90f1d7382429e9afa115c3e688ab4d5e91ff0dc2f1567",
+    "size_bytes": 5202277
+  },
+  {
+    "path": "witnesses/block_100.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_100.npz",
+    "sha256": "b68bf64eb590c99752a8159c377c34c98bf78a49c8dca67dfb627871c7b8be25",
+    "size_bytes": 5197509
+  },
+  {
+    "path": "witnesses/block_101.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_101.npz",
+    "sha256": "3403c331acfc30cdc2460ef5390d89400c75656b5dad472fbec8ae48fe96aca0",
+    "size_bytes": 5453927
+  },
+  {
+    "path": "witnesses/block_102.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_102.npz",
+    "sha256": "aabdab5639c6eae8cf32d7cbbcaf52f86fad85777c07eee29d573fa8dc13b2c9",
+    "size_bytes": 5372569
+  },
+  {
+    "path": "witnesses/block_103.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_103.npz",
+    "sha256": "7e1fa78c261c11ecfb31b756f1f859cb7a14b643bffd9d1b79f8c42ec8783ff0",
+    "size_bytes": 5163488
+  },
+  {
+    "path": "witnesses/block_110.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_110.npz",
+    "sha256": "c8f5698fedad219e6d18a8ddeb6207c463652dcc5c4093bda279723640822e9c",
+    "size_bytes": 5447846
+  },
+  {
+    "path": "witnesses/block_111.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_111.npz",
+    "sha256": "c3314efe9e6858866b4f3338d6dfb91ba5c4a734c9151c3b38ad79c379f20bbb",
+    "size_bytes": 5472017
+  },
+  {
+    "path": "witnesses/block_112.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_112.npz",
+    "sha256": "a6ccc9052a5a460cc80c8568d2369be77b7aa7338ec359466bf426d94c5a064e",
+    "size_bytes": 5438376
+  },
+  {
+    "path": "witnesses/block_113.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_113.npz",
+    "sha256": "58f97301a46b49796469184e081d382ad98f4719569efa68162fbff70fb5ed31",
+    "size_bytes": 5315455
+  },
+  {
+    "path": "witnesses/block_120.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_120.npz",
+    "sha256": "fddb6cfcc2a33e13e195f1cfef7de430842acd3fc2ead88f380e2f48b7a22673",
+    "size_bytes": 5429605
+  },
+  {
+    "path": "witnesses/block_121.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_121.npz",
+    "sha256": "d09e3305199af0eb92c3e19de81cc95e432bf1b848bf779c7af0ba6f7a7dcfc9",
+    "size_bytes": 5437048
+  },
+  {
+    "path": "witnesses/block_122.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_122.npz",
+    "sha256": "d59491da9ff358b236fe5c185f05367d76e727effe7e7338c1c460c692dae0ca",
+    "size_bytes": 5413064
+  },
+  {
+    "path": "witnesses/block_123.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_123.npz",
+    "sha256": "1457355343a26f165ba1eaa35fd7ae0726d0cf3bea8589076531fcc211e9b823",
+    "size_bytes": 5466650
+  },
+  {
+    "path": "witnesses/block_130.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_130.npz",
+    "sha256": "ebb7d321b228ee8d88abf286189b55b125a780e4c02271f2c236edaac6baab52",
+    "size_bytes": 5132096
+  },
+  {
+    "path": "witnesses/block_131.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_131.npz",
+    "sha256": "7d76ba3dea43230caadf0f68dbdc6fd386e6afb8c712ecb59717859d7f859c5c",
+    "size_bytes": 5293597
+  },
+  {
+    "path": "witnesses/block_132.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_132.npz",
+    "sha256": "7c4bc741c5d676e5860531e7a28f4db191950c0d0d376507da729e34d0d1c521",
+    "size_bytes": 5421612
+  },
+  {
+    "path": "witnesses/block_133.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_133.npz",
+    "sha256": "2c30b8dbe259a38507cf2a050c2ca48148f7d80f7a698d942ad7d9330bf450b4",
+    "size_bytes": 5344668
+  },
+  {
+    "path": "witnesses/block_200.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_200.npz",
+    "sha256": "d045089c64f4071e81b7d0efb5b8877714fe19e06fcf0c63db1f7e7406b7b6c5",
+    "size_bytes": 5209267
+  },
+  {
+    "path": "witnesses/block_201.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_201.npz",
+    "sha256": "d769cc27086a98314a372d768dff221ec1d28aeadcfd82b023c44f5485168440",
+    "size_bytes": 5461770
+  },
+  {
+    "path": "witnesses/block_202.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_202.npz",
+    "sha256": "91286c3960dfc4af1683f6da661517eaa98015d3e7adaaa2cdb3f8ef73a623d1",
+    "size_bytes": 5222416
+  },
+  {
+    "path": "witnesses/block_210.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_210.npz",
+    "sha256": "432335748ac19ee970564bad0ce8e415a1022b70a8bb29f4d321f03af08d107b",
+    "size_bytes": 5441931
+  },
+  {
+    "path": "witnesses/block_211.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_211.npz",
+    "sha256": "001a649a029deec216b2a1a1b27375255f979df4a1344d7fa440109643cad6b2",
+    "size_bytes": 5474518
+  },
+  {
+    "path": "witnesses/block_212.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_212.npz",
+    "sha256": "22160ec0aaf33ec7e4c229446fc943801d7e82013150ff85ed662b0d893a05dd",
+    "size_bytes": 5484905
+  },
+  {
+    "path": "witnesses/block_213.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_213.npz",
+    "sha256": "a479536bfd619bf0fa5830048386ec9b271663390e2ead216fa63d5fc2ab0c7d",
+    "size_bytes": 5477713
+  },
+  {
+    "path": "witnesses/block_220.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_220.npz",
+    "sha256": "276f3e2ce2651d62ce0a8dc0f82e9e4f1fedba9e713768e64001e379e119dc7f",
+    "size_bytes": 5241696
+  },
+  {
+    "path": "witnesses/block_221.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_221.npz",
+    "sha256": "4c8878830a868806b9734e39872f48090c6a96cf28219ef6804fcb93f2b4b1fd",
+    "size_bytes": 5457553
+  },
+  {
+    "path": "witnesses/block_222.npz",
+    "url": "https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/witnesses/block_222.npz",
+    "sha256": "ad049f59a2e733cbbb18084475d4c8c7ef42140fd6fc4ecb65789dab939d55ce",
+    "size_bytes": 5377594
+  }
+]

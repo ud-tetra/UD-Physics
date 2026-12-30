@@ -1,0 +1,6 @@
+# 20261230-codex-sph-24446ab4 · Scope and handoff
+
+Booted at 80525f1296a15f4a87f0efecc491679deec39b9b on discovery/sph-active-threshold-dec30/20261230-codex-sph-24446ab4; clean isolated worktree. Coordination ref claims/sph-active-threshold-dec30, verified held ecbb776b9d0484d6c69363039b37da774b675944. Ownership: tasks/sph-active-threshold-dec30.json, sessions/20261230-codex-sph-24446ab4/, artifacts/20261230-codex-sph-24446ab4/. Read the v1.1 bootloader, Discovery v1.3, current state, computational mission and reviewer lens, concurrency v2, artifact rules and math protocol v1.0. The companion UD mirror is a separate append-only archival submission.
+
+Source: draft #493 at 1069e20238963ff2f54f7f3dfe1f982a304a562d, SPH v0.34 §§1–6. Prior targets, solver cases and constructor manuscripts are known. No blind review. Use sign-aware complex hopping, unit counting metric and native energy; separate relative fibers from the normalized full pair. Physical promotion 0.
+

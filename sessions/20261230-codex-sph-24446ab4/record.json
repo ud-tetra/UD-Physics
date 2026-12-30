@@ -1,0 +1,33 @@
+{
+  "record_type": "session",
+  "schema_version": 1,
+  "session_id": "20261230-codex-sph-24446ab4",
+  "runtime": "Codex; local Python/Git + GitHub connector",
+  "task": "sph-active-threshold-dec30",
+  "goal": "Preserve the tensor and SPH milestones and their proofs; test localization against the full active separation and escape thresholds.",
+  "created_at": "2026-12-30T15:55:27.404571+00:00",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "source_dirty_at_boot": false,
+  "status": "active",
+  "claims": {
+    "sph-active-threshold-dec30": {
+      "ref": "refs/heads/claims/sph-active-threshold-dec30",
+      "status": "held",
+      "sha": "ecbb776b9d0484d6c69363039b37da774b675944"
+    }
+  },
+  "checks": [],
+  "finding": "",
+  "next_action": "",
+  "mathematical_profile": {
+    "coefficient_domain": "Integer oriented incidence, rational bounds, complex unitary links and Hilbert spaces.",
+    "exactness_or_precision_plan": "Prove variational implications; label floating diagnostics separately. Verify manifests separately from claims.",
+    "applicable_methods": [
+      "spectral comparison",
+      "finite-support approximation",
+      "gauge cycles",
+      "concentration and energy accounting"
+    ],
+    "clock_metric_units_conventions": "Static Hamiltonian, normalized conjugate pair, counting norm, kappa=1/100 and a=1; no event clock or SI map."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "record_type": "task",
+  "task_id": "sph-active-threshold-dec30",
+  "goal": "Preserve the tensor and SPH milestones and their proofs; test localization against the full active separation and escape thresholds.",
+  "owned_paths": [
+    "tasks/sph-active-threshold-dec30.json",
+    "sessions/20261230-codex-sph-24446ab4/",
+    "artifacts/20261230-codex-sph-24446ab4/"
+  ],
+  "status": "active",
+  "dependencies": []
+}
