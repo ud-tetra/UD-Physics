@@ -1,0 +1,13 @@
+{
+  "record_type": "task",
+  "schema_version": 1,
+  "task_id": "cosmology-cc10-sync-dec30",
+  "goal": "Trace the December archives against integrated heads and test CC v0.10 sign and weight identifiability against v0.9",
+  "owned_paths": [
+    "tasks/cosmology-cc10-sync-dec30.json",
+    "sessions/20261230-codex-sync-cc10-b4f9/",
+    "artifacts/20261230-codex-sync-cc10-b4f9/"
+  ],
+  "dependencies": [],
+  "status": "planned"
+}

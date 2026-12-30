@@ -1,0 +1,15 @@
+PASS SHA256SUMS 48
+PASS parent.sha256 29
+PASS protocol.sha256 1
+PASS parent entry
+PASS recomputed competition
+PASS recomputed witness
+PASS recomputed probes
+PASS recomputed window
+PASS recomputed orbits
+PASS recomputed currents
+PASS recomputed guards
+PASS recomputed branches
+PASS recomputed reference
+PASS numeric cross-check {'tied_histories': 26, 'blind_paths': 8, 'max_support_error': 0.0, 'max_distance_outside_bracket': 0.0, 'max_pair_current_error': 0.0}
+PASS constructor replay. Physical Promotion = 0.

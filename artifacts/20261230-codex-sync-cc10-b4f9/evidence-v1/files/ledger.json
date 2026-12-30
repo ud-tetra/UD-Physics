@@ -1,0 +1,87 @@
+{
+  "version": "1.0",
+  "status": "development",
+  "physical_promotion": 0,
+  "claims": [
+    {
+      "id": "DA-01",
+      "status": "VERIFIED_FILES",
+      "source": "Archive.md §§1–2",
+      "assumptions": "GitHub #623/#495 and #493 path sets at recorded commits",
+      "result": "Proof availability, not integration. Original v0.34 Schur ZIP absent by name.",
+      "reopen": "Reopen original replay with source bytes matching the archived digest."
+    },
+    {
+      "id": "DA-02",
+      "status": "NUMERICAL / EXACT_CONDITIONAL",
+      "source": "Archive.md §2; SPH rebuilt kit §Checks 1–4",
+      "assumptions": "36/36 saved Schur rows reproduced, 51 hashes, rational budget",
+      "result": "Retain the floor for this reconstructed center conditional on the imported envelope.",
+      "reopen": "Independent operator-rounding and action review."
+    },
+    {
+      "id": "DA-03",
+      "status": "DERIVED_CONDITIONAL",
+      "source": "Archive.md §3; binding v0.3 §§1,7–9",
+      "assumptions": "Two distinct free thresholds",
+      "result": "The interval comparison holds if the parent bounds hold. No new full replay of v0.3.",
+      "reopen": "Recheck parent enclosure; no inferred active stability from frozen gaps."
+    },
+    {
+      "id": "DA-04",
+      "status": "NO-GO",
+      "source": "Audit §§1–3; CC09 §§3–4 and CC10 §§2,4,5",
+      "assumptions": "Fixed two-class signs; exact six-way state",
+      "result": "Unique inference from incoming history and forced equal orbit probabilities are unsupported.",
+      "reopen": "Supply sign source and orbit law or additional observations."
+    },
+    {
+      "id": "DA-05",
+      "status": "EXACT_CONDITIONAL",
+      "source": "Audit §2; CC10 §§4,6",
+      "assumptions": "Two exact resets; 48 replayed advance intervals",
+      "result": "At most seven distinct single times; normalized strict error <3/476−2^-26 suffices for the two-probe code.",
+      "reopen": "Include imperfect preparations and unknown rate scale."
+    },
+    {
+      "id": "DA-06",
+      "status": "EXACT_CONDITIONAL",
+      "source": "Audit §4; CC10 §7.3",
+      "assumptions": "25 states; C4 constant-weight obstruction",
+      "result": "24 outgoing rows, one incoming row; 5th and 6th derivatives added.",
+      "reopen": "Carrier and initial states shared, not independently derived."
+    },
+    {
+      "id": "DA-07",
+      "status": "NO-GO",
+      "source": "Audit §5",
+      "assumptions": "Linear constant rate evolution; fixed linear readout",
+      "result": "Three or fewer dimensions cannot match through order four.",
+      "reopen": "Reopen with changed closure or state dimension."
+    },
+    {
+      "id": "DA-08",
+      "status": "FIT / EXACT_CONDITIONAL",
+      "source": "Audit §5",
+      "assumptions": "Four-state generator, identity signs",
+      "result": "Fourth order matched by inverse design; fifth jump −160. Swapped labels fail at order four.",
+      "reopen": "Not a native selector. No physical interpretation."
+    },
+    {
+      "id": "DA-09",
+      "status": "NO-GO",
+      "source": "Audit §6",
+      "assumptions": "Any finite time-homogeneous Markov weighting, fixed stochastic projection, unmodified first-dwell traces",
+      "result": "No smooth all-orders join at this contact.",
+      "reopen": "Change weighting, carrier evolution or smoothness requirement; retain counterexample for target-aware time variation."
+    },
+    {
+      "id": "DA-10",
+      "status": "OPEN",
+      "source": "Audit §7",
+      "assumptions": "Native sign, frequency, pressure, proper time",
+      "result": "No physical promotion.",
+      "reopen": "Test an independently specified law on new preparations."
+    }
+  ]
+}

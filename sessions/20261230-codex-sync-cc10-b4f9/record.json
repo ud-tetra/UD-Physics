@@ -1,0 +1,43 @@
+{
+  "record_type": "session",
+  "schema_version": 1,
+  "session_id": "20261230-codex-sync-cc10-b4f9",
+  "runtime": "Codex; GitHub connector and local Python",
+  "task": "cosmology-cc10-sync-dec30",
+  "goal": "Trace the December archives against integrated heads and test CC v0.10 sign and weight identifiability against v0.9",
+  "created_at": "2026-12-30T18:54:47.909619+00:00",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "source_dirty_at_boot": false,
+  "status": "handoff",
+  "claims": {
+    "cosmology-cc10-sync-dec30": {
+      "ref": "refs/heads/claims/cosmology-cc10-sync-dec30",
+      "sha": "a5be20fad1eed9b75522eef5434182d2de742970",
+      "status": "held"
+    }
+  },
+  "checks": [
+    "CC09 and CC10: replay.py --full; both passed",
+    "SPH: 51 digests intact, exact center, 36 saved response rows and budget pass under imported premises",
+    "Integer edge postcheck: 25 states to order six. Fitted four-state test fails at order five, swapped control fails at four."
+  ],
+  "finding": "DERIVED under fixed-chain and finite Markov premises: no smooth all-orders continuation. Rebuilt finite SPH replay only; original archive remains open. Physical Promotion = 0.",
+  "next_action": "Test a frozen pre-event preparation law on additional geometries. Keep the claim pending integration or explicit abandonment.",
+  "mathematical_profile": {
+    "coefficient_domain": "Integer oriented incidence; rational simplex and Taylor coefficients",
+    "exactness_or_precision_plan": "Reimplement finite checks in integer and rational arithmetic. Compare archive fingerprints separately from content.",
+    "applicable_methods": [
+      "symmetry orbit counting",
+      "conditional first-arrival discrimination",
+      "affine compatibility",
+      "continuity and derivative jumps"
+    ],
+    "clock_metric_units_conventions": "Unit chain metric; L=B-B^T, native generator time on a fixed carrier, balanced transfers, no calibration."
+  },
+  "mathematical_receipt": "sessions/20261230-codex-sync-cc10-b4f9/mathematical_receipt.json",
+  "checkpoint_at": "2026-12-30T19:05:33.392483+00:00",
+  "checkpoint_source": {
+    "revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "dirty": true
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "493": {
+    "repo": "ud-tetra/UD-Physics",
+    "base": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "head": "1069e20238963ff2f54f7f3dfe1f982a304a562d",
+    "count": 182,
+    "state": "open",
+    "draft": true
+  },
+  "495": {
+    "repo": "ud-tetra/UD-Physics",
+    "base": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "head": "8c02c65d516c736905d3219737418188b7f95ad5",
+    "count": 95,
+    "state": "open",
+    "draft": true
+  },
+  "623": {
+    "repo": "ud-tetra/UD",
+    "base": "2eeca91844a381b4ac2d5b604aaaf59e853eff0c",
+    "head": "40e41a51392cd522fc0364a2e672610aa60e24c8",
+    "count": 135,
+    "state": "open",
+    "draft": true
+  },
+  "verified_sources": {
+    "UD_Cosmological_Closure_v0.9.zip": {
+      "size": 133274,
+      "sha256": "ae3cd438ccd1d3b00f10a05d0d02ab36adc57ba6cbeed7c56114f9f100d34d36",
+      "github_blob": "1c09b98958089e961881a43840a4ad3b547d1ef6"
+    },
+    "UD_Cosmological_Closure_v0.10.zip": {
+      "size": 95309,
+      "sha256": "b0a3bdd399c96a88247a4822d1540376e24412ff60ee021168d4a4490fb0afe5",
+      "github_blob": "e07c31b893c24e91f4fed3bc79bcfed1f9e52e6a"
+    },
+    "SPH_v034_Rebuild_Kit_v0.1_transport_1.1.zip": {
+      "size": 1082571,
+      "sha256": "ef693c0297e634e87c8f3c967e8043aa875b148fc0950b30b246d073720bbc90",
+      "github_blob": "2d361779c833d73831dfa93a4d81d8ec59c3f592"
+    },
+    "SPH_v034_Rebuild_Kit_v0.1.md": {
+      "size": 6926,
+      "sha256": "50a22ee84a4f4f35c10bfe782d7d246cb08a387848339efdbca0497b8fa1306b",
+      "github_blob": "f84eb8e6603aec1777c1e1fbc638fda9ddb95f7f"
+    },
+    "SPH_Binding_and_Stability_v0.3.md": {
+      "size": 27084,
+      "sha256": "c09d56067d5d4a2f69b48f6088aff7cd382b5d212b76bf7501b72a8eca8bf3f9",
+      "github_blob": "485bd1a636263c816e70482195061d27aff83513"
+    },
+    "SPH_Priority96_Replay_v0.1.md": {
+      "size": 14856,
+      "sha256": "28f630ea89c605740a737ab6c872089823912aaae9b079876b83726d5d4c9f87",
+      "github_blob": "f8d3a00db26453a37b1082d9d4bf4592839fe801"
+    },
+    "UD_Cosmological_Closure_v0.9.md": {
+      "size": 24845,
+      "sha256": "f9efc8c46fcf89b8cef0aec1abe3213879399a0bbb931f98fa344d97fe7c7ff0",
+      "github_blob": "928d46c0a3c2a086bb0642630ffd0d136461d31d"
+    },
+    "UD_Cosmological_Closure_v0.10.md": {
+      "size": 38422,
+      "sha256": "9b783f10d1c8690774eee4e7263092abe39644dae9acf3a1b968fc988346011a",
+      "github_blob": "bfc5256fff1d711ca4b4d67c09e28ca0d0d29e88"
+    }
+  },
+  "verified_branch_files_at_snapshot": {
+    "UD_623": 135,
+    "UD-Physics_495": 95,
+    "UD-Physics_493": 182
+  },
+  "primary_site_input": {
+    "version": 187,
+    "source": "eb3d53c818ac9c9a044a885b7183db914f74fda7",
+    "deployment_id": "appgdep_6b353e55ca288191a09b1c43f463f5ca"
+  },
+  "scope": "2026-12-30; GitHub PR file lists; current main heads matched #623/#495 bases. Hashes below on selected git objects, not a fresh network download of the large arrays.",
+  "SPH_034_original": [
+    "- SPH_v034_replay_bundle.zip: 124976773 bytes; SHA256 fa6b9593fe175d59ee5701a6fa463b9f6eafa21bcf190698fcc7f613fb472df0; 303 data entries.",
+    "- SPH_v034_Schur_witnesses.zip: 227806959 bytes; SHA256 aacab3a31e860010ff14e71177df541cdfb849164d67d132f72c8428f22da9da; 39 data entries.",
+    "- SPH_v034_numerical_arrays.zip: 281144086 bytes; SHA256 41497526af2fa96a5b2caf9026ede592ae359b60c1a163aea9eb3a9f54eea35f; 4 data entries."
+  ],
+  "rebuilt": {
+    "pinned_source": "0fd3e4b99f6945c77e7dc88de9d454a14d2c23b6",
+    "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906",
+    "sha256_of_index": "ce4fe73c3365a1e7f3e4ceac2f296433cc08432da87426119946ad2f7c43cac3",
+    "size": 192767695,
+    "expected_reps": 36,
+    "included": false
+  }
+}
