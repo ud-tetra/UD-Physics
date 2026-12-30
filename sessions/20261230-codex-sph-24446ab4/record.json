@@ -8,7 +8,7 @@
   "created_at": "2026-12-30T15:55:27.404571+00:00",
   "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
   "source_dirty_at_boot": false,
-  "status": "active",
+  "status": "handoff",
   "claims": {
     "sph-active-threshold-dec30": {
       "ref": "refs/heads/claims/sph-active-threshold-dec30",
@@ -16,9 +16,14 @@
       "sha": "ecbb776b9d0484d6c69363039b37da774b675944"
     }
   },
-  "checks": [],
-  "finding": "",
-  "next_action": "",
+  "checks": [
+    "492 source-member digests; original versus publication hashes in index",
+    "v0.4 Python 3.12.16 integer witness: PASS (flow conservation and rational bounds)",
+    "v0.4 sha256sum -c SHA256SUMS and checks of zip readback: PASS",
+    "Earlier mirror: UD integrity passed, UD-Physics validate and 17 tooling tests passed. Refer to PR for current revision checks."
+  ],
+  "finding": "DERIVED under v0.4 §2: strict active binding and localized stationary minimizer; unweighted link coercivity excluded. Physical promotion 0.",
+  "next_action": "Independent proof audit of §§5–8; define the Gauss-reduced flow and prove stability in matter/flux variables.",
   "mathematical_profile": {
     "coefficient_domain": "Integer oriented incidence, rational bounds, complex unitary links and Hilbert spaces.",
     "exactness_or_precision_plan": "Prove variational implications; label floating diagnostics separately. Verify manifests separately from claims.",
@@ -29,5 +34,6 @@
       "concentration and energy accounting"
     ],
     "clock_metric_units_conventions": "Static Hamiltonian, normalized conjugate pair, counting norm, kappa=1/100 and a=1; no event clock or SI map."
-  }
+  },
+  "mathematical_receipt": "sessions/20261230-codex-sph-24446ab4/mathematical_receipt.json"
 }

@@ -4,3 +4,8 @@ Booted at 80525f1296a15f4a87f0efecc491679deec39b9b on discovery/sph-active-thres
 
 Source: draft #493 at 1069e20238963ff2f54f7f3dfe1f982a304a562d, SPH v0.34 §§1–6. Prior targets, solver cases and constructor manuscripts are known. No blind review. Use sign-aware complex hopping, unit counting metric and native energy; separate relative fibers from the normalized full pair. Physical promotion 0.
 
+## Checkpoint · 30 December
+
+Draft UD-Physics #495 and UD #623. [Original release catalog](../../artifacts/20261230-codex-sph-24446ab4/milestones-v1/files/README.md) covers 24 prior packages and 190 records. [Active localization addendum](../../artifacts/20261230-codex-sph-24446ab4/active-v04/files/SPH_Active_Localization_v0.4.md) is a new scope, not a revision to the frozen-sector result. [Calculation receipt](mathematical_receipt.json) · [proof ledger](../../artifacts/20261230-codex-sph-24446ab4/active-v04/files/ledger.json). See §9 for search history, failed shorter witness, assumptions and exposure. The integer replay and the analytic proofs have different scopes.
+
+Handoff: test the dissociation limit and the concentration argument independently. Derive the reduced evolution before interpreting static trapping as a statement about dynamics. Coordination claim stays held pending integration or explicit abandonment. Shared state and registry unchanged.

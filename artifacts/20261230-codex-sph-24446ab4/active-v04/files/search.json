@@ -1,0 +1,62 @@
+[
+  {
+    "file": "trial3-1-0-0.npz",
+    "exploratory_surrogate": -8.973836307823696
+  },
+  {
+    "file": "trial3-1-0-1.npz",
+    "exploratory_surrogate": -8.97383631125105
+  },
+  {
+    "file": "trial3-1-0-2.npz",
+    "exploratory_surrogate": -8.973836309332178
+  },
+  {
+    "file": "trial3-1-0-3.npz",
+    "exploratory_surrogate": -8.97383630916778
+  },
+  {
+    "file": "trial3-1-0-4.npz",
+    "exploratory_surrogate": -8.973836301639766
+  },
+  {
+    "file": "trial4-2-0-0.npz",
+    "exploratory_surrogate": -9.086539085383551
+  },
+  {
+    "file": "trial4-2-0-1.npz",
+    "exploratory_surrogate": -9.060671610551188
+  },
+  {
+    "file": "trial4-2-0-2.npz",
+    "exploratory_surrogate": -9.059729018596821
+  },
+  {
+    "file": "trial4-2-0-3.npz",
+    "exploratory_surrogate": -9.068373174773194
+  },
+  {
+    "file": "trial4-2-0-4.npz",
+    "exploratory_surrogate": -9.011484004128597
+  },
+  {
+    "file": "trial5-4-0-0.npz",
+    "exploratory_surrogate": -9.097155671699522
+  },
+  {
+    "file": "trial5-4-0-1.npz",
+    "exploratory_surrogate": -9.080344607611298
+  },
+  {
+    "file": "trial5-4-0-2.npz",
+    "exploratory_surrogate": -9.05865493625689
+  },
+  {
+    "file": "trial5-4-0-3.npz",
+    "exploratory_surrogate": -9.014939735834739
+  },
+  {
+    "file": "trial5-4-0-4.npz",
+    "exploratory_surrogate": -9.029991555321997
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "version": "0.4",
+  "scope": "§2 finite-cost active field",
+  "physical_promotion": 0,
+  "claims": [
+    {
+      "id": "SPH04-A01",
+      "status": "DERIVED",
+      "section": "§2",
+      "claim": "Bounded, decaying bare Green entries and unit-current resistance bound.",
+      "dependencies": "Kuhn geometry; counting metric"
+    },
+    {
+      "id": "SPH04-A02",
+      "status": "DERIVED",
+      "section": "§3",
+      "claim": "Every zero-cost field has hopping norm √20. The vacuum pair form is bounded below by −2√20.",
+      "dependencies": "A01; sign and gauge convention"
+    },
+    {
+      "id": "SPH04-A03",
+      "status": "EXACT",
+      "section": "§4",
+      "claim": "Eight changed links, 235 matter sites and a 585-site current graph give a rational upper certificate below −9.006258.",
+      "dependencies": "A01; witness.py; result.json"
+    },
+    {
+      "id": "SPH04-A04",
+      "status": "DERIVED",
+      "section": "§5",
+      "claim": "The active separation threshold is exactly twice the optimized one-fragment infimum; the pair lies strictly below it.",
+      "dependencies": "A01–A03; all finite flux costs admitted"
+    },
+    {
+      "id": "SPH04-A05",
+      "status": "DERIVED",
+      "section": "§6",
+      "claim": "The minimum is attained with positive field cost and strong matter and flux compactness modulo translations.",
+      "dependencies": "A02–A04"
+    },
+    {
+      "id": "SPH04-A06",
+      "status": "DERIVED",
+      "section": "§7",
+      "claim": "The minimizing pair has a finite exponential moment in both anchor coordinates.",
+      "dependencies": "A05; finite hopping range"
+    },
+    {
+      "id": "SPH04-A07",
+      "status": "DERIVED",
+      "section": "§8",
+      "claim": "Local static force balance and a nonnegative joint second variation hold at a minimum.",
+      "dependencies": "A05; compact variations"
+    },
+    {
+      "id": "SPH04-A08",
+      "status": "NO-GO",
+      "section": "§8",
+      "claim": "Long waves exclude a uniform positive Hessian floor in the unweighted link norm modulo gradients.",
+      "dependencies": "A07; unweighted infinite link metric"
+    },
+    {
+      "id": "SPH04-A09",
+      "status": "OPEN",
+      "section": "§8–9",
+      "claim": "Construct the constrained infinite-volume flow, then test orbital stability in a compatible metric.",
+      "dependencies": "A05, A07–A08; requires dynamics"
+    }
+  ]
+}
