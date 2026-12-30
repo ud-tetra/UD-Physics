@@ -1,0 +1,13 @@
+{
+  "record_type": "task",
+  "schema_version": 1,
+  "task_id": "cc11-selection-transition-dec30",
+  "goal": "Test pre-event signs, finite conservative transitions and native preparation weights",
+  "owned_paths": [
+    "tasks/cc11-selection-transition-dec30.json",
+    "sessions/20261230-codex-cc11-28d9/",
+    "artifacts/20261230-codex-cc11-28d9/"
+  ],
+  "dependencies": [],
+  "status": "planned"
+}

@@ -1,0 +1,101 @@
+{
+  "record_type": "run",
+  "schema_version": 2,
+  "session_id": "20261230-codex-cc11-28d9",
+  "run_id": "cc11-v1",
+  "created_at": "2026-12-30T19:30:58.321738+00:00",
+  "evidence": "CONDITIONAL",
+  "summary": "CC11 selection, finite skew joins, sphere law and mode counterexample. OC01 supplementary geometry and causal test.",
+  "command": "See README.md: check_cone.py and replay_cc11.py <CC10>.",
+  "command_execution": "RECORDED_NOT_EXECUTED_BY_CAPTURE",
+  "source": {
+    "revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "dirty": true
+  },
+  "inputs": [
+    {
+      "input_id": "input-001",
+      "name": "results.json",
+      "path": "inputs/001-results.json",
+      "source_location": "external",
+      "source_path": null,
+      "sha256": "8810ceae75ed8dabaf154068b9aa970bf8d9dc786cc36fc9970d7a4ddfda1334",
+      "size_bytes": 54453
+    },
+    {
+      "input_id": "input-002",
+      "name": "ledger.json",
+      "path": "inputs/002-ledger.json",
+      "source_location": "external",
+      "source_path": null,
+      "sha256": "83a4ebb0034710e6e73a8cba8b78937d532b7749ee030bc87da6a2c04bcebf36",
+      "size_bytes": 4731
+    },
+    {
+      "input_id": "input-003",
+      "name": "protocol.md",
+      "path": "inputs/003-protocol.md",
+      "source_location": "external",
+      "source_path": null,
+      "sha256": "c35820bad589f233219c9adf8e759cf227abf7f022f9a40b782ad0343e172ecd",
+      "size_bytes": 2262
+    }
+  ],
+  "files": [
+    {
+      "path": "files/README.md",
+      "sha256": "de18d5f36204fff77f012c1849cf829d37dc794645c3a035bc243a7fd082bf6e",
+      "size_bytes": 2961
+    },
+    {
+      "path": "files/SHA256SUMS",
+      "sha256": "8c1a0a2d2e400ec2bfd30c132438899342b39435c4e76ccf91186a3e2ece591a",
+      "size_bytes": 835
+    },
+    {
+      "path": "files/UD_Cosmological_Closure_v0.11.md",
+      "sha256": "b54c8ec2f59537a6735ec603ed81de674cc2e724b449e46620c072a89bf38e86",
+      "size_bytes": 20270
+    },
+    {
+      "path": "files/UD_Open_Triangle_Cone_v0.1.md",
+      "sha256": "59b8ee7e7a5f150ca7330f93b9e48903a848f9c49f587193b56af2d353017b01",
+      "size_bytes": 9326
+    },
+    {
+      "path": "files/check_cone.py",
+      "sha256": "730928954a7915aeba33a400976a3fc88d5fb8a04177e52ead8c3c4f247de09b",
+      "size_bytes": 1912
+    },
+    {
+      "path": "files/fold.html",
+      "sha256": "bd7f13ae9e19edfd7e56b0c3bd1d5fd96e0048babba9bff9c7518960e7eeb48b",
+      "size_bytes": 10639
+    },
+    {
+      "path": "files/ledger.json",
+      "sha256": "83a4ebb0034710e6e73a8cba8b78937d532b7749ee030bc87da6a2c04bcebf36",
+      "size_bytes": 4731
+    },
+    {
+      "path": "files/mathematical_receipt.json",
+      "sha256": "0db099ee731be2a313d0d7ee6978eb075411ce29fab410e00d1dfb6c2eea9054",
+      "size_bytes": 10020
+    },
+    {
+      "path": "files/protocol.md",
+      "sha256": "c35820bad589f233219c9adf8e759cf227abf7f022f9a40b782ad0343e172ecd",
+      "size_bytes": 2262
+    },
+    {
+      "path": "files/replay_cc11.py",
+      "sha256": "cc94613e380252a6d119819aa22842041132c004fc2b0b1badc253a2964d7316",
+      "size_bytes": 14573
+    },
+    {
+      "path": "files/results.json",
+      "sha256": "8810ceae75ed8dabaf154068b9aa970bf8d9dc786cc36fc9970d7a4ddfda1334",
+      "size_bytes": 54453
+    }
+  ]
+}

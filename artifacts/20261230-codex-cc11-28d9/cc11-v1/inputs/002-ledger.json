@@ -1,0 +1,137 @@
+[
+  {
+    "id": "11-01",
+    "status": "NO-GO",
+    "source": "UD_Cosmological_Closure_v0.11.md",
+    "section": "§1",
+    "result": "A reflection-fixed history cannot equivariantly name a moved site.",
+    "scope": "A separate asymmetry or an added stochastic law is needed.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "11-02",
+    "status": "CANDIDATE",
+    "source": "UD_Cosmological_Closure_v0.11.md",
+    "section": "§2",
+    "result": "Minimum (H,K) picks F and PF with -+; blind D +- and blind F -+.",
+    "scope": "Preference is additional; a fixed hidden sign is not identified.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "11-03",
+    "status": "EXACT_CONDITIONAL",
+    "source": "UD_Cosmological_Closure_v0.11.md",
+    "section": "§2",
+    "result": "96/648 charts have zero overlap rows for both upper columns.",
+    "scope": "Restricted to A and the pinned charts; the scalar displacement is blind there.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "11-04",
+    "status": "DERIVED",
+    "source": "UD_Cosmological_Closure_v0.11.md",
+    "section": "§3",
+    "result": "A controlled smooth join preserves total stock. Sharp action infimum R²θ²/T.",
+    "scope": "Extra timer, state, guard hold and controlled rates required.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "11-05",
+    "status": "NUMERICAL",
+    "source": "UD_Cosmological_Closure_v0.11.md",
+    "section": "§3",
+    "result": "Arc and tree reach 32 endpoints; maximum tree error below 1.2e-14.",
+    "scope": "Constructor check; endpoints, no work or actuator calibration.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "11-06",
+    "status": "DERIVED",
+    "source": "UD_Cosmological_Closure_v0.11.md",
+    "section": "§4",
+    "result": "Sphere law and finite total variation bound 468r for parent.",
+    "scope": "Declared odd disturbance space; no unique endogenous measure.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "11-07",
+    "status": "NO-GO",
+    "source": "UD_Cosmological_Closure_v0.11.md",
+    "section": "§4",
+    "result": "Equal-magnitude and isotropic inputs have matching stock and covariance but different laws.",
+    "scope": "No identification from these moments.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "11-08",
+    "status": "EXACT_CONDITIONAL",
+    "source": "UD_Cosmological_Closure_v0.11.md",
+    "section": "§5",
+    "result": "Original 16 mode comparisons agree; 84 of 88 retained variations agree uniquely.",
+    "scope": "Two mode ties; two disjoint; 40 exclusions. Exploratory.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "11-09",
+    "status": "NO-GO",
+    "source": "UD_Cosmological_Closure_v0.11.md",
+    "section": "§5",
+    "result": "H(D)−H(G)=18−6e². For +-/++ and sqrt(3)<e<=2, D minimizes displacement but G is modal.",
+    "scope": "The original coincidence does not extend to this family.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "OC-01",
+    "status": "DERIVED",
+    "source": "UD_Open_Triangle_Cone_v0.1.md",
+    "section": "§1",
+    "result": "Three rigid equilateral panels join at arccos(-1/3). Their boundary is the open rim.",
+    "scope": "Seam gluing is independent of rotation.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "OC-02",
+    "status": "DERIVED",
+    "source": "UD_Open_Triangle_Cone_v0.1.md",
+    "section": "§2",
+    "result": "An isometric bent realization has a 30-degree half-angle.",
+    "scope": "Flexible rim, noncircular boundary, deficit pi.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "OC-03",
+    "status": "NO-GO",
+    "source": "UD_Open_Triangle_Cone_v0.1.md",
+    "section": "§3",
+    "result": "No open flat panel becomes null under an invertible linear change of spacetime coordinates.",
+    "scope": "Round embedding still needs a time map.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "OC-04",
+    "status": "CANDIDATE",
+    "source": "UD_Open_Triangle_Cone_v0.1.md",
+    "section": "§4",
+    "result": "Intrinsic midpoint-to-corner time ratio sqrt(3)/2 versus planar 1/2 or equal-height 1.",
+    "scope": "Requires a transport and detector model.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "OC-05",
+    "status": "DERIVED",
+    "source": "UD_Open_Triangle_Cone_v0.1.md",
+    "section": "§4",
+    "result": "A three-step alphabet reaches the center iff 3 divides N.",
+    "scope": "No amplitude cancellation rule assumed.",
+    "physical_promotion": 0
+  },
+  {
+    "id": "OC-06",
+    "status": "NO-GO",
+    "source": "UD_Open_Triangle_Cone_v0.1.md",
+    "section": "§4",
+    "result": "No strict positive onset delay for a nonzero analytic linear component on a fixed finite dwell.",
+    "scope": "Does not exclude thresholds or discrete steps.",
+    "physical_promotion": 0
+  }
+]
