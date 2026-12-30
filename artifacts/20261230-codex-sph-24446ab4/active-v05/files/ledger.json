@@ -1,0 +1,99 @@
+{
+  "version": "0.5",
+  "physical_promotion": 0,
+  "status": "DEVELOPMENT_REVIEW",
+  "parent": "https://github.com/ud-tetra/UD-Physics/blob/af34a5a458072d862bf7832a227e057177066daf/artifacts/20261230-codex-sph-24446ab4/active-v04/files/SPH_Active_Localization_v0.4.md",
+  "claims": [
+    {
+      "id": "SPH05-01",
+      "status": "EXACT",
+      "section": "§3",
+      "claim": "A new finite implementation reproduces the four v0.4 rational witness values.",
+      "dependencies": "v0.4 §4; independent.py"
+    },
+    {
+      "id": "SPH05-02",
+      "status": "EXACT",
+      "section": "§3",
+      "claim": "A verified current gives a variational certificate below −9.007846 native units.",
+      "dependencies": "§2; 700 current steps, independent.json"
+    },
+    {
+      "id": "SPH05-03",
+      "status": "NO-GO",
+      "section": "§4",
+      "claim": "A fourth-power shortcut drops incidence multiplicities. The preliminary stronger constants are withdrawn.",
+      "dependencies": "Four equal entries on one tetrahedron; bounds.py"
+    },
+    {
+      "id": "SPH05-04",
+      "status": "DERIVED",
+      "section": "§4",
+      "claim": "Green variational tests control the magnetic cost against the one-slot interaction form.",
+      "dependencies": "Equations (1)–(3); incidence bound, not statistical fitting"
+    },
+    {
+      "id": "SPH05-05",
+      "status": "DERIVED",
+      "section": "§5",
+      "claim": "Two separately optimized fragments cost more than E₂ + 0.00466 in the limit of complete separation.",
+      "dependencies": "Full finite-cost class; §§2–5"
+    },
+    {
+      "id": "SPH05-06",
+      "status": "DERIVED",
+      "section": "§5",
+      "claim": "At any fixed field the free pair plus field costs more than E₂ + 1/7701.",
+      "dependencies": "§4; product comparison, not the dissociation gap"
+    },
+    {
+      "id": "SPH05-07",
+      "status": "DERIVED",
+      "section": "§6",
+      "claim": "Minimizing sequences are compact in matter and flux after translations and subsequence selection.",
+      "dependencies": "Uniform far bound, positive flux cost and weak splitting"
+    },
+    {
+      "id": "SPH05-08",
+      "status": "DERIVED",
+      "section": "§7",
+      "claim": "The ground-state RMS separation is between 9/28 and 6906 cover hops. Absolute matter has exponential moment at amplitude exponent 0.095.",
+      "dependencies": "Self-contained Green bound; no uniform onset radius"
+    },
+    {
+      "id": "SPH05-09",
+      "status": "EXACT_CONDITIONAL",
+      "section": "§7",
+      "claim": "Under the sharper archived Bloch bound the RMS separation is below 2388 cover hops.",
+      "dependencies": "v0.2 §§4–5,10; v0.3 §§6,8; inherited reciprocal estimate not replayed"
+    },
+    {
+      "id": "SPH05-10",
+      "status": "DERIVED",
+      "section": "§8",
+      "claim": "The stated constrained evolution exists uniquely for all native times and reconstructs Gauss’ law.",
+      "dependencies": "Unit matter norm, finite flux cost, square-summable transverse momentum"
+    },
+    {
+      "id": "SPH05-11",
+      "status": "DERIVED",
+      "section": "§9",
+      "claim": "The full minimizing set is orbitally stable in the path, flux and momentum metric. Arbitrarily distant mass is controlled by energy excess.",
+      "dependencies": "§§5–8; no single-orbit conclusion"
+    },
+    {
+      "id": "SPH05-12",
+      "status": "NUMERICAL",
+      "section": "§10",
+      "claim": "The separate finite-frame evolution test converges; reversed current sign fails. Ninety-six incidence stress cases passed.",
+      "dependencies": "flow_check.json; incidence_check.json; same project"
+    },
+    {
+      "id": "SPH05-13",
+      "status": "OPEN",
+      "section": "§10",
+      "claim": "Certify a specific prepared state below the breakup threshold and improve the radius interval.",
+      "dependencies": "Requires a sufficiently strong lower energy certificate or a direct comparison"
+    }
+  ]
+}

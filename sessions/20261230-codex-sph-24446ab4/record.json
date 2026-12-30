@@ -20,10 +20,12 @@
     "492 source-member digests; original versus publication hashes in index",
     "v0.4 Python 3.12.16 integer witness: PASS (flow conservation and rational bounds)",
     "v0.4 sha256sum -c SHA256SUMS and checks of zip readback: PASS",
-    "Earlier mirror: UD integrity passed, UD-Physics validate and 17 tooling tests passed. Refer to PR for current revision checks."
+    "Earlier mirror: UD integrity passed, UD-Physics validate and 17 tooling tests passed. Refer to PR for current revision checks.",
+    "New graph and exact finite implementation matched four prior fractions, 700-step improved witness; rational bound checks and 96 matrix cases passed.",
+    "Gauss frames tested on one tetrahedron, seed 53034: frame difference <8e−11 over 256 steps; wrong sign rejected. See PR for code checks."
   ],
-  "finding": "DERIVED under v0.4 §2: strict active binding and localized stationary minimizer; unweighted link coercivity excluded. Physical promotion 0.",
-  "next_action": "Independent proof audit of §§5–8; define the Gauss-reduced flow and prove stability in matter/flux variables.",
+  "finding": "DERIVED under SPH v0.5 §§2,8: global flow and set stability. Separation gap >0.00466. Quantitative bounds corrected for incidence multiplicities. Physical promotion 0.",
+  "next_action": "Certify a specified preparation below the fragment threshold. Check §§4–9 externally before integration.",
   "mathematical_profile": {
     "coefficient_domain": "Integer oriented incidence, rational bounds, complex unitary links and Hilbert spaces.",
     "exactness_or_precision_plan": "Prove variational implications; label floating diagnostics separately. Verify manifests separately from claims.",
@@ -35,5 +37,6 @@
     ],
     "clock_metric_units_conventions": "Static Hamiltonian, normalized conjugate pair, counting norm, kappa=1/100 and a=1; no event clock or SI map."
   },
-  "mathematical_receipt": "sessions/20261230-codex-sph-24446ab4/mathematical_receipt.json"
+  "mathematical_receipt": "sessions/20261230-codex-sph-24446ab4/mathematical_receipt.json",
+  "latest_receipt": "sessions/20261230-codex-sph-24446ab4/mathematical_receipt_v05.json"
 }
