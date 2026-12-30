@@ -1,0 +1,89 @@
+{
+  "record_type": "run",
+  "schema_version": 2,
+  "session_id": "20261230-codex-sph-24446ab4",
+  "run_id": "active-v05",
+  "created_at": "2026-12-30T17:20:35.986584+00:00",
+  "evidence": "CONDITIONAL",
+  "summary": "Extends v0.4 §§2–8 at af34a5a458072d862bf7832a227e057177066daf and v0.34 §§1,3,5 at 1069e20238963ff2f54f7f3dfe1f982a304a562d. Full graph flow, analytical proof audit and corrected incidence bounds. Prior arithmetic shortcut withdrawn in §4; no change to v0.4. Known targets and conditional radius in mathematical_receipt.json.",
+  "command": "Run all four scripts per README.md. Exact parent and bound checks, finite controls and separate analytic results. Not external verification.",
+  "inputs": [],
+  "files": [
+    {
+      "path": "files/README.md",
+      "size_bytes": 2164,
+      "sha256": "cb49c4ae792363fea7cb68239d89181158843c8a5f08a9ae3418e45cc41c8133"
+    },
+    {
+      "path": "files/SHA256SUMS",
+      "size_bytes": 1085,
+      "sha256": "aef5142e4c5f07f649810d6ab7d973889e9c7ed289e8c32a8763d545f768cda7"
+    },
+    {
+      "path": "files/SPH_Constrained_Dynamics_v0.5.md",
+      "size_bytes": 37404,
+      "sha256": "33cbcdccab1fecf6a455e58011d4868ebf50d8a94db23a86c00121cc1a8415fc"
+    },
+    {
+      "path": "files/bounds.json",
+      "size_bytes": 1180,
+      "sha256": "fc9bc1fc2c4f285568ef25f6bd71e603998865077969d27eeec07541e2e8d800"
+    },
+    {
+      "path": "files/bounds.py",
+      "size_bytes": 4537,
+      "sha256": "8c48e1b4146399cf02447d06a2cbb4ffd9da20487b3b0c573b555d62202e257e"
+    },
+    {
+      "path": "files/flow_check.json",
+      "size_bytes": 1218,
+      "sha256": "36d84819c37f6c4abf798786524eff765bd29bf680179c9dd599dbe6a7d40d76"
+    },
+    {
+      "path": "files/flow_check.py",
+      "size_bytes": 3806,
+      "sha256": "e31f5dff3c43e2b7485b5845a1cce85b0f1da183f8d43f2573f357dfb2861b0a"
+    },
+    {
+      "path": "files/incidence_check.json",
+      "size_bytes": 284,
+      "sha256": "ad1b2a29f8bd963613b75930185cda3a344207e1fbfc2636a4434b81e3a1d70d"
+    },
+    {
+      "path": "files/incidence_check.py",
+      "size_bytes": 3070,
+      "sha256": "135534919c291c57f9608117cafb03382d79830d625e06bc89039a12eb46378e"
+    },
+    {
+      "path": "files/independent.json",
+      "size_bytes": 1303,
+      "sha256": "6deae6825f0f68c4cc6d479c00ecc9750aad3d2fb98cbf56a41bcb9fbcda401a"
+    },
+    {
+      "path": "files/independent.py",
+      "size_bytes": 4766,
+      "sha256": "d08e3f4501ce2873127ed6a9aeb47d5e24e2c178051fd887176e525a82edf902"
+    },
+    {
+      "path": "files/ledger.json",
+      "size_bytes": 3982,
+      "sha256": "f2e0809dc7e0562f73a26101184d8720c7328fbe6cb210126d9725901ff2061e"
+    },
+    {
+      "path": "files/mathematical_receipt.json",
+      "size_bytes": 15242,
+      "sha256": "7f25ddfff7e9b24d4e4a53b5612639421e8ab28d3721470160673e39022dbd6a"
+    },
+    {
+      "path": "files/parent-rationals.json",
+      "size_bytes": 1924,
+      "sha256": "eb5a5ea4e9ff19d865a440e42abb4b802d36c25f976eec4a8ed909531e079553"
+    }
+  ],
+  "source": {
+    "revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "dirty": true,
+    "publication_ledger": "files/README.md"
+  },
+  "physical_promotion": 0
+}

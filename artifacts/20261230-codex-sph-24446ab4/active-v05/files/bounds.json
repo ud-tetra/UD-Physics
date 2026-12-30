@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "type_matrix": [
+    [
+      0,
+      8,
+      6,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      2,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      0
+    ]
+  ],
+  "absolute_hopping_weights": [
+    100,
+    52,
+    45,
+    26,
+    15
+  ],
+  "star_lower": [
+    "1/12",
+    "35/233",
+    "35/177",
+    "12/49",
+    "5/16"
+  ],
+  "vertex_factor_upper": "26415/272",
+  "triangle_factor_upper": "283/9",
+  "energy_upper": "-4503923/500000",
+  "margin": "83823/500000",
+  "separation_gap_lower": "233/50000",
+  "fixed_field_loss_lower": "1/7701",
+  "radius_windows": [
+    {
+      "half_hop_RMS_cap": 3453,
+      "half_hop_tail_start": 6810,
+      "green_linear": "109/250",
+      "green_constant": "81/2",
+      "regular_bound": 40.46875
+    },
+    {
+      "half_hop_RMS_cap": 1194,
+      "half_hop_tail_start": 2290,
+      "green_linear": "14321/100000",
+      "green_constant": "1221/100",
+      "regular_bound": 12.205674656854116
+    }
+  ],
+  "second_window": "conditional on the cited sharper Bloch diagonal"
+}

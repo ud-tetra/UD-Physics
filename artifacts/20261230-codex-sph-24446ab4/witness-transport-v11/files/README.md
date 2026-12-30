@@ -1,0 +1,9 @@
+# SPH v0.34 rebuilt kit v0.1 · transport correction 1.1
+
+The site archive exceeded its host's size limit. Use this wrapper in place of the first planned direct-host downloader. The source build, all 51 scientific file digests, original SHA256SUMS and 36 response arrays are unchanged. The 36 reconstructed arrays are not the original v0.34 witnesses.
+
+1. Extract SPH_v034_Rebuild_Kit_v0.1_transport_1.1.zip into an empty directory. From a full repository checkout the archive is already present. Open a shell in the extraction directory, which contains SHA256SUMS.
+2. Run python3 fetch_witnesses.py with network access. It verifies size and SHA-256 on every received file and never overwrites an existing one. Alternatively copy the [pinned witnesses directory](https://github.com/ud-tetra/UD/tree/0fd3e4b99f6945c77e7dc88de9d454a14d2c23b6/captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses) into that directory from the UD repository. The same directory can be used with the original v0.1 wrapper instead of its old preliminary downloader.
+3. Run sha256sum -c SHA256SUMS. Expect 51 successes. Read the original README.md there for the calculation instructions. The original numerical proof qualifications still apply. Physical promotion = 0.
+
+The purpose of this amendment is byte transport. See [UD capture](https://github.com/ud-tetra/UD/tree/0fd3e4b99f6945c77e7dc88de9d454a14d2c23b6/captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906) for the offline data, [previous inventory](https://github.com/ud-tetra/UD-Physics/tree/f1d69bf8a70c1c53d7646507486cd22ec0c56d08/artifacts/20261230-codex-sph-24446ab4/milestones-v1/files) for the initial package. The supplied URL in each witness-index row is pinned to 0fd3e4b99f6945c77e7dc88de9d454a14d2c23b6. The small archive excludes the 36 external files, 192,767,695 bytes in total.
