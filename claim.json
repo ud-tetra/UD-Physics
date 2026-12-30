@@ -1,0 +1,15 @@
+{
+  "record_type": "claim",
+  "schema_version": 1,
+  "task": "sph-active-threshold-dec30",
+  "session": "20261230-codex-sph-24446ab4",
+  "created_at": "2026-12-30T15:55:27.404571+00:00",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "owned_paths": [
+    "tasks/sph-active-threshold-dec30.json",
+    "sessions/20261230-codex-sph-24446ab4/",
+    "artifacts/20261230-codex-sph-24446ab4/"
+  ],
+  "protocol_version": 2,
+  "status": "held"
+}
