@@ -1,0 +1,276 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "UD-CC11-OC01",
+  "session_id": "20261230-codex-cc11-28d9",
+  "candidate_id": null,
+  "question": "Can state determine branch selection, conserve stock over a finite surgery and predict frequencies? What does the three-panel sketch represent?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "NO-GO",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "C",
+      "symbol": "u",
+      "object_type": "active chain",
+      "definition": "CC10 flipped real oriented chains",
+      "domain": "2644-dimensional real space",
+      "codomain": "same",
+      "coefficient_domain": "real; integer incidences",
+      "units": "stock amplitudes",
+      "basis_orientation": "ascending simplices, B-Bᵀ",
+      "metric_measure": "signed incidence, unit simplex weights",
+      "origin": "imported",
+      "exact_expression": "CC10 flipped real oriented chains",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "C10"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "signed incidence, unit simplex weights"
+    },
+    {
+      "object_id": "K",
+      "symbol": "(H,K)",
+      "object_type": "comparison",
+      "definition": "squared chords and predicted endpoint velocity differences",
+      "domain": "eligible maps and states",
+      "codomain": "two nonnegative reals",
+      "coefficient_domain": "real; integer incidences",
+      "units": "stock; stock/time²",
+      "basis_orientation": "ascending simplices, B-Bᵀ",
+      "metric_measure": "unit simplex union, lexicographic order",
+      "origin": "assumed",
+      "exact_expression": "squared chords and predicted endpoint velocity differences",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "C10",
+        "CC11"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "unit simplex union, lexicographic order"
+    },
+    {
+      "object_id": "W",
+      "symbol": "W",
+      "object_type": "probability",
+      "definition": "two cones per orbit on the coefficient sphere",
+      "domain": "three positive slopes",
+      "codomain": "simplex of masses",
+      "coefficient_domain": "real; integer incidences",
+      "units": "dimensionless",
+      "basis_orientation": "ascending simplices, B-Bᵀ",
+      "metric_measure": "unit sphere area / 4pi",
+      "origin": "derived",
+      "exact_expression": "two cones per orbit on the coefficient sphere",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "CC11"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "unit sphere area / 4pi"
+    },
+    {
+      "object_id": "F",
+      "symbol": "PABC",
+      "object_type": "open surface",
+      "definition": "three joined equilateral panels excluding base",
+      "domain": "side a positive",
+      "codomain": "oriented two-chain",
+      "coefficient_domain": "real; integer incidences",
+      "units": "native length",
+      "basis_orientation": "PAB+PBC+PCA",
+      "metric_measure": "Euclidean surface length",
+      "origin": "assumed",
+      "exact_expression": "three joined equilateral panels excluding base",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "OC"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "Euclidean surface length"
+    },
+    {
+      "object_id": "N",
+      "symbol": "ds²",
+      "object_type": "comparison",
+      "definition": "planar restriction of Minkowski quadratic form",
+      "domain": "(ct,x,y)",
+      "codomain": "reals",
+      "coefficient_domain": "real; integer incidences",
+      "units": "length²",
+      "basis_orientation": "ct,x,y",
+      "metric_measure": "diag(-1,1,1)",
+      "origin": "imported",
+      "exact_expression": "planar restriction of Minkowski quadratic form",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "Tong"
+      ],
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "diag(-1,1,1)"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "C10",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD/blob/40e41a51392cd522fc0364a2e672610aa60e24c8/captures/2026-12-30T155527Z-codex-24446ab4-f33b-4f4e-ab1e-dc20af764b58/UD_Cosmological_Closure_v0.10.md",
+      "version_or_commit": "40e41a51392cd522fc0364a2e672610aa60e24c8",
+      "section_or_object_id": "§§1–6 and 7.3",
+      "source_status": "draft"
+    },
+    {
+      "source_id": "CC11",
+      "url_or_repo_path": "UD_Cosmological_Closure_v0.11.md",
+      "version_or_commit": "0.11",
+      "section_or_object_id": "§§1–6",
+      "source_status": "development"
+    },
+    {
+      "source_id": "OC",
+      "url_or_repo_path": "UD_Open_Triangle_Cone_v0.1.md",
+      "version_or_commit": "0.1",
+      "section_or_object_id": "§§1–4; new geometric idealization of the three-color sketch",
+      "source_status": "development"
+    },
+    {
+      "source_id": "Tong",
+      "url_or_repo_path": "https://davidtong.org/teaching/general-relativity/grhtml/S1",
+      "version_or_commit": "consulted 2026-12-30",
+      "section_or_object_id": "§1.2.1",
+      "source_status": "comparison"
+    }
+  ],
+  "assumptions": [
+    "CC10 pair orientation, fixed rules separated from optional sign choice",
+    "Skew controlled join and free timer",
+    "Sphere and equal-magnitude comparison in private directions only",
+    "Equilateral triangle, explicit seam joins, no time calibration"
+  ],
+  "technique_plan": [
+    {
+      "technique": "Enumerate integer incidences and rational guard jets",
+      "applicability": "applied",
+      "purpose_or_na_reason": "Test the linked claims in ledger.json"
+    },
+    {
+      "technique": "Control by skew rotations with smooth endpoint cutoff",
+      "applicability": "applied",
+      "purpose_or_na_reason": "Test the linked claims in ledger.json"
+    },
+    {
+      "technique": "Integrate projected solid angles",
+      "applicability": "applied",
+      "purpose_or_na_reason": "Test the linked claims in ledger.json"
+    },
+    {
+      "technique": "Simplicial boundary and Euclidean development",
+      "applicability": "applied",
+      "purpose_or_na_reason": "Test the linked claims in ledger.json"
+    },
+    {
+      "technique": "Count three-direction steps modulo 3",
+      "applicability": "applied",
+      "purpose_or_na_reason": "Test the linked claims in ledger.json"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "18*6*6; 6*4+2*4; 4*4; 3*(pi/3)",
+    "reduced_expression": "648;32;16;pi",
+    "factor_origins": [
+      "neighbors and two labels",
+      "contacts and sign pairs",
+      "two classes",
+      "three equilateral angles"
+    ],
+    "factorization": "648=2^3*3^4;32=2^5;16=2^4",
+    "divisibility_gcd_lcm": "3|N iff the origin is reachable with equal counts (OC §4)."
+  },
+  "clock_receipt": {
+    "clock_type": "CC11 native generator time; OC §4 discrete count in a separate branch",
+    "modulus": 3,
+    "residue_convention": "0,1,2 (OC step branch only)",
+    "update_rule": "one of 3 planar steps per event",
+    "initial_phase": 0,
+    "coupling": "integer vector sum",
+    "period_claim": "reachability, not a recurrence of all states",
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "active chains and union; separate panel surface",
+    "generator_or_update": "B-Bᵀ; finite skew pulses or radial fixed-speed candidate",
+    "initial_boundary_conditions": "CC11 §§1,3–5; OC §4 apex and open rim",
+    "conservation_and_sources": "skewness preserves total stock; timer and kick imposed",
+    "projection_and_kernel": "edge projection discards all other grades; OC times at three corners and midpoints",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "exploratory",
+    "known_targets": [
+      "CC10 contacts, prior audit; drawing"
+    ],
+    "fitted_parameters_or_formula_choices": [
+      "lexicographic order, odd subspace, controller profiles and timing; no fitted measurements"
+    ],
+    "search_domain_and_budget": "16 laws; eight integer perturbations, one analytic family; see protocol.md",
+    "selection_criterion": "No outcome defines calibration",
+    "baseline": "uniform labels, fixed sign, equal-magnitude perturbations; planar vs surface distances"
+  },
+  "calculation_steps": [
+    "CC11 §§1–2 choice",
+    "§3 skew join",
+    "§§4–5 cone integrals and counterexample",
+    "OC §§1–4 geometry and propagation"
+  ],
+  "result": {
+    "exact_expression": "H_D−H_G=18−6e²; cos(fold)=-1/3; bend half angle pi/6",
+    "approximation": "identity pair masses 0.358082,0.547368,0.094551",
+    "units": "unscaled",
+    "precision_and_error": "see CC11 §§3–4 and results.json",
+    "scope": "defined charts, chosen controls, ideal panels",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "constructor verification",
+      "command_or_proof_path": "replay_cc11.py",
+      "source_revision": "CC11/OC01; see SHA256SUMS",
+      "actual_result": "PASS",
+      "review_relationship": "constructor"
+    },
+    {
+      "method": "constructor verification",
+      "command_or_proof_path": "check_cone.py",
+      "source_revision": "CC11/OC01; see SHA256SUMS",
+      "actual_result": "PASS",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "Identity of displacement and mode fails above sqrt(3)",
+    "Rigid faces fail null test",
+    "First implementation of spherical denominator failed normalization and was corrected"
+  ],
+  "limitations": [
+    "No endogenous distribution, calibrated clock or bridge"
+  ],
+  "changed_dependencies": [],
+  "artifact_manifest_refs": [
+    "SHA256SUMS",
+    "ledger.json"
+  ],
+  "next_discriminant": "Predict arrival ratios from a discrete carrier update before fitting times."
+}

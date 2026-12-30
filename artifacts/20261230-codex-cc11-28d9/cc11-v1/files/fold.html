@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One opening, two cones · Unified Dynamics</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f8f4;color:#112f3d;font:17px/1.5 system-ui,sans-serif}
+main,header div{width:min(1160px,94%);margin:auto}header{background:#0c2936;color:white}header div{display:flex;justify-content:space-between;padding:16px 0;gap:16px;flex-wrap:wrap}
+a{color:#066864;text-underline-offset:4px}header a{color:inherit}h1,h2,.big,header strong{font-family:Georgia,serif;font-weight:400;line-height:1.1}
+h1{font-size:clamp(2.2rem,5vw,3.7rem);margin:12px 0 16px;letter-spacing:-.03em}h2{font-size:1.65rem;margin:12px 0}main{padding:30px 0 44px}
+.eyebrow{letter-spacing:.125em;text-transform:uppercase;font-size:.78rem;font-weight:700;color:#13635e}
+.lead{max-width:800px;margin:0 0 26px;color:#3f5762}.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:18px}.pane{background:white;border:1px solid #cedbd8;border-radius:16px;padding:clamp(14px,2.3vw,28px);min-width:0}
+.buttons,.line{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}.buttons{justify-content:flex-start}
+button{color:#153749;background:#fff;border:1px solid #b4c9c8;font:inherit;font-size:.9rem;font-weight:550;border-radius:32px;padding:10px 15px;cursor:pointer}button[aria-pressed=true]{color:white;background:#135b5b;border-color:#135b5b}
+button:focus-visible,input:focus-visible{outline:3px solid #ad5600;outline-offset:4px}button:hover{border-color:#135b5b}
+svg{display:block;width:100%;overflow:visible}#stage{margin:4px auto;max-height:428px}#slice{max-height:245px;margin:8px 0}
+input{width:100%;accent-color:#11635d;margin:16px 0;cursor:pointer}
+.hint,footer{font-size:.91rem;color:#405c67}p{margin:.6em 0}.big{font-size:2rem}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0} .values div{background:#f0f6f4;padding:14px;border-radius:9px}
+footer{padding-top:20px}.rule{border-top:1px solid #dbe4df;padding-top:12px}#caption{min-height:3em}
+@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding-top:20px}button{font-size:.84rem;padding:9px 11px}.hint{font-size:.9rem}}
+</style></head><body>
+<header><div><strong>Unified Dynamics</strong><a href="https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/transition/index.html">Read the geometric proof</a></div></header>
+<main><div class="eyebrow">Open triangle · Geometry study 01</div>
+<h1>One opening, two cones</h1>
+<p class="lead">Follow the three tips into one apex. Keep the faces flat for a tetrahedral shell, or let them bend to make a circular cone. The blank triangle starts as a rim, with no panel across it.</p>
+<div class="grid">
+<section class="pane"><div class="buttons" aria-label="View">
+<button id="flat" aria-pressed="true">Flat net</button><button id="fold" aria-pressed="false">Fold up</button><button id="round" aria-pressed="false">Bend to round</button></div>
+<svg id="stage" role="img" viewBox="0 0 560 370" aria-label="Three colored panels around an open triangular rim"></svg>
+<div id="rigid"><div class="line"><label for="angle">Hinge rotation</label><output id="degrees" for="angle">0°</output></div><input id="angle" type="range" min="0" max="1000" value="0"></div>
+<div id="flex" hidden><div class="line"><span>Half-angle</span><span class="big">30°</span></div></div>
+<p id="caption" class="hint" aria-live="polite"></p>
+</section>
+<section class="pane"><div class="eyebrow">Looking along the axis</div><h2 id="stype">Slice after folding</h2>
+<svg id="slice" role="img" viewBox="0 0 340 236" aria-label="Triangle within a circular comparison front"></svg>
+<div class="values"><div><span class="hint" id="lm">Mid-edge radius</span><br><span class="big" id="mv">½</span></div><div><span class="hint" id="lv">Corner radius</span><br><span class="big" id="vv">1</span></div></div>
+<p id="comparison"></p><p class="rule hint">Radii use the largest radius in each section as 1. The dotted circle represents an isotropic signal at a single time. This comparison assumes an axial clock.</p></section></div>
+<footer>Illustrative model · Equal side lengths · Physical Promotion = 0 · <a href="https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/transition/index.html">Formulas and arrival tests</a> · <a href="https://tetrahedral-packet-complexes.ben-w-mayes.chatgpt.site/releases/ud-research-20261230/index.html">Research archive</a></footer>
+</main><script>
+'use strict';
+const el=id=>document.getElementById(id), pi=Math.PI, max=Math.acos(-1/3), r=1/(2*Math.sqrt(3)), b=3*r;
+const colors=['#c04e3d','#2377ad','#168469'], dirs=[-pi/2,pi/6,5*pi/6];
+const pt=(a,d,z)=>[Math.cos(a)*d,Math.sin(a)*d,z], xy=(p)=>p.map(v=>v.toFixed(3)).join(',');
+const poly=(v,c,t=.37)=>'<polygon points="'+v.map(xy).join(' ')+'" stroke="'+c+'" fill="'+c+'" fill-opacity="'+t+'" stroke-linejoin="round" stroke-width="2.1"/>';
+const line=(p,q,c,w=2,ds='')=>'<line x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+ds+'"/>';
+const dot=(p,c,d=5)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+d+'" fill="'+c+'" stroke="white" stroke-width="1.3"/>';
+const label=(p,s)=>'<text x="'+p[0]+'" y="'+p[1]+'" text-anchor="middle" fill="#0e3443" stroke="white" stroke-width="4" paint-order="stroke" font-family="system-ui,sans-serif" font-size="16">'+s+'</text>';
+let flexible=false,anim;
+function draw(){
+ const w=+el('angle').value/1000,a=w*max, complete=w===1;
+ const view=flexible?1.18:w*1.18, turn=flexible ? .36 : w*.36;
+ const proj=([x,y,z])=>[x*Math.cos(turn)-y*Math.sin(turn),(x*Math.sin(turn)+y*Math.cos(turn))*Math.cos(view)-z*Math.sin(view)];
+ const panels=[],rim=[],tips=[],circle=[],base=[0,0,0],apex=[0,0,flexible?b:b*Math.sin(a)];
+ dirs.forEach((u,i)=>{
+  if(flexible){
+   const curve=[],arc=[];
+   for(let j=0;j<=40;j++){
+    const d=pi/3*(j/20-1),s=b/Math.cos(d/2);
+    curve.push(pt(u+d,.5*s,b*(1-s)));arc.push(pt(u+d,.32,b*.36));
+   }
+   panels.push({v:[apex,...curve],i});rim.push(curve);circle.push(arc);
+  }else{
+   const p=pt(u-pi/3,2*r,0),q=pt(u+pi/3,2*r,0),tip=pt(u,r+b*Math.cos(a),b*Math.sin(a));
+   panels.push({v:[tip,p,q],i});tips.push(tip);rim.push([p,q]);
+  }
+ });
+ const verts=panels.flatMap(e=>e.v).map(proj);
+ const xs=verts.map(q=>q[0]),ys=verts.map(q=>q[1]);
+ const dims=l=>[Math.max(...l)-Math.min(...l),(Math.max(...l)+Math.min(...l))/2];
+ const [dx,cx]=dims(xs),[dy,cy]=dims(ys),scale=Math.min(475/dx,280/dy);
+ const tr=p=>{const [x,y]=proj(p);return [280+(x-cx)*scale,184+(y-cy)*scale]};
+ let html='';
+ const chain=(arr,c,width,ds='')=>'<polyline points="'+arr.map(tr).map(xy).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="'+width+'" stroke-dasharray="'+ds+'"/>';
+ for(const p of panels)html+=poly(p.v.map(tr),colors[p.i],.33);
+ for(const edge of rim)html+=chain(edge,'#17374a',2.8);
+ for(const arc of circle)html+=chain(arc,'#0f3439',2.1,'4 3');
+ for(const q of rim)html+=dot(tr(q[0]),'#133443');
+ if(!flexible&&!complete)tips.forEach((q,i)=>{html+=dot(tr(q),colors[i],6)});
+ if(!flexible&&w<.18)html+=label([280,tr(base)[1]+5],'Open');
+ if(flexible||complete){
+  const p=tr(apex);html+=dot(p,'#143b48',6.3)+label([p[0],p[1]-14],'Apex');
+ }
+ el('stage').innerHTML=html;
+ el('stage').setAttribute('aria-label',flexible?'Bent conical sheet, wavy rim and dashed circular section':'Rigid panels rotated '+(a*180/pi).toFixed(1)+' degrees, center open');
+ el('degrees').textContent=(a*180/pi).toFixed(2)+'°';
+ el('angle').setAttribute('aria-valuetext',el('degrees').textContent);
+ el('rigid').hidden=flexible;el('flex').hidden=!flexible;
+ el('flat').setAttribute('aria-pressed',String(!flexible&&w===0));
+ el('fold').setAttribute('aria-pressed',String(!flexible&&w>0));
+ el('round').setAttribute('aria-pressed',String(flexible));
+ el('caption').textContent=flexible?'The panels bend without stretching. The dashed section is circular, but the three original straight edges now form a wavy rim.':complete?'The three tips meet. Join the side seams to transmit a signal between panels. The dark rim stays open.':w===0?'Three free tips surround the opening. Drag the slider or choose Fold up to rotate each panel about a rim edge.':'The camera tilts as the panels rotate. Their three rim edges stay fixed in space throughout the fold.';
+ drawSlice();
+}
+function drawSlice(){
+ const ctr=[170,116],pt2=(u,f=1)=>[170+96*f*Math.cos(u),116+96*f*Math.sin(u)];
+ let g='<circle cx="170" cy="116" r="96" fill="#f3f7f5" stroke="#516a74" stroke-width="2.5" stroke-dasharray="3 5"/>';
+ for(const [i,u] of dirs.entries()){
+  const p=pt2(u-pi/3),q=pt2(u+pi/3);
+  if(!flexible)g+=line(p,q,colors[i],4);
+  else g+='<path d="M'+xy(p)+'A96 96 0 0 1 '+xy(q)+'" fill="none" stroke="'+colors[i]+'" opacity=".85" stroke-width="4"/>';
+ }
+ const c='#153649';
+ g+=line(ctr,pt2(-pi/2,flexible?1:.5),c,2)+line(ctr,pt2(pi/6),c,2);
+ g+=dot(ctr,c,4)+dot(pt2(-pi/2,flexible?1:.5),c,4)+dot(pt2(pi/6),c,4);
+ g+=label([151,flexible?70:97],flexible?'1':'½')+label([218,131],'1');
+ el('slice').innerHTML=g;
+ el('slice').setAttribute('aria-label',flexible?'The three sectors form a circle. All radii are equal.':'The mid-edge radius of the triangle is half the corner radius.');
+ el('stype').textContent=flexible?'Inside the wavy rim':'Slice after folding';
+ el('mv').textContent=flexible?'1':'½';el('lm').textContent=flexible?'Panel middle':'Mid-edge radius';el('lv').textContent=flexible?'Panel seam':'Corner radius';
+ el('comparison').textContent=flexible?'All radial directions reach the same radius. An appropriate time scale maps this surface to a portion of a future light cone.':'Align the circular front with the three corners. A straight edge cuts inside it, so only three rays lie on the circular cone.';
+}
+el('angle').oninput=()=>{cancelAnimationFrame(anim);flexible=false;draw()};
+el('round').onclick=()=>{cancelAnimationFrame(anim);flexible=true;draw()};
+el('flat').onclick=()=>{cancelAnimationFrame(anim);flexible=false;el('angle').value=0;draw()};
+el('fold').onclick=()=>{
+ cancelAnimationFrame(anim);const from=flexible||+el('angle').value===1000?0:+el('angle').value;
+ flexible=false;
+ const start=performance.now(),reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function frame(now){const t=reduce?1:Math.min(1,Math.max(0,(now-start)/1700));el('angle').value=Math.round(from+(1000-from)*(1-Math.cos(pi*t))/2);draw();if(t<1)anim=requestAnimationFrame(frame)}
+ anim=requestAnimationFrame(frame);
+};
+draw();
+</script></body></html>
