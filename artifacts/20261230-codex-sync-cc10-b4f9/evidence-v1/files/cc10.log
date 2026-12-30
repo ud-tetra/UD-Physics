@@ -1,0 +1,15 @@
+PASS SHA256SUMS 46
+PASS parent.sha256 23
+PASS protocol.sha256 1
+PASS extra.sha256 1
+PASS patch02.sha256 3
+PASS recomputed patch02
+PASS recomputed currents
+PASS recomputed guards
+PASS recomputed branches
+PASS recomputed contact
+PASS recomputed race
+PASS recomputed paths
+PASS recomputed check
+PASS recomputed junction
+PASS constructor replay. Physical Promotion = 0.

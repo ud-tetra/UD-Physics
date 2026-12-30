@@ -1,0 +1,74 @@
+{
+  "compatible_controls": 8,
+  "ambiguous_controls": 2,
+  "brackets": 48,
+  "center_gaps": [
+    "9/551",
+    "3/238"
+  ],
+  "normalized_error_strictly_below": "50331529/7985954816",
+  "elapsed_error_strictly_below": "50331529/8574853690513424384",
+  "fixed_laws": 16,
+  "equal_covariance_rates": [
+    "181/3",
+    "179/3"
+  ],
+  "incoming": [
+    15,
+    60,
+    -50,
+    -1488,
+    1784,
+    42048,
+    -60640
+  ],
+  "edge_derivatives_by_z": {
+    "1": [
+      15,
+      62,
+      -42,
+      -1576,
+      1448,
+      45344,
+      -48032
+    ],
+    "-1": [
+      15,
+      58,
+      -58,
+      -1400,
+      2152,
+      38752,
+      -74400
+    ],
+    "0": [
+      15,
+      60,
+      -50,
+      -1488,
+      1848,
+      42048,
+      -64224
+    ]
+  },
+  "linear_mixer_jumps": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -160,
+    11072
+  ],
+  "swapped_labels_jumps": [
+    0,
+    0,
+    0,
+    0,
+    128,
+    160,
+    -24000
+  ],
+  "scope": "Finite arithmetic, CC10-contact only. Four-state mixer is an inverse design.",
+  "physical_promotion": 0
+}

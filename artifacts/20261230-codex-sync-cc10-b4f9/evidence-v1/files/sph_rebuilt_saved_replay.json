@@ -1,0 +1,470 @@
+[
+  {
+    "momentum": [
+      0,
+      0,
+      0
+    ],
+    "dimension": 49,
+    "bits": 16,
+    "response_residual": 0.0002108240726201365,
+    "factor_residual": 5.96457883610855e-17,
+    "basis_residual": 3.4459491339993465e-13,
+    "gram_residual": 2.876242505436123e-13
+  },
+  {
+    "momentum": [
+      0,
+      0,
+      1
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0006358797940135669,
+    "factor_residual": 4.4046492700485676e-17,
+    "basis_residual": 4.856703836433968e-13,
+    "gram_residual": 3.9245515816659915e-13
+  },
+  {
+    "momentum": [
+      0,
+      0,
+      2
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00030136186569989614,
+    "factor_residual": 4.7989620955684087e-17,
+    "basis_residual": 3.314512409159136e-13,
+    "gram_residual": 2.821935146610644e-13
+  },
+  {
+    "momentum": [
+      0,
+      1,
+      0
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0006662685987331305,
+    "factor_residual": 4.445597641119497e-17,
+    "basis_residual": 4.963638160851638e-13,
+    "gram_residual": 4.0366158333726085e-13
+  },
+  {
+    "momentum": [
+      0,
+      1,
+      1
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003880311921182768,
+    "factor_residual": 5.396544410711314e-17,
+    "basis_residual": 4.971768613738704e-13,
+    "gram_residual": 3.96844299337585e-13
+  },
+  {
+    "momentum": [
+      0,
+      1,
+      2
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00038529817129036054,
+    "factor_residual": 5.1774805047881033e-17,
+    "basis_residual": 4.785493456575618e-13,
+    "gram_residual": 3.957212697371062e-13
+  },
+  {
+    "momentum": [
+      0,
+      1,
+      3
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0006251123454018332,
+    "factor_residual": 4.97140075816415e-17,
+    "basis_residual": 4.935076092972775e-13,
+    "gram_residual": 3.9219186309002457e-13
+  },
+  {
+    "momentum": [
+      0,
+      2,
+      0
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003235215289445846,
+    "factor_residual": 4.170662659770221e-17,
+    "basis_residual": 3.4165211900958944e-13,
+    "gram_residual": 2.861488497024509e-13
+  },
+  {
+    "momentum": [
+      0,
+      2,
+      1
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00037697156101770623,
+    "factor_residual": 4.991665980345273e-17,
+    "basis_residual": 4.87745020954279e-13,
+    "gram_residual": 3.9406711270340283e-13
+  },
+  {
+    "momentum": [
+      0,
+      2,
+      2
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003332321174499418,
+    "factor_residual": 4.7340403937543376e-17,
+    "basis_residual": 3.4518046167849885e-13,
+    "gram_residual": 2.794306434286824e-13
+  },
+  {
+    "momentum": [
+      1,
+      0,
+      0
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0006656066486916898,
+    "factor_residual": 4.5040410207659314e-17,
+    "basis_residual": 4.873308000549698e-13,
+    "gram_residual": 3.9855585551880576e-13
+  },
+  {
+    "momentum": [
+      1,
+      0,
+      1
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00037549568239354515,
+    "factor_residual": 4.701122466088774e-17,
+    "basis_residual": 4.873308000549698e-13,
+    "gram_residual": 3.9378249314993594e-13
+  },
+  {
+    "momentum": [
+      1,
+      0,
+      2
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0004097201595392454,
+    "factor_residual": 4.463924860718718e-17,
+    "basis_residual": 4.963638160851638e-13,
+    "gram_residual": 4.0135654485094947e-13
+  },
+  {
+    "momentum": [
+      1,
+      0,
+      3
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0006276904614479125,
+    "factor_residual": 4.692481933120483e-17,
+    "basis_residual": 4.889855783314162e-13,
+    "gram_residual": 3.963403840421886e-13
+  },
+  {
+    "momentum": [
+      1,
+      1,
+      0
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00035410590999301433,
+    "factor_residual": 4.494742236969363e-17,
+    "basis_residual": 4.967705050645615e-13,
+    "gram_residual": 3.9455259414245994e-13
+  },
+  {
+    "momentum": [
+      1,
+      1,
+      1
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003244487124877619,
+    "factor_residual": 5.190003905929936e-17,
+    "basis_residual": 4.865013002195067e-13,
+    "gram_residual": 4.046481960625916e-13
+  },
+  {
+    "momentum": [
+      1,
+      1,
+      2
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00035964318789493115,
+    "factor_residual": 5.062026668241088e-17,
+    "basis_residual": 4.810746895546673e-13,
+    "gram_residual": 3.9677250182390105e-13
+  },
+  {
+    "momentum": [
+      1,
+      1,
+      3
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00048068596908775536,
+    "factor_residual": 4.366897408273008e-17,
+    "basis_residual": 4.873308000549698e-13,
+    "gram_residual": 3.9602987531614244e-13
+  },
+  {
+    "momentum": [
+      1,
+      2,
+      0
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00034207979952544917,
+    "factor_residual": 4.6468371171351933e-17,
+    "basis_residual": 4.992036812794338e-13,
+    "gram_residual": 3.922777624716492e-13
+  },
+  {
+    "momentum": [
+      1,
+      2,
+      1
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003610566795371458,
+    "factor_residual": 4.933980728999339e-17,
+    "basis_residual": 4.902229963664791e-13,
+    "gram_residual": 3.842990853872757e-13
+  },
+  {
+    "momentum": [
+      1,
+      2,
+      2
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00037658281165573165,
+    "factor_residual": 4.063361517788247e-17,
+    "basis_residual": 4.889855783314162e-13,
+    "gram_residual": 3.9616392268728166e-13
+  },
+  {
+    "momentum": [
+      1,
+      2,
+      3
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003432902388373565,
+    "factor_residual": 4.419527072736707e-17,
+    "basis_residual": 4.873308000549698e-13,
+    "gram_residual": 3.9295860351841735e-13
+  },
+  {
+    "momentum": [
+      1,
+      3,
+      0
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0006340050492707551,
+    "factor_residual": 4.868551338968999e-17,
+    "basis_residual": 4.873308000549698e-13,
+    "gram_residual": 4.0016786447448156e-13
+  },
+  {
+    "momentum": [
+      1,
+      3,
+      1
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00046571218940867816,
+    "factor_residual": 4.804378385683501e-17,
+    "basis_residual": 4.881588903719395e-13,
+    "gram_residual": 3.978490594786467e-13
+  },
+  {
+    "momentum": [
+      1,
+      3,
+      2
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00036523820099864453,
+    "factor_residual": 4.548336005569981e-17,
+    "basis_residual": 4.814942925036523e-13,
+    "gram_residual": 3.896368301116183e-13
+  },
+  {
+    "momentum": [
+      1,
+      3,
+      3
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0004785760438264763,
+    "factor_residual": 4.251898021072978e-17,
+    "basis_residual": 4.930982292108147e-13,
+    "gram_residual": 3.844582599642689e-13
+  },
+  {
+    "momentum": [
+      2,
+      0,
+      0
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00033677577805844237,
+    "factor_residual": 5.173429192801684e-17,
+    "basis_residual": 3.320599673073708e-13,
+    "gram_residual": 2.872715232378294e-13
+  },
+  {
+    "momentum": [
+      2,
+      0,
+      1
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00036151281723362466,
+    "factor_residual": 5.0035165167228993e-17,
+    "basis_residual": 4.844213364395759e-13,
+    "gram_residual": 3.9455549541538984e-13
+  },
+  {
+    "momentum": [
+      2,
+      0,
+      2
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003147610320108574,
+    "factor_residual": 4.383219960303521e-17,
+    "basis_residual": 3.457650183405701e-13,
+    "gram_residual": 2.832850739690604e-13
+  },
+  {
+    "momentum": [
+      2,
+      1,
+      0
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00035967715655624337,
+    "factor_residual": 5.205931288234746e-17,
+    "basis_residual": 4.955494368392322e-13,
+    "gram_residual": 3.9616837966538977e-13
+  },
+  {
+    "momentum": [
+      2,
+      1,
+      1
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00034846357926687413,
+    "factor_residual": 4.6404466332961454e-17,
+    "basis_residual": 4.772816630448535e-13,
+    "gram_residual": 3.972400651662556e-13
+  },
+  {
+    "momentum": [
+      2,
+      1,
+      2
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003498414379483719,
+    "factor_residual": 4.625395441652054e-17,
+    "basis_residual": 4.848380430425999e-13,
+    "gram_residual": 3.8843351863524535e-13
+  },
+  {
+    "momentum": [
+      2,
+      1,
+      3
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003408387862326007,
+    "factor_residual": 4.8221906680966366e-17,
+    "basis_residual": 4.852543918037746e-13,
+    "gram_residual": 3.930666108682839e-13
+  },
+  {
+    "momentum": [
+      2,
+      2,
+      0
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003077306565835168,
+    "factor_residual": 4.3499600245549125e-17,
+    "basis_residual": 3.3748910047500876e-13,
+    "gram_residual": 2.846923893071694e-13
+  },
+  {
+    "momentum": [
+      2,
+      2,
+      1
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.0003404650366467563,
+    "factor_residual": 5.303294686769703e-17,
+    "basis_residual": 4.959567936173001e-13,
+    "gram_residual": 3.867109706916894e-13
+  },
+  {
+    "momentum": [
+      2,
+      2,
+      2
+    ],
+    "dimension": 48,
+    "bits": 16,
+    "response_residual": 0.00023777448517627131,
+    "factor_residual": 4.6837095158559106e-17,
+    "basis_residual": 3.480934286106927e-13,
+    "gram_residual": 2.7438488394506044e-13
+  }
+]

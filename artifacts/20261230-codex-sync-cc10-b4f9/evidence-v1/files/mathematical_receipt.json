@@ -1,0 +1,274 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "UD-CC10-DA-1",
+  "session_id": "20261230-codex-sync-cc10-b4f9",
+  "candidate_id": null,
+  "question": "Do the December archives include the missing witnesses, and can CC10 identify or select signs and weights? Can autonomous reweighting remove the scalar junction?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL",
+    "NUMERICAL",
+    "FIT",
+    "NO-GO",
+    "OPEN"
+  ],
+  "objects": [
+    {
+      "object_id": "O1",
+      "symbol": "S",
+      "object_type": "edge readout",
+      "definition": "squared support on oriented edges",
+      "domain": "real C_X of dimension 2644",
+      "codomain": "nonnegative real",
+      "coefficient_domain": "signed integer state jets; real dwell",
+      "units": "native stock",
+      "basis_orientation": "ascending simplices; L=B−Bᵀ",
+      "metric_measure": "unit chain norm",
+      "origin": "imported",
+      "exact_expression": "||x||²",
+      "source_refs": [
+        "C9",
+        "C10"
+      ],
+      "measured_value": null,
+      "uncertainty": null,
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "unit chain norm"
+    },
+    {
+      "object_id": "O2",
+      "symbol": "w",
+      "object_type": "readout probabilities",
+      "definition": "normalized linear mixing weights",
+      "domain": "probability simplex",
+      "codomain": "six-output probability simplex",
+      "coefficient_domain": "nonnegative reals",
+      "units": "dimensionless",
+      "basis_orientation": "D,F,G; columns sum to one",
+      "metric_measure": "probability",
+      "origin": "assumed",
+      "exact_expression": "(d,d,f,f,r,r)/2",
+      "source_refs": [
+        "C10"
+      ],
+      "measured_value": null,
+      "uncertainty": null,
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "probability"
+    },
+    {
+      "object_id": "O3",
+      "symbol": "Q",
+      "object_type": "comparison generator",
+      "definition": "no change in actual chain dynamics",
+      "domain": "real n-vector",
+      "codomain": "real n-vector",
+      "coefficient_domain": "integer witness, real theorem",
+      "units": "inverse native parameter",
+      "basis_orientation": "column generator, ordered G0,G1,D,F for witness",
+      "metric_measure": "mass normalization",
+      "origin": "fitted",
+      "exact_expression": "Q in §5",
+      "source_refs": [
+        "C10"
+      ],
+      "measured_value": null,
+      "uncertainty": null,
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "mass normalization"
+    },
+    {
+      "object_id": "O4",
+      "symbol": "S_schur",
+      "object_type": "stiffness bound",
+      "definition": "Schur complement on the rebuilt torus",
+      "domain": "48 or 49 loop coordinates",
+      "codomain": "same",
+      "coefficient_domain": "dyadic and complex binary64 with stated bounds",
+      "units": "native stiffness",
+      "basis_orientation": "fourth-root Bloch basis",
+      "metric_measure": "orthonormal projected coordinates",
+      "origin": "imported",
+      "exact_expression": "floor > 149/50000",
+      "source_refs": [
+        "ST",
+        "SR"
+      ],
+      "measured_value": null,
+      "uncertainty": null,
+      "assumption_ids": [],
+      "dependency_ids": [],
+      "normalization": "orthonormal projected coordinates"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "C9",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD/blob/40e41a51392cd522fc0364a2e672610aa60e24c8/captures/2026-12-30T155527Z-codex-24446ab4-f33b-4f4e-ab1e-dc20af764b58/UD_Cosmological_Closure_v0.9.md",
+      "version_or_commit": "40e41a51392cd522fc0364a2e672610aa60e24c8",
+      "section_or_object_id": "§§1–5",
+      "source_status": "draft"
+    },
+    {
+      "source_id": "C10",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD/blob/40e41a51392cd522fc0364a2e672610aa60e24c8/captures/2026-12-30T155527Z-codex-24446ab4-f33b-4f4e-ab1e-dc20af764b58/UD_Cosmological_Closure_v0.10.md",
+      "version_or_commit": "40e41a51392cd522fc0364a2e672610aa60e24c8",
+      "section_or_object_id": "§§1–6 and 7.3",
+      "source_status": "draft"
+    },
+    {
+      "source_id": "ST",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD-Physics/blob/1069e20238963ff2f54f7f3dfe1f982a304a562d/sessions/temporal-20261211-gpt62-01/SPH_FULL_TORUS_ENCLOSURE_v0.34.md",
+      "version_or_commit": "1069e20238963ff2f54f7f3dfe1f982a304a562d",
+      "section_or_object_id": "§§1–4,6, archive addendum",
+      "source_status": "draft"
+    },
+    {
+      "source_id": "SR",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD/blob/40e41a51392cd522fc0364a2e672610aa60e24c8/captures/2026-12-30T155527Z-codex-24446ab4-f33b-4f4e-ab1e-dc20af764b58/SPH_v034_Rebuild_Kit_v0.1.md",
+      "version_or_commit": "40e41a51392cd522fc0364a2e672610aa60e24c8",
+      "section_or_object_id": "Checks 1–4",
+      "source_status": "draft"
+    },
+    {
+      "source_id": "FB",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD/blob/40e41a51392cd522fc0364a2e672610aa60e24c8/captures/2026-12-30T155527Z-codex-24446ab4-f33b-4f4e-ab1e-dc20af764b58/SPH_Binding_and_Stability_v0.3.md",
+      "version_or_commit": "40e41a51392cd522fc0364a2e672610aa60e24c8",
+      "section_or_object_id": "§§1,7–9",
+      "source_status": "draft"
+    }
+  ],
+  "assumptions": [
+    "CC10 exact chart inputs, local contact and uninterrupted branch comparison; no physical time",
+    "Fixed sign pair per class; time-varying probabilities only in explicit comparison",
+    "SPH rebuilt certificate retains declared operator and arithmetic bounds."
+  ],
+  "technique_plan": [
+    {
+      "technique": "Integer incidence and product derivatives",
+      "applicability": "applied",
+      "purpose_or_na_reason": "CC10 finite postcheck and §§2–6 proofs"
+    },
+    {
+      "technique": "Rational timing intervals",
+      "applicability": "applied",
+      "purpose_or_na_reason": "CC10 finite postcheck and §§2–6 proofs"
+    },
+    {
+      "technique": "Reflection orbit counts and ambiguity controls",
+      "applicability": "applied",
+      "purpose_or_na_reason": "CC10 finite postcheck and §§2–6 proofs"
+    },
+    {
+      "technique": "Finite-dimensional spectral limits and moment rank",
+      "applicability": "applied",
+      "purpose_or_na_reason": "CC10 finite postcheck and §§2–6 proofs"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "4 × 4 signs; three pairs × two sites × four local signs",
+    "reduced_expression": "16 laws; 24 local outputs",
+    "factor_origins": [
+      "two independent signs per class",
+      "two classes",
+      "three reflection orbits"
+    ],
+    "factorization": "16=2^4, 24=2^3·3",
+    "divisibility_gcd_lcm": null
+  },
+  "clock_receipt": {
+    "clock_type": "continuous native parameter",
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": "exp(sL_X) then balance-guard transfer",
+    "initial_phase": "two resets at −2^-30",
+    "coupling": "two sign classes",
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "real chain plus optional comparison weights",
+    "generator_or_update": "L=B−Bᵀ; §5 mixer acts on weights only",
+    "initial_boundary_conditions": "closed 600-cell boundary with one replacement; CC10 §2.3 contact",
+    "conservation_and_sources": "dwell norm and balanced jumps; normalized comparison weights",
+    "projection_and_kernel": "edge stock drops all other grades and signs; pair aggregation drops mirror contrast",
+    "physical_mapping": null
+  },
+  "target_exposure": {
+    "status": "known, retrospective audit; new counterexample is inverse design",
+    "known_targets": [
+      "CC09 and CC10 witnesses",
+      "SPH reported bounds",
+      "zero fourth derivative jump"
+    ],
+    "fitted_parameters_or_formula_choices": [
+      "Q and initial G0 selected for μ triple derivative = −8"
+    ],
+    "search_domain_and_budget": "analytic moment matching, one four-state design and label-swap control",
+    "selection_criterion": "kill order four after matching orders zero to three",
+    "baseline": "constant weights, closed three-dimensional mixer"
+  },
+  "calculation_steps": [
+    "See §§2–4, compatible signs, interval gaps, incidence",
+    "§§5–6 moment obstruction, four-state witness, finite Markov proof",
+    "Archive.md §2 for rebuilt SPH replay and §3 conditional endpoint comparison"
+  ],
+  "result": {
+    "exact_expression": "normalized margin 3/476−2^-26; μ triple derivative = −8+6ν(0); witness jumps [0,0,0,0,0,-160,11072]",
+    "approximation": "rebuilt response residual maximum 0.0006662685987331305",
+    "units": "formal parameter, dimensionless weights, native support",
+    "precision_and_error": "integer derivatives, exact fractions, separate SPH binary64 envelope",
+    "scope": "One six-way contact and two fixed-law timing probes; separate finite torus certificate.",
+    "physical_interpretation": "NONE"
+  },
+  "verification": [
+    {
+      "method": "CC09 and CC10 full replays",
+      "command_or_proof_path": "cc09.log and cc10.log",
+      "source_revision": "See source_pins.json",
+      "actual_result": "PASS",
+      "review_relationship": "constructor replay"
+    },
+    {
+      "method": "Alternate incidence implementation",
+      "command_or_proof_path": "jet_probe.py",
+      "source_revision": "See source_pins.json",
+      "actual_result": "25 rows through order 6; all matched CC10 through order 4",
+      "review_relationship": "shared source preparation"
+    },
+    {
+      "method": "Exact checks",
+      "command_or_proof_path": "check_audit.py",
+      "source_revision": "See source_pins.json",
+      "actual_result": "PASS",
+      "review_relationship": "same-project"
+    },
+    {
+      "method": "SPH replay",
+      "command_or_proof_path": "README.md",
+      "source_revision": "See source_pins.json",
+      "actual_result": "51/51 hashes and 36/36 representatives",
+      "review_relationship": "constructor replay"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "Four signs on the same incoming control",
+    "Covariance-matched input distributions produce 181/3 vs 179/3",
+    "Swapped labels fourth jump 128; target-designed witness fifth jump −160."
+  ],
+  "limitations": [
+    "No external replication or SI units. Original Schur archive remains unverified.",
+    "No selector introduced by the post-contact mixer."
+  ],
+  "changed_dependencies": [
+    "Comparison only: time-dependent readout probabilities."
+  ],
+  "artifact_manifest_refs": [
+    "SHA256SUMS",
+    "source_pins.json"
+  ],
+  "next_discriminant": "Freeze a preparation law and test on new geometries."
+}

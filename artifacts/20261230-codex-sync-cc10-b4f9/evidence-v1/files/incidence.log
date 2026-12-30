@@ -1,0 +1,4 @@
+PASS: 4,608 exact diamond rows C(q)B(q)=0
+PASS: 1,664 positive leading principal minors over Gaussian integers
+PASS: every nonzero singular value of B(q) exceeds 1/33
+PASS: 64 frequencies, 36 conjugacy representatives, 3,073 loops
