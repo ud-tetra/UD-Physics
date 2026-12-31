@@ -7,6 +7,8 @@ Assumptions, physical mapping, target exposure, fitted choices, conventional bas
 ## Mathematical analysis
 Mathematical receipt path; typed objects/domains; integer/fraction/factorization/modular methods applied (or N/A); metric/units/normalization; exact versus numerical checks; counterexamples and target-informed choices:
 
+UD-INT-001 v1.1 · Original signed expressions and sources, reason for each quotient, exact branches, necessary working transformations, labeled numerical exceptions, check results or reason outside scope.
+
 ## Records and artifacts
 Session handoff, candidate, source versions, run manifests, and superseded failures:
 

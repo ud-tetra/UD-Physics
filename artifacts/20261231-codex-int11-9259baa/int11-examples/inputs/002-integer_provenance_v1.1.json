@@ -1,0 +1,721 @@
+{
+  "rule": "UD-INT-001 v1.1",
+  "scope": "Conditional examples in §5. Dimensionless counts, ideal capacitor shares and a unit path operator. No physical calibration or promotion.",
+  "nodes": [
+    {
+      "id": "frames",
+      "meaning": "Frames on four labeled vertices",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "Count all 4! vertex permutations",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "24",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "labels",
+      "meaning": "Binary words on the three opposite-edge pairs",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "Two choices at each of the three declared positions",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "8",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "reference",
+      "meaning": "Designated label",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "One declared reference word is excluded",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "1",
+        "1"
+      ],
+      "origin": "ASSUMED"
+    },
+    {
+      "id": "selected",
+      "meaning": "Nonreference words per frame",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "Subtract the reference once",
+      "op": "subtract",
+      "args": [
+        "labels",
+        "reference"
+      ],
+      "raw": [
+        "7",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "all_pairs",
+      "meaning": "Full frame and label product",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "Each frame allows every word",
+      "op": "multiply",
+      "args": [
+        "frames",
+        "labels"
+      ],
+      "raw": [
+        "192",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "selected_pairs",
+      "meaning": "Selected pairs in every frame",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "Each frame has the same selected words",
+      "op": "multiply",
+      "args": [
+        "frames",
+        "selected"
+      ],
+      "raw": [
+        "168",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "coverage",
+      "meaning": "Fraction of the product selected",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "Compare the selected subset to the full product",
+      "op": "divide",
+      "args": [
+        "selected_pairs",
+        "all_pairs"
+      ],
+      "raw": [
+        "168",
+        "192"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "fixed_frame",
+      "meaning": "One designated frame",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "Select exactly one vertex permutation",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "1",
+        "1"
+      ],
+      "origin": "ASSUMED"
+    },
+    {
+      "id": "fixed_selected",
+      "meaning": "Nonreference pairs in that single frame",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "Pair that one frame with each selected word",
+      "op": "multiply",
+      "args": [
+        "fixed_frame",
+        "selected"
+      ],
+      "raw": [
+        "7",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "single_frame",
+      "meaning": "Nonreference words paired with one fixed frame in the whole product",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "The specified frame contributes each of the seven words once",
+      "op": "divide",
+      "args": [
+        "fixed_selected",
+        "all_pairs"
+      ],
+      "raw": [
+        "7",
+        "192"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "balance",
+      "meaning": "Net signed count under cancellation",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "Subtract the same selected count in opposite orientation",
+      "op": "subtract",
+      "args": [
+        "selected_pairs",
+        "selected_pairs"
+      ],
+      "raw": [
+        "0",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "zero_balance",
+      "meaning": "Net count over original reference population",
+      "source": "UD-INT-001 v1.1 §5A and Ledger v0.39 P03–06",
+      "why": "Keep the reference population after cancellation",
+      "op": "divide",
+      "args": [
+        "balance",
+        "all_pairs"
+      ],
+      "raw": [
+        "0",
+        "192"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "capA",
+      "meaning": "First capacitor weight",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Coefficient of p squared in dimensionless support",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "3",
+        "1"
+      ],
+      "origin": "EXACT_INPUT"
+    },
+    {
+      "id": "capB",
+      "meaning": "Second capacitor weight",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Coefficient of q squared in dimensionless support",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "EXACT_INPUT"
+    },
+    {
+      "id": "total",
+      "meaning": "Sum of circuit weights",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Denominator from solving the two mode equations",
+      "op": "add",
+      "args": [
+        "capA",
+        "capB"
+      ],
+      "raw": [
+        "5",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "maximum",
+      "meaning": "Cosine maximum",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Upper extremum of a real cosine",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "1",
+        "1"
+      ],
+      "origin": "EXACT_INPUT"
+    },
+    {
+      "id": "minimum",
+      "meaning": "Cosine minimum",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Lower extremum of a real cosine",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "-1",
+        "1"
+      ],
+      "origin": "EXACT_INPUT"
+    },
+    {
+      "id": "span",
+      "meaning": "Largest cosine difference",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Subtract lower from upper extremum",
+      "op": "subtract",
+      "args": [
+        "maximum",
+        "minimum"
+      ],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "span_squared",
+      "meaning": "Largest squared difference",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "The energy is quadratic in the received amplitude",
+      "op": "multiply",
+      "args": [
+        "span",
+        "span"
+      ],
+      "raw": [
+        "4",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "AResponse",
+      "meaning": "Response coefficient from A",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Solve the two mode equations for the receiver",
+      "op": "divide",
+      "args": [
+        "capA",
+        "total"
+      ],
+      "raw": [
+        "3",
+        "5"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "ASquared",
+      "meaning": "Squared response coefficient",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Square the amplitude for the energy observable",
+      "op": "multiply",
+      "args": [
+        "AResponse",
+        "AResponse"
+      ],
+      "raw": [
+        "9",
+        "25"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "AWeight",
+      "meaning": "Ratio of receiver and donor weights",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Normalize receiver energy to initial donor energy",
+      "op": "divide",
+      "args": [
+        "capB",
+        "capA"
+      ],
+      "raw": [
+        "2",
+        "3"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "AScale",
+      "meaning": "Coefficient multiplying squared difference",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Combine weight and response in this direction",
+      "op": "multiply",
+      "args": [
+        "AWeight",
+        "ASquared"
+      ],
+      "raw": [
+        "18",
+        "75"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "ABound",
+      "meaning": "Maximum for launch from A",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Apply the maximum squared difference on the detuned example",
+      "op": "multiply",
+      "args": [
+        "AScale",
+        "span_squared"
+      ],
+      "raw": [
+        "72",
+        "75"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "BResponse",
+      "meaning": "Response coefficient from B",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Solve the two mode equations for the receiver",
+      "op": "divide",
+      "args": [
+        "capB",
+        "total"
+      ],
+      "raw": [
+        "2",
+        "5"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "BSquared",
+      "meaning": "Squared response coefficient",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Square the amplitude for the energy observable",
+      "op": "multiply",
+      "args": [
+        "BResponse",
+        "BResponse"
+      ],
+      "raw": [
+        "4",
+        "25"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "BWeight",
+      "meaning": "Ratio of receiver and donor weights",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Normalize receiver energy to initial donor energy",
+      "op": "divide",
+      "args": [
+        "capA",
+        "capB"
+      ],
+      "raw": [
+        "3",
+        "2"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "BScale",
+      "meaning": "Coefficient multiplying squared difference",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Combine weight and response in this direction",
+      "op": "multiply",
+      "args": [
+        "BWeight",
+        "BSquared"
+      ],
+      "raw": [
+        "12",
+        "50"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "BBound",
+      "meaning": "Maximum for launch from B",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.6 §5.2",
+      "why": "Apply the maximum squared difference on the detuned example",
+      "op": "multiply",
+      "args": [
+        "BScale",
+        "span_squared"
+      ],
+      "raw": [
+        "48",
+        "50"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "donor_norm",
+      "meaning": "Squared norm of the donor pattern U",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.7 §§4.2–4.4",
+      "why": "Three unit entries in the unit address metric",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "3",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "receiver_norm",
+      "meaning": "Squared norm of V",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.7 §§4.2–4.4",
+      "why": "Two unit entries in the unit address metric",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "event_norm",
+      "meaning": "Squared norm of U minus V",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.7 §§4.2–4.4",
+      "why": "Disjoint support permits addition",
+      "op": "add",
+      "args": [
+        "donor_norm",
+        "receiver_norm"
+      ],
+      "raw": [
+        "5",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "response_factor",
+      "meaning": "Coefficient of the cosine difference",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.7 §§4.2–4.4",
+      "why": "Project the initial pattern onto the event direction",
+      "op": "divide",
+      "args": [
+        "donor_norm",
+        "event_norm"
+      ],
+      "raw": [
+        "3",
+        "5"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "projection_square",
+      "meaning": "Squared response coefficient",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.7 §§4.2–4.4",
+      "why": "The receiving projection is quadratic",
+      "op": "multiply",
+      "args": [
+        "response_factor",
+        "response_factor"
+      ],
+      "raw": [
+        "9",
+        "25"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "pattern_weight",
+      "meaning": "Projection weight relative to initial support",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.7 §§4.2–4.4",
+      "why": "Normalize to the donor pattern",
+      "op": "divide",
+      "args": [
+        "receiver_norm",
+        "donor_norm"
+      ],
+      "raw": [
+        "2",
+        "3"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "projection_scale",
+      "meaning": "Support coefficient",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.7 §§4.2–4.4",
+      "why": "Use the pattern metric and the response square",
+      "op": "multiply",
+      "args": [
+        "pattern_weight",
+        "projection_square"
+      ],
+      "raw": [
+        "18",
+        "75"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "projection_contrast",
+      "meaning": "Largest difference of two bounded cosine terms",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.7 §§4.2–4.4",
+      "why": "A convex average of cosines has the same extremal bounds",
+      "op": "subtract",
+      "args": [
+        "maximum",
+        "minimum"
+      ],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "projection_range",
+      "meaning": "Squared contrast bound",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.7 §§4.2–4.4",
+      "why": "The projection uses the square of the coefficient",
+      "op": "multiply",
+      "args": [
+        "projection_contrast",
+        "projection_contrast"
+      ],
+      "raw": [
+        "4",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "projection_bound",
+      "meaning": "Upper bound on projected support, with finite attainment excluded for up to six contacts",
+      "source": "UD-INT-001 v1.1 §5B and Observer Clocks v0.7 §§4.2–4.4",
+      "why": "Weight the extremal squared contrast",
+      "op": "multiply",
+      "args": [
+        "projection_scale",
+        "projection_range"
+      ],
+      "raw": [
+        "72",
+        "75"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "faces",
+      "meaning": "Top diagonal",
+      "source": "UD-INT-001 v1.1 §5C and Observer Clocks v0.7 §§2.1, 2.4",
+      "why": "Four triangular faces per tetrahedron",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "4",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "contact",
+      "meaning": "Shared-face coefficient",
+      "source": "UD-INT-001 v1.1 §5C and Observer Clocks v0.7 §§2.1, 2.4",
+      "why": "Opposite orientations on one shared face",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "-1",
+        "1"
+      ],
+      "origin": "EXACT_INPUT"
+    },
+    {
+      "id": "middle",
+      "meaning": "Reflection-even middle diagonal",
+      "source": "UD-INT-001 v1.1 §5C and Observer Clocks v0.7 §§2.1, 2.4",
+      "why": "Middle neighbor has equal amplitude",
+      "op": "add",
+      "args": [
+        "faces",
+        "contact"
+      ],
+      "raw": [
+        "3",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "trace",
+      "meaning": "Even block trace",
+      "source": "UD-INT-001 v1.1 §5C and Observer Clocks v0.7 §§2.1, 2.4",
+      "why": "Sum diagonal entries",
+      "op": "add",
+      "args": [
+        "faces",
+        "middle"
+      ],
+      "raw": [
+        "7",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "diagonal_product",
+      "meaning": "Diagonal product",
+      "source": "UD-INT-001 v1.1 §5C and Observer Clocks v0.7 §§2.1, 2.4",
+      "why": "First determinant term",
+      "op": "multiply",
+      "args": [
+        "faces",
+        "middle"
+      ],
+      "raw": [
+        "12",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "other_product",
+      "meaning": "Off-diagonal product",
+      "source": "UD-INT-001 v1.1 §5C and Observer Clocks v0.7 §§2.1, 2.4",
+      "why": "Second determinant term",
+      "op": "multiply",
+      "args": [
+        "contact",
+        "contact"
+      ],
+      "raw": [
+        "1",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "determinant",
+      "meaning": "Even block determinant",
+      "source": "UD-INT-001 v1.1 §5C and Observer Clocks v0.7 §§2.1, 2.4",
+      "why": "Subtract off-diagonal product",
+      "op": "subtract",
+      "args": [
+        "diagonal_product",
+        "other_product"
+      ],
+      "raw": [
+        "11",
+        "1"
+      ],
+      "origin": "DERIVED"
+    }
+  ],
+  "roots": [
+    {
+      "id": "lambda_low",
+      "meaning": "Smallest squared angular frequency in the even block",
+      "source": "UD-INT-001 v1.1 §5C and Observer Clocks v0.7 §§2.1, 2.4",
+      "why": "Characteristic polynomial of the reflection-even block in a unit cell metric",
+      "trace": "trace",
+      "determinant": "determinant",
+      "branch": "lower",
+      "interval": [
+        "2",
+        "3"
+      ]
+    }
+  ]
+}

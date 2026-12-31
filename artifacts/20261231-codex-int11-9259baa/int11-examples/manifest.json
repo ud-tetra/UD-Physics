@@ -1,0 +1,102 @@
+{
+  "record_type": "run",
+  "schema_version": 2,
+  "session_id": "20261231-codex-int11-9259baa",
+  "run_id": "int11-examples",
+  "created_at": "2026-12-31T18:33:21.645936+00:00",
+  "evidence": "EXACT",
+  "summary": "Integer provenance v1.1. Worked examples, boot links and exact arithmetic controls only.",
+  "command": "python3 -B scripts/ud_integer_provenance.py templates/integer_provenance_v1.1.json && python3 -B -m unittest discover -s tests -p 'test_ud_integer_provenance.py' -v",
+  "command_execution": "RECORDED_NOT_EXECUTED_BY_CAPTURE",
+  "source": {
+    "revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "dirty": true
+  },
+  "inputs": [
+    {
+      "input_id": "input-001",
+      "name": "UD_Integer_and_Fraction_Provenance_v1.1.md",
+      "path": "inputs/001-UD_Integer_and_Fraction_Provenance_v1.1.md",
+      "source_location": "repository",
+      "source_path": "docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md",
+      "sha256": "ba068703f29c2ccd77ec729f0afe82ad7842e9367a3f261e56f28dac552a04c7",
+      "size_bytes": 13513
+    },
+    {
+      "input_id": "input-002",
+      "name": "integer_provenance_v1.1.json",
+      "path": "inputs/002-integer_provenance_v1.1.json",
+      "source_location": "repository",
+      "source_path": "templates/integer_provenance_v1.1.json",
+      "sha256": "07fca90b79e65a81868cd48ba1ffb04dd73831da32276d5049684fd3aeb6e45d",
+      "size_bytes": 17762
+    },
+    {
+      "input_id": "input-003",
+      "name": "ud_integer_provenance.py",
+      "path": "inputs/003-ud_integer_provenance.py",
+      "source_location": "repository",
+      "source_path": "scripts/ud_integer_provenance.py",
+      "sha256": "ed0f322bd43005cb9fb146607be9673388a098437dae37149a0fe322f1e26a4e",
+      "size_bytes": 6054
+    },
+    {
+      "input_id": "input-004",
+      "name": "test_ud_integer_provenance.py",
+      "path": "inputs/004-test_ud_integer_provenance.py",
+      "source_location": "repository",
+      "source_path": "tests/test_ud_integer_provenance.py",
+      "sha256": "993e0ea6ee12d5d83f6bfbe9660017b97baba26dd9d784c8b036af2700a68dbc",
+      "size_bytes": 6610
+    },
+    {
+      "input_id": "input-005",
+      "name": "BOOTLOADER_v1.2.md",
+      "path": "inputs/005-BOOTLOADER_v1.2.md",
+      "source_location": "repository",
+      "source_path": "BOOTLOADER_v1.2.md",
+      "sha256": "63c4f9f65777cb7c5c3cf18802641fa426fbe10b9c40fe0314923347d70e3b98",
+      "size_bytes": 2822
+    },
+    {
+      "input_id": "input-006",
+      "name": "UD_MATHEMATICAL_METHOD_v1.0.md",
+      "path": "inputs/006-UD_MATHEMATICAL_METHOD_v1.0.md",
+      "source_location": "repository",
+      "source_path": "docs/UD_MATHEMATICAL_METHOD_v1.0.md",
+      "sha256": "193f6ab3fcb678ef46398cc5d339bd6a94114f7478041d17c49457392012090e",
+      "size_bytes": 16963
+    },
+    {
+      "input_id": "input-007",
+      "name": "mathematical_receipt.json",
+      "path": "inputs/007-mathematical_receipt.json",
+      "source_location": "repository",
+      "source_path": "templates/mathematical_receipt.json",
+      "sha256": "3b14b4728a1d7fd823bf6a05caf3f8a0a0a971b60cf6f6b51e4758e4062e940b",
+      "size_bytes": 3114
+    }
+  ],
+  "files": [
+    {
+      "path": "files/mathematical_receipt.json",
+      "sha256": "34dd7a41f4c12b260652f94f58433586cb2f226a8567bc46e705b514fedd3d04",
+      "size_bytes": 5840
+    },
+    {
+      "path": "files/decisions.md",
+      "sha256": "5ff5f84b8a1a5372d907f55faf8e2e93054a655143b6caf89723a927d6f67798",
+      "size_bytes": 1501
+    },
+    {
+      "path": "files/verification.json",
+      "sha256": "8b43370b1afcd49e18a74328785c180b4269aca311909a6c3473fbbcd0a1b364",
+      "size_bytes": 2340
+    },
+    {
+      "path": "files/worked_results.txt",
+      "sha256": "fd9c533b8e7aefc8505ec8c9d49bed2783b619e781906d4d373dcbc051f2439c",
+      "size_bytes": 1532
+    }
+  ]
+}

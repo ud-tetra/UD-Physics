@@ -1,0 +1,36 @@
+{
+  "record_type": "session",
+  "schema_version": 1,
+  "session_id": "20261231-codex-int11-9259baa",
+  "runtime": "Codex with GitHub connector and isolated Git worktree",
+  "task": "integration-ud-int-001-v11",
+  "goal": "Apply UD-INT-001 v1.1 to the mandatory mathematics boot path and exact calculation records while retaining Discovery labels.",
+  "created_at": "2026-12-31T18:25:44.836825+00:00",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "source_dirty_at_boot": false,
+  "status": "handoff",
+  "claims": {
+    "integration-ud-int-001-v11": {
+      "ref": "refs/heads/claims/integration-ud-int-001-v11",
+      "sha": "317da55071b0db3f5d412581097a35112b8f4b94",
+      "status": "held"
+    }
+  },
+  "checks": [
+    {
+      "command": "python3 -B scripts/validate.py",
+      "result": "PASS"
+    },
+    {
+      "command": "python3 -B -m unittest discover -s tests -v",
+      "result": "PASS"
+    }
+  ],
+  "finding": "UD-INT-001 v1.1 implemented in the required boot path. The calculation and branch controls passed. Physical Promotion = 0.",
+  "next_action": "Review the boot amendment and apply the rule on reuse. Release the integration claim after integration or explicit abandonment.",
+  "checkpoint_at": "2026-12-31T18:33:23.255870+00:00",
+  "checkpoint_source": {
+    "revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+    "dirty": true
+  }
+}

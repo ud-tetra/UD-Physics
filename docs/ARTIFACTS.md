@@ -18,6 +18,8 @@ Capture useful reasoning, decisions, and reproducible evidence. Do not save hidd
 
 ## Mathematical receipts
 
+Apply [UD-INT-001 v1.1](../docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md) from the [boot amendment](../BOOTLOADER_v1.2.md) to every new or reused calculation. Retain the signed pair and pre-cancellation expression with parent IDs and source versions. Show the branch for an exact root. Store numerical diagnostics separately. The working reduction fields are optional. Where the [worked record](../templates/integer_provenance_v1.1.json) applies, include its filled counterpart and the exact arithmetic replay in the capture.
+
 Use [templates/mathematical_receipt.json](../templates/mathematical_receipt.json) for consequential calculations. Store the filled receipt in the owning candidate/session directory, link it from the journal/handoff/PR, and capture it with the calculation code and results. Preserve source versions, exact factor origins, assumed/fitted choices, clock/metric/normalization conventions and checks actually executed. Existing receipts remain historical; do not retrofit an earlier run to imply this method was followed. The receipt format is runtime guidance; current CI does not automatically validate its mathematics.
 
 ## Commands
