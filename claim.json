@@ -1,0 +1,25 @@
+{
+  "record_type": "claim",
+  "schema_version": 1,
+  "protocol_version": 2,
+  "task": "integration-ud-int-001-v11",
+  "session": "20261231-codex-int11-9259baa",
+  "status": "held",
+  "created_at": "2026-12-31T18:25:55Z",
+  "base_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+  "owned_paths": [
+    "BOOTLOADER_v1.2.md",
+    "docs/UD_MATHEMATICAL_METHOD_v1.0.md",
+    "docs/ARTIFACTS.md",
+    "templates/mathematical_receipt.json",
+    ".github/copilot-instructions.md",
+    ".github/pull_request_template.md",
+    "docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md",
+    "scripts/ud_integer_provenance.py",
+    "tests/test_ud_integer_provenance.py",
+    "templates/integer_provenance_v1.1.json",
+    "tasks/integration-ud-int-001-v11.json",
+    "sessions/20261231-codex-int11-9259baa",
+    "artifacts/20261231-codex-int11-9259baa"
+  ]
+}
