@@ -1,0 +1,166 @@
+{
+  "receipt_schema_version": 1,
+  "calculation_id": "UD-INT-001-v11-examples",
+  "session_id": "20261231-codex-int11-9259baa",
+  "candidate_id": null,
+  "question": "Which original integer expressions, evidence labels and symbolic branches are preserved under the exact arithmetic rule?",
+  "evidence_labels": [
+    "EXACT",
+    "CONDITIONAL"
+  ],
+  "objects": [
+    {
+      "object_id": "INT-11-C-A",
+      "symbol": "eta_A",
+      "object_type": "bounded energy share in the declared ideal circuit",
+      "definition": "Receiver capacitor energy divided by initial donor energy at the detuned extremal cut.",
+      "domain": "A launch, B receiver, weights 3 and 2, opposite cosine extrema",
+      "codomain": "nonnegative rational at this cut",
+      "coefficient_domain": "signed integers and ordered pairs",
+      "units": "dimensionless",
+      "basis_orientation": "A to B",
+      "metric_measure": "3p^2 + 2q^2 at zero currents",
+      "origin": "derived",
+      "exact_expression": "(2*3^2*(1-(-1))^2)/(3*(3+2)^2) = 72/75",
+      "measured_value": null,
+      "uncertainty": null,
+      "source_refs": [
+        "G11",
+        "O6"
+      ],
+      "assumption_ids": [
+        "H1"
+      ],
+      "dependency_ids": [
+        "AWeight",
+        "ASquared",
+        "span_squared"
+      ],
+      "normalization": "initial A energy"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "G11",
+      "url_or_repo_path": "docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md",
+      "version_or_commit": "UD-INT-001 v1.1",
+      "section_or_object_id": "§5B",
+      "source_status": "governance amendment"
+    },
+    {
+      "source_id": "O6",
+      "url_or_repo_path": "https://github.com/ud-tetra/UD/blob/7f4d8e457cc1782d02aff3c8e7f188b7ffe12567/captures/20261231T173208Z-codex-clocks06-20cc33b4-d464-4b64-9967-943daea6e911/UD_Clock_Selection_Distance_and_Transfer_v0.6.md",
+      "version_or_commit": "7f4d8e457cc1782d02aff3c8e7f188b7ffe12567",
+      "section_or_object_id": "§§5.1–5.2",
+      "source_status": "pinned development example"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "H1",
+      "text": "Ideal detuned circuit. Original weights and chosen launch retained."
+    }
+  ],
+  "technique_plan": [
+    {
+      "technique": "Exact multiplication, division and cross products",
+      "applicability": "APPLIED",
+      "purpose_or_na_reason": "Preserve two different normalizations for equal bounds"
+    }
+  ],
+  "integer_fraction_receipt": {
+    "raw_count_expression": "(2*3^2*(1-(-1))^2)/(3*(3+2)^2) = 72/75",
+    "reduced_expression": null,
+    "factor_origins": [
+      "receiver weight 2",
+      "donor weight 3",
+      "total weight 3+2",
+      "squared extremal cosine difference"
+    ],
+    "factorization": null,
+    "divisibility_gcd_lcm": null,
+    "governance": "UD-INT-001 v1.1",
+    "raw_signed_pair": [
+      "72",
+      "75"
+    ],
+    "numerator_source_ids": [
+      "capB",
+      "capA",
+      "span_squared"
+    ],
+    "denominator_source_ids": [
+      "capA",
+      "total"
+    ],
+    "operation_and_selection": "Quadratic energy divided by starting energy for the A launch",
+    "domain_and_nonzero_proof": "Both weights positive, 3*(3+2)^2 is positive.",
+    "parent_expression_ids": [
+      "AScale",
+      "span_squared"
+    ],
+    "exact_symbolic_equation_and_branch": null,
+    "working_exception_reason": null,
+    "equivalence_and_exclusions": null,
+    "arithmetic_replay_ref": "templates/integer_provenance_v1.1.json ABound"
+  },
+  "clock_receipt": {
+    "clock_type": null,
+    "modulus": null,
+    "residue_convention": null,
+    "update_rule": null,
+    "initial_phase": null,
+    "coupling": null,
+    "period_claim": null,
+    "physical_unit_map": null
+  },
+  "dynamics_readout": {
+    "state_space": "Ideal two capacitor voltages and two internal currents from O6 §5.1",
+    "generator_or_update": "O6 §§5.1–5.2 with designed detuning",
+    "initial_boundary_conditions": "Unit donor, quiet receiver, zero currents",
+    "conservation_and_sources": null,
+    "projection_and_kernel": "Receiver capacitor energy only",
+    "physical_mapping": "No additional mapping"
+  },
+  "target_exposure": {
+    "status": "Worked examples already known. No new fit or target.",
+    "known_targets": [
+      "v0.6 §5.2"
+    ],
+    "fitted_parameters_or_formula_choices": [],
+    "search_domain_and_budget": null,
+    "selection_criterion": null,
+    "baseline": "Reverse launch holds the other normalization"
+  },
+  "calculation_steps": [],
+  "result": {
+    "exact_expression": "(2*3^2*(1-(-1))^2)/(3*(3+2)^2) = 72/75",
+    "approximation": null,
+    "units": "dimensionless",
+    "precision_and_error": null,
+    "scope": "Recomputed A-launch bound only. Companion examples are in verification.json.",
+    "physical_interpretation": "NONE",
+    "numerical_purpose": null,
+    "source_observation_and_uncertainty": null
+  },
+  "verification": [
+    {
+      "method": "Arithmetic replay and unit tests",
+      "command_or_proof_path": "python3 -B scripts/ud_integer_provenance.py templates/integer_provenance_v1.1.json && python3 -B -m unittest discover -s tests -p 'test_ud_integer_provenance.py' -v",
+      "source_revision": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "actual_result": "PASS with inputs as captured on the development branch",
+      "review_relationship": "constructor"
+    }
+  ],
+  "counterexamples_and_failures": [
+    "The opposite launch gives 48/50. A different projection repeats 72/75 with other parents."
+  ],
+  "limitations": [
+    "Arithmetic alone cannot establish source validity."
+  ],
+  "changed_dependencies": [],
+  "artifact_manifest_refs": [
+    "artifacts/20261231-codex-int11-9259baa/int11-examples/manifest.json"
+  ],
+  "next_discriminant": "Apply the source record to the next reused coefficient before interpreting its numerical value."
+}

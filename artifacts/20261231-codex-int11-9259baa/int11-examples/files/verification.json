@@ -1,0 +1,58 @@
+{
+  "rule": "UD-INT-001 v1.1",
+  "classification": "GOVERNANCE_LOCK",
+  "version": "1.1",
+  "physical_promotion": 0,
+  "source_revisions": {
+    "ud-tetra/UD": "967e6d66989dd5d8c36e8844c2a5b84fc14b0164",
+    "ud-tetra/UD-Physics": "80525f1296a15f4a87f0efecc491679deec39b9b"
+  },
+  "scope": "Arithmetic, example derivations and boot links. No empirical targets, physical scoring, registry changes or independent review.",
+  "shared_payload_sha256": {
+    "docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md": "ba068703f29c2ccd77ec729f0afe82ad7842e9367a3f261e56f28dac552a04c7",
+    "scripts/ud_integer_provenance.py": "ed0f322bd43005cb9fb146607be9673388a098437dae37149a0fe322f1e26a4e",
+    "tests/test_ud_integer_provenance.py": "993e0ea6ee12d5d83f6bfbe9660017b97baba26dd9d784c8b036af2700a68dbc",
+    "templates/integer_provenance_v1.1.json": "07fca90b79e65a81868cd48ba1ffb04dd73831da32276d5049684fd3aeb6e45d"
+  },
+  "commands": [
+    "python3 -B scripts/ud_integer_provenance.py templates/integer_provenance_v1.1.json",
+    "python3 -B -m unittest discover -s tests -p 'test_ud_integer_provenance.py' -v"
+  ],
+  "outcomes": {
+    "exact_records": 47,
+    "controls": 16,
+    "verification": "PASS",
+    "relation": "constructor checks",
+    "rejected_examples": [
+      "unrequested cancellation",
+      "collapsed zero reference",
+      "division by zero",
+      "wrong quadratic branch",
+      "decimal input",
+      "unresolved source"
+    ],
+    "coverage": "168/192",
+    "one_labelled_frame": "7/192",
+    "net": "0/192",
+    "ideal_circuit_A": "72/75",
+    "ideal_circuit_B": "48/50",
+    "extended_projection": "72/75"
+  },
+  "results_sha256": "fd9c533b8e7aefc8505ec8c9d49bed2783b619e781906d4d373dcbc051f2439c",
+  "affected": [
+    "UD-INT-001 v1.0 sections 2 and 3",
+    "Discovery v1.3 reduced-first instruction",
+    "Mathematical Method v1.0 sections 3 and 8",
+    "Observer Clocks v0.6 section 5.2 and v0.7 section 4.4 presentation only"
+  ],
+  "unchanged": [
+    "All earlier proof, capture and measurement records",
+    "Scope and physical promotion",
+    "Discovery FIT labels and historical receipt support"
+  ],
+  "limitations": [
+    "Source meaning and adequacy of a division need review",
+    "Checker applies to the supplied exact arithmetic format only",
+    "No retrospective relabeling of the archive"
+  ]
+}

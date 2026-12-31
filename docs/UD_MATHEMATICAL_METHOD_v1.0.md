@@ -2,6 +2,12 @@
 
 Status: runtime method for the Discovery sandbox. This defines how to analyze and record a claim; it does not amend source theory, establish a physical bridge, or restore mainline eligibility. Hypotheses, inverse design, target-selected formulas, and calibration remain permitted with explicit provenance.
 
+## Required boot amendment · 31 December 2026
+
+**Load [UD-INT-001 v1.1](../docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md) before applying the original method below.** This is the mathematics step of [Discovery boot v1.2](../BOOTLOADER_v1.2.md) and applies on entry from BOOTLOADER.md, the read-only explorer and runtime adapters. Preserve the original signed numerator, denominator, factors, source IDs and reason for each division. Retain zero’s denominator. Keep irrational coefficients symbolic with their generating equation and selected branch. Never replace an exact source ratio with a reduced fraction, decimal or percentage. Justified working simplifications require a separate equivalence record. Label measurements, fits and necessary numerical estimates separately with their precision and uncertainty.
+
+This versioned amendment supersedes the reduced-first instructions in the historical §3 and Discovery v1.3. In §8 keep the source expression mandatory and the reduction field empty unless a documented working exception applies. Carry FIT, protocol choices and uncertainty through every transformation. The v1.0 body and examples remain historical evidence. Continue the base workflow without restarting boot.
+
 ## 1. Start with typed objects
 
 Before consequential algebra, define the question, carrier/state space, coefficient domain, basis/orientation, maps with domains/codomains, metric/measure, boundary conditions and intended readout. Use stable object IDs as well as symbols.

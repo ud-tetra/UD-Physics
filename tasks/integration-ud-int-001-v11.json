@@ -1,0 +1,23 @@
+{
+  "record_type": "task",
+  "schema_version": 1,
+  "task_id": "integration-ud-int-001-v11",
+  "goal": "Apply UD-INT-001 v1.1 to the mandatory mathematics boot path and exact calculation records while retaining Discovery labels.",
+  "owned_paths": [
+    "BOOTLOADER_v1.2.md",
+    "docs/UD_MATHEMATICAL_METHOD_v1.0.md",
+    "docs/ARTIFACTS.md",
+    "templates/mathematical_receipt.json",
+    ".github/copilot-instructions.md",
+    ".github/pull_request_template.md",
+    "docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md",
+    "scripts/ud_integer_provenance.py",
+    "tests/test_ud_integer_provenance.py",
+    "templates/integer_provenance_v1.1.json",
+    "tasks/integration-ud-int-001-v11.json",
+    "sessions/20261231-codex-int11-9259baa",
+    "artifacts/20261231-codex-int11-9259baa"
+  ],
+  "dependencies": [],
+  "status": "active"
+}

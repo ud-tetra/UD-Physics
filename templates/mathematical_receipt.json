@@ -51,7 +51,18 @@
     "reduced_expression": null,
     "factor_origins": [],
     "factorization": null,
-    "divisibility_gcd_lcm": null
+    "divisibility_gcd_lcm": null,
+    "governance": "UD-INT-001 v1.1",
+    "raw_signed_pair": null,
+    "numerator_source_ids": [],
+    "denominator_source_ids": [],
+    "operation_and_selection": null,
+    "domain_and_nonzero_proof": null,
+    "parent_expression_ids": [],
+    "exact_symbolic_equation_and_branch": null,
+    "working_exception_reason": null,
+    "equivalence_and_exclusions": null,
+    "arithmetic_replay_ref": null
   },
   "clock_receipt": {
     "clock_type": null,
@@ -86,7 +97,9 @@
     "units": null,
     "precision_and_error": null,
     "scope": "REPLACE",
-    "physical_interpretation": "HYPOTHESIS_OR_NONE"
+    "physical_interpretation": "HYPOTHESIS_OR_NONE",
+    "numerical_purpose": null,
+    "source_observation_and_uncertainty": null
   },
   "verification": [
     {
